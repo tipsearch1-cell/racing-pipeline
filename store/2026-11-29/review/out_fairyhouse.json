@@ -1,0 +1,46 @@
+{"meeting": "fairyhouse", "races": [
+  {"race_id": "rac_32306048606", "changes": [
+    {"horse_id": "hrs_38203011", "horse": "Vaureal", "chance_pct": 11.0, "reason": "Recent figures 6 lb below current mark, jumping mistakes in 2 of last 5, trainer 0/6 in 14 days"},
+    {"horse_id": "hrs_40352438", "horse": "Ma Jacks Hill", "chance_pct": 7.0, "reason": "Jumping mistakes in 5 of last 5, 170 lb and 57 days off flagged as risks"},
+    {"horse_id": "hrs_28720832", "horse": "Attaboyarchie", "chance_pct": 5.5, "reason": "Winless in five, sixth last time, best figure 11 lb below field average"},
+    {"horse_id": "hrs_33975242", "horse": "Mighty Oak Lad", "chance_pct": 1.8, "reason": "Pulled up in last two runs and returns from 281-day break"}
+  ], "checks": [
+    {"horse_id": "hrs_39698890", "horse": "Kobalt St Georges", "verdict": "BET", "reason": "Second last time out, won 4 and 5 starts back, proven at trip and going; no specific negative on the card"}
+  ]},
+  {"race_id": "rac_32306050543", "changes": [
+    {"horse_id": "hrs_57878016", "horse": "Sea Of Dubka", "chance_pct": 11.5, "reason": "Three straight wins incl. two over hurdles, prominent racer suits slow/tactical pace"},
+    {"horse_id": "hrs_63069622", "horse": "Bell Ex Too", "chance_pct": 7.5, "reason": "Won last time 22 days ago, has won at trip, prominent style suits steady pace"}
+  ], "checks": []},
+  {"race_id": "rac_32306052480", "changes": [
+    {"horse_id": "hrs_29622138", "horse": "Captain Cody", "chance_pct": 8.5, "reason": "Jumping mistakes in 3 of last 4, fell/unseated twice, 211-day break and faded last time"},
+    {"horse_id": "hrs_29842484", "horse": "Built By Ballymore", "chance_pct": 4.5, "reason": "Pulled up last time, unseated before, returns after 253 days"},
+    {"horse_id": "hrs_29829198", "horse": "Search For Glory", "chance_pct": 2.3, "reason": "Figures 8 lb below mark, PU/UR/PU in recent runs"},
+    {"horse_id": "hrs_17474499", "horse": "Favori De Champdou", "chance_pct": 4.5, "reason": "Two wins in last five, has won at this trip or further, finished strongly last time"}
+  ], "checks": [
+    {"horse_id": "hrs_34457045", "horse": "Bossofthebrownies", "verdict": "BET", "reason": "Runner-up last two, best recent figure 138 is 8 lb above field average; no specific doubt on the card"}
+  ]},
+  {"race_id": "rac_32306054417", "changes": [
+    {"horse_id": "hrs_60343444", "horse": "Huntin Boots", "chance_pct": 4.5, "reason": "Best recent figure 137, 17 lb above field average, won last two (though ran only 1 day ago)"},
+    {"horse_id": "hrs_49578123", "horse": "Bud Fox", "chance_pct": 4.0, "reason": "Won last time with figure 125 and finished strongly (+5.9%)"},
+    {"horse_id": "hrs_36908144", "horse": "Switch From Diesel", "chance_pct": 5.5, "reason": "Best recent figure 129, 9 lb above field average, consistent recent seconds"}
+  ], "checks": []},
+  {"race_id": "rac_32304266566", "changes": [
+    {"horse_id": "hrs_40553436", "horse": "Bowensonfire", "chance_pct": 2.6, "reason": "Won last time at Cheltenham, good recent finishing positions"}
+  ], "checks": []},
+  {"race_id": "rac_32304268503", "changes": [
+    {"horse_id": "hrs_35337561", "horse": "Jimmy Du Seuil", "chance_pct": 24.0, "reason": "Jumping mistakes in 2 of last 3 and a fall, returns from 213-day break"},
+    {"horse_id": "hrs_37110731", "horse": "Casheldale Lad", "chance_pct": 8.0, "reason": "Fit after 15 days vs rivals off long breaks, figure 135 last time, proven at trip and going"}
+  ], "checks": []},
+  {"race_id": "rac_32305316420", "changes": [
+    {"horse_id": "hrs_50666840", "horse": "Lazare de Star", "chance_pct": 11.0, "reason": "Eighth last time and returns after 238 days with fitness doubts noted in comment"},
+    {"horse_id": "hrs_39959192", "horse": "Balko d'Ange", "chance_pct": 8.5, "reason": "Two recent seconds, best recent figure 134 is 10 lb above field average"},
+    {"horse_id": "hrs_39431672", "horse": "Arch Empire", "chance_pct": 5.5, "reason": "Winless in five, comment says hard to fancy, rated 7 lb below field average"},
+    {"horse_id": "hrs_37276022", "horse": "Ballysax Hank", "chance_pct": 4.8, "reason": "Poor recent finishing positions, 213-day break, first run over hurdles in data"},
+    {"horse_id": "hrs_37836554", "horse": "Firebrand", "chance_pct": 3.3, "reason": "Only habitual front-runner, may get an uncontested lead, consistent recent form"}
+  ], "checks": [
+    {"horse_id": "hrs_50666840", "horse": "Lazare de Star", "verdict": "SKIP", "reason": "Eighth last time out and 238 days off raise fitness doubts per the card"}
+  ]},
+  {"race_id": "rac_32306056354", "changes": [
+    {"horse_id": "hrs_61012728", "horse": "Gain Line", "chance_pct": 1.4, "reason": "Sixth last time and 308 days off, fitness a real question"}
+  ], "checks": []}
+]}

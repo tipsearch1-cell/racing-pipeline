@@ -1,0 +1,41 @@
+{"meeting": "carlisle", "races": [
+  {"race_id": "rac_32305920764", "changes": [
+    {"horse_id": "hrs_40225010", "horse": "Act of Innocence", "chance_pct": 45.0, "reason": "Returns from 263-day break and first run over fences in our data"},
+    {"horse_id": "hrs_47098443", "horse": "Sinnatra", "chance_pct": 38.0, "reason": "Lone habitual front-runner may get uncontested lead; trainer 28/112 last 14 days"},
+    {"horse_id": "hrs_49850437", "horse": "Upon Tweed", "chance_pct": 11.0, "reason": "OR 132, 12 lb below field average, and returns from 363-day break"}
+  ], "checks": []},
+  {"race_id": "rac_32305924638", "changes": [
+    {"horse_id": "hrs_50433229", "horse": "Mr McLoughlan", "chance_pct": 32.0, "reason": "Hold-up runner in slow/tactical pace plus 58-day layoff"},
+    {"horse_id": "hrs_28295183", "horse": "Trust Me Nate", "chance_pct": 5.5, "reason": "Returns from 658-day break, OR 12 lb below field average"}
+  ], "checks": []},
+  {"race_id": "rac_32305916890", "changes": [
+    {"horse_id": "hrs_58565388", "horse": "Dream On Mick", "chance_pct": 13.5, "reason": "214-day break and pulled up last time; model only 8.6%"}
+  ], "checks": []},
+  {"race_id": "rac_32305918827", "changes": [
+    {"horse_id": "hrs_58535295", "horse": "Like Minded", "chance_pct": 17.0, "reason": "281-day layoff and top weight 168 lb off OR 110"},
+    {"horse_id": "hrs_38131387", "horse": "Aire Spray", "chance_pct": 14.5, "reason": "Trainer 0/16 last 14 days and jumping mistakes in 2 of last 4"},
+    {"horse_id": "hrs_34470744", "horse": "Bel Amigo", "chance_pct": 11.5, "reason": "Trainer 0/11 last 14 days, fell in 1 of last 4, no recent win"},
+    {"horse_id": "hrs_35243355", "horse": "Panhandle Slim", "chance_pct": 6.0, "reason": "Returns from 735-day absence after two sevenths"},
+    {"horse_id": "hrs_35136871", "horse": "Tigga Time", "chance_pct": 5.5, "reason": "235-day break, trainer 0/20, faded -9.3% last run"}
+  ], "checks": [
+    {"horse_id": "hrs_58535295", "horse": "Like Minded", "verdict": "SKIP", "reason": "281-day layoff and 168 lb top weight give specific doubt about the favourite"}
+  ]},
+  {"race_id": "rac_32305922701", "changes": [
+    {"horse_id": "hrs_33275004", "horse": "Big John Wayne", "chance_pct": 11.0, "reason": "225-day layoff and likely to be taken on for the lead in strong pace"},
+    {"horse_id": "hrs_35148932", "horse": "Hawthorn Street", "chance_pct": 10.0, "reason": "Pulled up last time, 226-day break, first run over fences, contested lead"},
+    {"horse_id": "hrs_40647103", "horse": "Sunset Hill", "chance_pct": 10.5, "reason": "Recent figures 5 lb above mark and finished strongly last time"},
+    {"horse_id": "hrs_24922128", "horse": "Busty Boy", "chance_pct": 3.0, "reason": "Recent figures 11 lb below mark, faded last run, jumping mistakes"}
+  ], "checks": []},
+  {"race_id": "rac_32305926575", "changes": [
+    {"horse_id": "hrs_53081525", "horse": "Suspected", "chance_pct": 10.5, "reason": "Unseated last time, jumping mistakes in 3 of last 5, trainer 0/11"},
+    {"horse_id": "hrs_47898823", "horse": "Mr Griffiths", "chance_pct": 10.0, "reason": "189-day layoff, 168 lb, faded last run and jumping mistakes"},
+    {"horse_id": "hrs_18311041", "horse": "No Regrets", "chance_pct": 7.5, "reason": "Lone front-runner may get uncontested lead; best figure 16 lb above field"},
+    {"horse_id": "hrs_27237651", "horse": "Shantou Show", "chance_pct": 3.5, "reason": "Recent figures 13 lb below mark and declining form 5-6-8"},
+    {"horse_id": "hrs_37488892", "horse": "Ridin Solo", "chance_pct": 11.0, "reason": "Consistently placed and finished strongly (+4.8%) last run"}
+  ], "checks": [
+    {"horse_id": "hrs_38305414", "horse": "Didntgotwenty", "verdict": "BET", "reason": "Won 2 of last 3 including 24f last time; only a normal winner's rise against him"}
+  ]},
+  {"race_id": "rac_32305928512", "changes": [
+    {"horse_id": "hrs_62615077", "horse": "Rip It Up", "chance_pct": 24.0, "reason": "Race-fit after 33 days vs rivals off 200+ days; finished strongly last run"}
+  ], "checks": []}
+]}

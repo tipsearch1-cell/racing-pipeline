@@ -1,0 +1,23 @@
+{
+ "fairyhouse": {
+  "course": "Fairyhouse",
+  "in": "/home/claude/racing-pipeline/store/2026-11-29/review/in_fairyhouse.md",
+  "out": "/home/claude/racing-pipeline/store/2026-11-29/review/out_fairyhouse.json",
+  "races": 8,
+  "checks": 3
+ },
+ "carlisle": {
+  "course": "Carlisle",
+  "in": "/home/claude/racing-pipeline/store/2026-11-29/review/in_carlisle.md",
+  "out": "/home/claude/racing-pipeline/store/2026-11-29/review/out_carlisle.json",
+  "races": 7,
+  "checks": 2
+ },
+ "ffos_las": {
+  "course": "Ffos Las",
+  "in": "/home/claude/racing-pipeline/store/2026-11-29/review/in_ffos_las.md",
+  "out": "/home/claude/racing-pipeline/store/2026-11-29/review/out_ffos_las.json",
+  "races": 7,
+  "checks": 5
+ }
+}
