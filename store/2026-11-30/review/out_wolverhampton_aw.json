@@ -1,0 +1,78 @@
+{"meeting": "wolverhampton_aw", "races": [
+  {"race_id": "rac_32306019551", "changes": [
+    {"horse_id": "hrs_65414517", "horse": "Cavan Lady", "chance_pct": 24.0, "reason": "Best recent figure 67 is 14 lb above field average; prominent style suits slow pace; model 27.8%"},
+    {"horse_id": "hrs_17390345462", "horse": "Cosmocrat", "chance_pct": 15.0, "reason": "Recent figures 7 lb below mark and faded last time (-2.1% finishing speed); model 10.3%"},
+    {"horse_id": "hrs_64135015", "horse": "Crystal Kraken", "chance_pct": 4.0, "reason": "Held-up runner in a race with a slow/tactical pace forecast"},
+    {"horse_id": "hrs_63811454", "horse": "Black Cuillin", "chance_pct": 3.0, "reason": "114-day break, trainer 0/23 in 14 days, faded last time"},
+    {"horse_id": "hrs_17391093293", "horse": "Glamorous Wild", "chance_pct": 2.6, "reason": "Best figure 44 is 10 lb below field average, 14 lb below current mark"},
+    {"horse_id": "hrs_65161446", "horse": "Justice Time", "chance_pct": 2.7, "reason": "Recent figures 11 lb below mark; 46-day break leaves fitness a question"}
+  ], "checks": [
+    {"horse_id": "hrs_65414517", "horse": "Cavan Lady", "verdict": "BET", "reason": "Top figures in the field and prominent style suits the expected pace; trainer 0/8 is only a minor negative"}
+  ]},
+  {"race_id": "rac_32306021488", "changes": [
+    {"horse_id": "hrs_25746112", "horse": "Basholo", "chance_pct": 8.0, "reason": "Recent figures 13 lb below mark, best figure 9 lb below field average, 10th of 11 last time"},
+    {"horse_id": "hrs_49143164", "horse": "Just Dreaming", "chance_pct": 5.5, "reason": "Lone habitual front-runner who may get an uncontested lead, plus first-time hood and tongue tie"},
+    {"horse_id": "hrs_49821674", "horse": "Black Cab", "chance_pct": 7.5, "reason": "Course-and-distance winner in May; model 17.6%"},
+    {"horse_id": "hrs_24456215", "horse": "Crypto Quest", "chance_pct": 4.5, "reason": "Last run 14th of 14 with figure 20"},
+    {"horse_id": "hrs_24907848", "horse": "Neptune Legend", "chance_pct": 2.2, "reason": "Poor recent finishing positions (form 005900)"},
+    {"horse_id": "hrs_24102288", "horse": "Alafdhal", "chance_pct": 6.0, "reason": "Returns from a 105-day break, beaten in last six starts"}
+  ], "checks": [
+    {"horse_id": "hrs_24698562", "horse": "Gustav Graves", "verdict": "BET", "reason": "Best recent figure 53 tops the field, and he was third over course and distance 7 days ago; the winless run is the only knock"}
+  ]},
+  {"race_id": "rac_32306492179", "changes": [
+    {"horse_id": "hrs_63809487", "horse": "Terry O", "chance_pct": 33.0, "reason": "Best figure 67 is 23 lb above field average; second last time; model 37.1%"},
+    {"horse_id": "hrs_17390780393", "horse": "Maktoo", "chance_pct": 20.0, "reason": "12th of 13 on only run, faded, and returns from a 107-day break"},
+    {"horse_id": "hrs_64621515", "horse": "Seasail", "chance_pct": 19.5, "reason": "Trainer 2/5 in the last 14 days"},
+    {"horse_id": "hrs_64555414", "horse": "Issy's Gift", "chance_pct": 14.0, "reason": "193-day break, 9th of 12 on debut, trainer 0/9 in 14 days"},
+    {"horse_id": "hrs_60821012", "horse": "Lady Skipworth", "chance_pct": 2.8, "reason": "Figure 49 is 5 lb above field average from a run 7 days ago; trainer 2/14"}
+  ], "checks": []},
+  {"race_id": "rac_32306023425", "changes": [
+    {"horse_id": "hrs_17395545860", "horse": "Miss Roxie Hart", "chance_pct": 6.0, "reason": "Trainer in form at 7/28 (25%) in the last 14 days"},
+    {"horse_id": "hrs_17392415817", "horse": "The Rusty Roleex", "chance_pct": 1.6, "reason": "Held up in a slow-pace race; hold-up horses underperform at 6f here; trainer 0/12"},
+    {"horse_id": "hrs_64488025", "horse": "Banter Inn Court", "chance_pct": 0.6, "reason": "Best figure 21, poor finishes, and a hold-up style that is unsuited by the pace and course"},
+    {"horse_id": "hrs_17393701836", "horse": "Massa Go Go", "chance_pct": 0.35, "reason": "Best figure 0, faded badly, and a hold-up style that is unsuited by the pace and course"}
+  ], "checks": []},
+  {"race_id": "rac_32306025362", "changes": [
+    {"horse_id": "hrs_56127722", "horse": "Slot", "chance_pct": 11.0, "reason": "Habitual leader likely to be taken on in a strong contested pace"},
+    {"horse_id": "hrs_64072302", "horse": "Dream Vega", "chance_pct": 11.0, "reason": "Recent figures 13 lb below mark; 13th of 16 last time; draw 9 with top weight"},
+    {"horse_id": "hrs_58316370", "horse": "Fair Y Isle", "chance_pct": 5.5, "reason": "Two eighths, with recent figures 13 lb below mark"},
+    {"horse_id": "hrs_43418081", "horse": "Addarella", "chance_pct": 4.0, "reason": "178-day break and a front-runner in a race with a contested lead"},
+    {"horse_id": "hrs_55794963", "horse": "Moonlight Mirage", "chance_pct": 3.6, "reason": "Hold-up style suits the strong contested pace; trainer 3/13 in 14 days"},
+    {"horse_id": "hrs_54059663", "horse": "Woolisle", "chance_pct": 4.0, "reason": "Recent figures 8 lb below mark; 7th of 7 last time"}
+  ], "checks": [
+    {"horse_id": "hrs_57439270", "horse": "Izzy Fast", "verdict": "BET", "reason": "Best figure 75 is 10 lb above field average, a recent 6f winner, and she sits prominent rather than disputing the lead"}
+  ]},
+  {"race_id": "rac_32306027299", "changes": [
+    {"horse_id": "hrs_64460235", "horse": "Hello Friend", "chance_pct": 31.0, "reason": "Hold-up style in a slow/tactical pace; winless in six"},
+    {"horse_id": "hrs_47807319", "horse": "Without Compromise", "chance_pct": 23.0, "reason": "Won his last two, figure 90 is 11 lb above field average, well handicapped by 10 lb"},
+    {"horse_id": "hrs_45475591", "horse": "Gemmari", "chance_pct": 11.0, "reason": "Best figure 66 is 13 lb below field average"},
+    {"horse_id": "hrs_33375090", "horse": "Highwind", "chance_pct": 5.5, "reason": "26th of 29 last time and faded (-4.4% finishing speed)"},
+    {"horse_id": "hrs_31117828", "horse": "Beauld As Brass", "chance_pct": 4.5, "reason": "462-day absence"}
+  ], "checks": []},
+  {"race_id": "rac_32306029236", "changes": [
+    {"horse_id": "hrs_37489732", "horse": "Beaming Light", "chance_pct": 10.5, "reason": "95-day break and a hold-up style in a slow-pace race"},
+    {"horse_id": "hrs_37367946", "horse": "Mooretown Lad", "chance_pct": 6.0, "reason": "Second last time, finished strongly (+4.0%), well handicapped by 7 lb"},
+    {"horse_id": "hrs_53960305", "horse": "Merapi", "chance_pct": 6.0, "reason": "Best figure 49 is 5 lb below field average; held up in a slow pace"}
+  ], "checks": [
+    {"horse_id": "hrs_44939573", "horse": "Teggy Lasso", "verdict": "BET", "reason": "Prominent style suits the slow pace, first-time hood and tongue tie, trainer 2/26, and no specific negatives"}
+  ]},
+  {"race_id": "rac_32306031173", "changes": [
+    {"horse_id": "hrs_66160934", "horse": "Gallant Pioneer", "chance_pct": 15.0, "reason": "Never placed (5657), 62-day break, carries 9 lb more than average; model 11.1%"},
+    {"horse_id": "hrs_62516580", "horse": "Clarissa Eclipse", "chance_pct": 19.5, "reason": "Best figure 53 is 9 lb above field average, from a course run; trainer 3/12"},
+    {"horse_id": "hrs_63810292", "horse": "Ragaire", "chance_pct": 17.5, "reason": "Second last time, finished strongly (+3.6%), first-time cheekpieces"},
+    {"horse_id": "hrs_57718038", "horse": "Musashi", "chance_pct": 8.5, "reason": "Recent figures 14 lb below mark; trainer 0/10; 10th of 11 last time"},
+    {"horse_id": "hrs_49141393", "horse": "Parole Officer", "chance_pct": 7.5, "reason": "Recent figures 7 lb below mark"},
+    {"horse_id": "hrs_55392834", "horse": "Ten Sixty Six", "chance_pct": 2.6, "reason": "Recent figures 27 lb below mark; ninth in last two"},
+    {"horse_id": "hrs_54027176", "horse": "Katalyst", "chance_pct": 2.2, "reason": "Faded last time, 12th of 14, figures 7 lb below mark, trainer 0/8"}
+  ], "checks": [
+    {"horse_id": "hrs_66160934", "horse": "Gallant Pioneer", "verdict": "SKIP", "reason": "Unplaced in all four starts (5657), 62 days off, top weight, and no figures to back up his rating; model 11.1%"}
+  ]},
+  {"race_id": "rac_32306033110", "changes": [
+    {"horse_id": "hrs_41565062", "horse": "Arlecchino's Rex", "chance_pct": 16.5, "reason": "Trainer 2/9, finished strongly last time (+3.2%), best figure 8 lb above field average, course winner at the trip"},
+    {"horse_id": "hrs_59116806", "horse": "Squiffy", "chance_pct": 13.0, "reason": "Best figure 58 is 14 lb above field average"},
+    {"horse_id": "hrs_42554225", "horse": "Louie The Legend", "chance_pct": 6.0, "reason": "138-day break, faded, poor recent finishes"},
+    {"horse_id": "hrs_51523864", "horse": "Six Blue", "chance_pct": 4.0, "reason": "Best figure 56 is 12 lb above field average, well handicapped by 6 lb, trainer 2/5"},
+    {"horse_id": "hrs_26874862", "horse": "Man Is King", "chance_pct": 2.3, "reason": "Recent figures 29 lb below mark"},
+    {"horse_id": "hrs_33660249", "horse": "Celebrating Ethel", "chance_pct": 1.8, "reason": "Recent figures 22 lb below mark; 10th of 11 last time"}
+  ], "checks": []}
+]}

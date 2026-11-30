@@ -1,0 +1,30 @@
+{
+ "ayr": {
+  "course": "Ayr",
+  "in": "/home/claude/racing-pipeline/store/2026-11-30/review/in_ayr.md",
+  "out": "/home/claude/racing-pipeline/store/2026-11-30/review/out_ayr.json",
+  "races": 8,
+  "checks": 4
+ },
+ "plumpton": {
+  "course": "Plumpton",
+  "in": "/home/claude/racing-pipeline/store/2026-11-30/review/in_plumpton.md",
+  "out": "/home/claude/racing-pipeline/store/2026-11-30/review/out_plumpton.json",
+  "races": 6,
+  "checks": 3
+ },
+ "kempton_aw": {
+  "course": "Kempton (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-11-30/review/in_kempton_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-11-30/review/out_kempton_aw.json",
+  "races": 9,
+  "checks": 4
+ },
+ "wolverhampton_aw": {
+  "course": "Wolverhampton (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-11-30/review/in_wolverhampton_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-11-30/review/out_wolverhampton_aw.json",
+  "races": 9,
+  "checks": 5
+ }
+}

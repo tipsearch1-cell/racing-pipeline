@@ -1,0 +1,57 @@
+{"meeting": "kempton_aw", "races": [
+  {"race_id": "rac_32305992433", "changes": [
+    {"horse_id": "hrs_52451777", "horse": "Superstorm", "chance_pct": 12.0, "reason": "Recent figures 11 lb below current mark (best 40) and trainer 0/5 last 14 days."},
+    {"horse_id": "hrs_49142121", "horse": "Telling Time", "chance_pct": 10.0, "reason": "Returns from a 181-day break with no recent figures supporting the price."},
+    {"horse_id": "hrs_54494363", "horse": "Wild Act", "chance_pct": 2.0, "reason": "Recent figures 13 lb below mark, faded last time, top weight 135 lb."}
+  ], "checks": [
+    {"horse_id": "hrs_56844060", "horse": "Based", "verdict": "BET", "reason": "Best recent figure 61 is 17 lb above field and 7 lb above his mark; finished strongly last time."}
+  ]},
+  {"race_id": "rac_32305994370", "changes": [
+    {"horse_id": "hrs_17395698138", "horse": "La Felicita", "chance_pct": 12.0, "reason": "Trainer in form, 7/28 (25%) last 14 days."}
+  ], "checks": []},
+  {"race_id": "rac_32305996307", "changes": [
+    {"horse_id": "hrs_17394549795", "horse": "Ivory Seraph", "chance_pct": 55.0, "reason": "Debut figure 71 is 22 lb above field average, over C&D 12 days ago."},
+    {"horse_id": "hrs_17394504946", "horse": "Mr Rocco", "chance_pct": 11.5, "reason": "Best figure 41 is 8 lb below field average and trainer 0/9 last 14 days."},
+    {"horse_id": "hrs_17395561505", "horse": "Watchem", "chance_pct": 5.0, "reason": "Debutant for a trainer 0/15 last 14 days."}
+  ], "checks": []},
+  {"race_id": "rac_32306490242", "changes": [
+    {"horse_id": "hrs_17394183702", "horse": "Zeuster", "chance_pct": 49.0, "reason": "Debut second with figure 50, 7 lb above field average; only one in field with a meaningful figure."}
+  ], "checks": []},
+  {"race_id": "rac_32305998244", "changes": [
+    {"horse_id": "hrs_17394168057", "horse": "Age of Reason", "chance_pct": 55.0, "reason": "Debut figure 84 is 32 lb above field average; trainer 5/12 (42%) last 14 days."},
+    {"horse_id": "hrs_17393057262", "horse": "Strike Force Max", "chance_pct": 6.0, "reason": "Lone front-runner likely to get an easy lead; figure 59 when second over C&D."},
+    {"horse_id": "hrs_17395457205", "horse": "Ever Since", "chance_pct": 4.8, "reason": "Finished strongly on debut (+2.2% finishing speed) for trainer 4/26."}
+  ], "checks": []},
+  {"race_id": "rac_32306000181", "changes": [
+    {"horse_id": "hrs_49821590", "horse": "Advancing", "chance_pct": 14.0, "reason": "Returns from 173-day break, unplaced in three of last four and faded last time."},
+    {"horse_id": "hrs_42163282", "horse": "Tilted Kilt", "chance_pct": 9.0, "reason": "114 days off, poor recent finishes and faded badly (-10.7%) last time."},
+    {"horse_id": "hrs_35938462", "horse": "Havana Touch", "chance_pct": 15.5, "reason": "Won last two (incl. here at 1m) and trainer 4/17 last 14 days."},
+    {"horse_id": "hrs_22033340", "horse": "Dhahabi", "chance_pct": 7.5, "reason": "Best figure 84 (8 lb above field) and 4 lb above current mark."},
+    {"horse_id": "hrs_57160194", "horse": "Adamlyi", "chance_pct": 8.0, "reason": "Won last time and finished strongly; prominent style suits expected slow pace (model 26.6%)."},
+    {"horse_id": "hrs_29227870", "horse": "Metal Merchant", "chance_pct": 4.0, "reason": "Poor recent finishes and hold-up style faces a steady gallop."}
+  ], "checks": [
+    {"horse_id": "hrs_52055038", "horse": "Crossbar", "verdict": "BET", "reason": "Second over C&D last time with figure 83 (7 lb above field); 35-day break is minor."}
+  ]},
+  {"race_id": "rac_32306002118", "changes": [
+    {"horse_id": "hrs_63551264", "horse": "Tempestra", "chance_pct": 32.0, "reason": "Held-up type with steady gallop expected, hard to come from off the pace."},
+    {"horse_id": "hrs_61975396", "horse": "Sister Cecilia", "chance_pct": 7.5, "reason": "Only prominent racer in a slow/tactical race where prominent racers are favoured."}
+  ], "checks": []},
+  {"race_id": "rac_32306004055", "changes": [
+    {"horse_id": "hrs_24065412", "horse": "Amazonian Dream", "chance_pct": 11.0, "reason": "Best figure 80 last time, 7 lb above mark, and finished strongly 13 days ago."},
+    {"horse_id": "hrs_45887737", "horse": "Star Chorus", "chance_pct": 6.5, "reason": "Recent figures 15 lb below mark, unplaced last two."},
+    {"horse_id": "hrs_31835181", "horse": "Twilight Fun", "chance_pct": 5.5, "reason": "Lone habitual front-runner may get an uncontested lead; figure 76 above field average."},
+    {"horse_id": "hrs_54059670", "horse": "From The Hip", "chance_pct": 2.5, "reason": "Recent figures 19 lb below mark and poor last two runs."},
+    {"horse_id": "hrs_20016500", "horse": "Tyger Bay", "chance_pct": 2.0, "reason": "Recent figures 12 lb below mark, aged 9."}
+  ], "checks": [
+    {"horse_id": "hrs_412693239", "horse": "Kiniro", "verdict": "BET", "reason": "Won C&D in October and figures 78/73 top the field; one sixth not enough to doubt him."}
+  ]},
+  {"race_id": "rac_32306005992", "changes": [
+    {"horse_id": "hrs_54494279", "horse": "Generous Rascal", "chance_pct": 17.0, "reason": "Seventh last time, recent figures 6 lb below mark, top weight 135 lb."},
+    {"horse_id": "hrs_35713769", "horse": "Macarone", "chance_pct": 12.0, "reason": "Won two of last three at 6f (figures 57-63), fit after 9 days; model 24.9%."},
+    {"horse_id": "hrs_60250176", "horse": "Preferred", "chance_pct": 7.0, "reason": "Best figure 71 is 11 lb above mark; first-time cheekpieces."},
+    {"horse_id": "hrs_53181380", "horse": "Gelato", "chance_pct": 5.2, "reason": "Recent figures 5 lb above mark and finished strongly last time."},
+    {"horse_id": "hrs_53994080", "horse": "Staniel Cay", "chance_pct": 9.0, "reason": "Declining form, best figure 56 is 6 lb below field, 41 days off."}
+  ], "checks": [
+    {"horse_id": "hrs_59186190", "horse": "Pedros Dream", "verdict": "BET", "reason": "Consistent placed form, 4 lb well handicapped and finished strongly last time."}
+  ]}
+]}

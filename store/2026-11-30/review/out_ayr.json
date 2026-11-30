@@ -1,0 +1,58 @@
+{"meeting": "ayr", "races": [
+  {"race_id": "rac_32306035047", "changes": [
+    {"horse_id": "hrs_39431539", "horse": "Jet Light", "chance_pct": 10.5, "reason": "Best figure 78 and OR 80 both well below field average; trainer 0/7 in 14 days; model 7.5%"},
+    {"horse_id": "hrs_50667351", "horse": "The Grey Venture", "chance_pct": 14.5, "reason": "Best recent figure 97, 13 lb above field average, and OR 12 lb above average"},
+    {"horse_id": "hrs_32653775", "horse": "Monochromix", "chance_pct": 12.0, "reason": "Figures 94/93 well above field average and prominent style suits the expected slow pace"},
+    {"horse_id": "hrs_41052137", "horse": "Burning It Up", "chance_pct": 9.0, "reason": "Trainer 0/13 in 14 days and jumping mistakes in 2 of last 5 plus an unseat"},
+    {"horse_id": "hrs_40096098", "horse": "Midnight Moonshine", "chance_pct": 4.0, "reason": "Unseated last time and held-up style is against a slow pace"},
+    {"horse_id": "hrs_34652324", "horse": "Jo Arengeot Bey Aa", "chance_pct": 3.4, "reason": "Jumping mistakes in 5 of last 5 runs and pulled up in 2 of last 5"},
+    {"horse_id": "hrs_51618595", "horse": "Wherearethejudges", "chance_pct": 1.6, "reason": "Pulled up last two starts, held up into a slow pace, top-weight risk"}
+  ], "checks": [
+    {"horse_id": "hrs_46483024", "horse": "Stay Hopeful", "verdict": "BET", "reason": "Form 122 with strong finishing speed and proven at the trip; jumping note is a minor concern outweighed by consistency"}
+  ]},
+  {"race_id": "rac_32306494116", "changes": [
+    {"horse_id": "hrs_19207909", "horse": "Tyson Fury", "chance_pct": 10.5, "reason": "Lone habitual leader likely to get an easy lead, won last time and top OR 120"}
+  ], "checks": []},
+  {"race_id": "rac_32306036984", "changes": [
+    {"horse_id": "hrs_17396176875", "horse": "Seanchai", "chance_pct": 20.5, "reason": "Returns from a 275-day break with no runs in data"},
+    {"horse_id": "hrs_17394127380", "horse": "Jackson Court", "chance_pct": 1.8, "reason": "Unseated last time and trainer 0/13 in 14 days"},
+    {"horse_id": "hrs_17396216509", "horse": "Camden Bard", "chance_pct": 6.5, "reason": "Returns from a 632-day break"}
+  ], "checks": []},
+  {"race_id": "rac_32306038921", "changes": [
+    {"horse_id": "hrs_19866749", "horse": "Le Grand Vert", "chance_pct": 11.5, "reason": "Form P684P9, recent figures 6 lb below mark, jumping mistakes; model only 6.2%"},
+    {"horse_id": "hrs_33975179", "horse": "Mickthesoldier", "chance_pct": 8.0, "reason": "Recent figures 8 lb below mark and comment calls him hard to fancy"},
+    {"horse_id": "hrs_48644561", "horse": "Coylton King", "chance_pct": 7.5, "reason": "222-day break, faded last time and fell/unseated in 2 of last 5"},
+    {"horse_id": "hrs_33260346", "horse": "Bollin Matilda", "chance_pct": 10.0, "reason": "Form 2212 before last, OR 11 lb above field average, model 15.9%"},
+    {"horse_id": "hrs_61012644", "horse": "Jet Noir", "chance_pct": 4.5, "reason": "Jumping mistakes in 3 of last 4 and ninth last time"},
+    {"horse_id": "hrs_34166573", "horse": "Raceview Road", "chance_pct": 4.3, "reason": "Pulled up in each of last two starts"}
+  ], "checks": [
+    {"horse_id": "hrs_19866749", "horse": "Le Grand Vert", "verdict": "SKIP", "reason": "Poor recent form (P684P9), figures below mark and jumping errors"}
+  ]},
+  {"race_id": "rac_32306040858", "changes": [
+    {"horse_id": "hrs_48323296", "horse": "Platin Moon", "chance_pct": 13.0, "reason": "Likely to be taken on for the lead in a strong pace; figures below field average; trainer 0/13"},
+    {"horse_id": "hrs_24028746", "horse": "Netywell", "chance_pct": 8.0, "reason": "268-day layoff and likely to be taken on for the lead"},
+    {"horse_id": "hrs_28903798", "horse": "From The Clouds", "chance_pct": 6.5, "reason": "Recent figures 10 lb below mark and contested lead"},
+    {"horse_id": "hrs_28014091", "horse": "Cossack Chach", "chance_pct": 6.2, "reason": "Recent figures 7 lb below current mark"}
+  ], "checks": []},
+  {"race_id": "rac_32306042795", "changes": [
+    {"horse_id": "hrs_61911556", "horse": "Westin Pimpernel", "chance_pct": 14.0, "reason": "Best figure 81 is 7 lb below field average and 9 lb below mark after a win; model 8.0%"},
+    {"horse_id": "hrs_27068048", "horse": "Heritier", "chance_pct": 5.5, "reason": "Best figure 16 lb below field average, poor recent finishes"},
+    {"horse_id": "hrs_58596692", "horse": "Big Jon", "chance_pct": 4.0, "reason": "Yard 0/23 in 14 days, 267-day break, poor form"},
+    {"horse_id": "hrs_29622495", "horse": "Lunar Contact", "chance_pct": 2.0, "reason": "Unseated in each of last two outings"}
+  ], "checks": [
+    {"horse_id": "hrs_61911556", "horse": "Westin Pimpernel", "verdict": "SKIP", "reason": "Raised off a 22-runner win, figures 9 lb below mark and below field average"}
+  ]},
+  {"race_id": "rac_32306044732", "changes": [
+    {"horse_id": "hrs_37520952", "horse": "Kap Boy", "chance_pct": 16.0, "reason": "227-day absence, first run over fences, faded last time under top weight"},
+    {"horse_id": "hrs_42452186", "horse": "Jehol de Thaix", "chance_pct": 13.5, "reason": "Jumping mistakes in 3 of last 3, first run over fences, 224-day break"},
+    {"horse_id": "hrs_38203060", "horse": "Rock On Jet", "chance_pct": 13.0, "reason": "Lone front-runner may get an uncontested lead; placed in recent chases"},
+    {"horse_id": "hrs_45855404", "horse": "Buzz Iceclear", "chance_pct": 7.5, "reason": "Recent figures 11 lb below mark, faded and poor recent finishes"},
+    {"horse_id": "hrs_51272760", "horse": "Le Coup d'Envoi", "chance_pct": 4.2, "reason": "Recent figures 14 lb below mark; trainer 0/13"}
+  ], "checks": [
+    {"horse_id": "hrs_37520952", "horse": "Kap Boy", "verdict": "SKIP", "reason": "Fence debut after 227 days off with 168 lb; faded last time"}
+  ]},
+  {"race_id": "rac_32306046669", "changes": [
+    {"horse_id": "hrs_17394715632", "horse": "Cool Companion", "chance_pct": 23.5, "reason": "Only run was an unseat and returns from 205 days off"},
+    {"horse_id": "hrs_57504363", "horse": "Milano Lady", "chance_pct": 3.0, "reason": "Second last time with strong finishing speed (+3.4%), 7 lb mares' allowance"}
+  ], "checks": []}
+]}
