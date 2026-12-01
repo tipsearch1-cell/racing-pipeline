@@ -1,19 +1,19 @@
 {
  "day": "2026-11-30",
- "generated_utc": "2026-11-30T09:00:23+00:00",
+ "generated_utc": "2026-12-01T08:42:07+00:00",
  "eligible_races_processed": 32,
  "races_on_card": 32,
  "model_E_predictions": 32,
  "model_D2_predictions": 32,
  "capture_0900": true,
  "capture_evening_races": 32,
- "sweep_snapshots": 0,
+ "sweep_snapshots": 4,
  "archive_verification": "OK",
  "model_hash_ok": true,
  "timestamp_violations": 0,
  "mapping_errors": 0,
  "exclusion_reasons": {},
- "valid_prospective_races_to_date": 366,
+ "valid_prospective_races_to_date": 390,
  "next_look": 1000,
  "note": "No outcome statistics are computed before a pre-registered look (spec)."
 }
