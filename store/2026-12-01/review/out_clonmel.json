@@ -1,0 +1,58 @@
+{"meeting": "clonmel", "races": [
+  {"race_id": "rac_32306188070", "changes": [
+    {"horse_id": "hrs_52495618", "horse": "Nells Princess", "chance_pct": 13.0, "reason": "Returns from 185-day break, form 150-6P with a PU last time, trainer 0/4 in 14 days; lone lead only partial offset"},
+    {"horse_id": "hrs_52055619", "horse": "Elite Ocean", "chance_pct": 14.0, "reason": "Best recent figure 99 is 10 lb above field average"},
+    {"horse_id": "hrs_39699051", "horse": "Attaho", "chance_pct": 7.0, "reason": "Returns from 400-day break, pulled up last time, trainer 0/7"},
+    {"horse_id": "hrs_60343430", "horse": "Felix Unger", "chance_pct": 10.0, "reason": "274-day break and first run over hurdles outweigh first-time hood"}
+  ], "checks": [
+    {"horse_id": "hrs_17394710417", "horse": "The Stags", "verdict": "BET", "reason": "Best recent figure 94 (5 lb above field), finished strongly last time, trainer 9/77; no specific negative beyond light sample"}
+  ]},
+  {"race_id": "rac_32306190007", "changes": [
+    {"horse_id": "hrs_38449915", "horse": "Volez Vous", "chance_pct": 11.0, "reason": "Comment says hard to fancy, yard 1/30, OR 11 lb below field, jumping mistakes in 2 of 5, likely taken on for the lead"},
+    {"horse_id": "hrs_35446369", "horse": "Theanniversary Man", "chance_pct": 11.0, "reason": "Won 17 Nov with fig 89 (best in field by 6 lb), has won at trip"},
+    {"horse_id": "hrs_17391510493", "horse": "That's It Girl", "chance_pct": 2.8, "reason": "Recent figures 9 lb below mark, form 800"},
+    {"horse_id": "hrs_41090917", "horse": "Comanche Moon", "chance_pct": 6.0, "reason": "199-day break, poor recent finishes, jumping mistakes in 2 of 4"},
+    {"horse_id": "hrs_59928582", "horse": "Brackens Jet", "chance_pct": 5.5, "reason": "245-day break and form 077- (comment: hard to fancy)"}
+  ], "checks": [
+    {"horse_id": "hrs_38449915", "horse": "Volez Vous", "verdict": "SKIP", "reason": "Comment negative (winless in five, yard 1/30), jumping errors and contested pace undermine favouritism"}
+  ]},
+  {"race_id": "rac_32306191944", "changes": [
+    {"horse_id": "hrs_37701594", "horse": "Way Down South", "chance_pct": 6.5, "reason": "Won last time (chase fig 104), finished strongly, prominent racer suited by slow pace; model 30.5%"},
+    {"horse_id": "hrs_43605555", "horse": "More Coko", "chance_pct": 16.0, "reason": "109-day break, hold-up style vs slow pace, first hurdle run in data"},
+    {"horse_id": "hrs_23111319", "horse": "Krabat", "chance_pct": 1.7, "reason": "190-day break, aged 11, held up in a slow-paced race"}
+  ], "checks": []},
+  {"race_id": "rac_32306193881", "changes": [
+    {"horse_id": "hrs_57223460", "horse": "Leonard Vallis", "chance_pct": 17.0, "reason": "Fell on only hurdles run in data last time"},
+    {"horse_id": "hrs_48643980", "horse": "Reckless", "chance_pct": 14.0, "reason": "OR 116 (13 lb above field), fig 103, good recent finishes for Elliott (9/77)"},
+    {"horse_id": "hrs_49757778", "horse": "Le Vent d'Ex", "chance_pct": 8.5, "reason": "Best figure 112 (15 lb above field), two recent seconds; hold-up style tempers it"},
+    {"horse_id": "hrs_17389452654", "horse": "Blue Johnl", "chance_pct": 8.0, "reason": "Improving figures 94 then 104, second last time"}
+  ], "checks": []},
+  {"race_id": "rac_32306585155", "changes": [
+    {"horse_id": "hrs_34457150", "horse": "Vision De Maine", "chance_pct": 5.5, "reason": "Pulled up in 3 of last 3 jumps runs"},
+    {"horse_id": "hrs_53081175", "horse": "Where Are You Now", "chance_pct": 8.0, "reason": "Recent figures 11 lb below mark, jumping mistakes in 3 of 5, form -67PU4"},
+    {"horse_id": "hrs_7000000735", "horse": "Walkineezy", "chance_pct": 6.5, "reason": "Best figure 101 (14 lb above field), improving 6-4-3"},
+    {"horse_id": "hrs_43228115", "horse": "Faerie Tales", "chance_pct": 2.0, "reason": "Figures 12 lb below mark, best fig 14 lb below field"}
+  ], "checks": [
+    {"horse_id": "hrs_61911479", "horse": "Lord De Choisel", "verdict": "BET", "reason": "Won last time with fig 90 over trip and going; model 13.4% matches market"}
+  ]},
+  {"race_id": "rac_32306195818", "changes": [
+    {"horse_id": "hrs_23490061", "horse": "Finnians Row", "chance_pct": 5.5, "reason": "Won last time with fig 90 (10 lb above field), three wins in last five"},
+    {"horse_id": "hrs_57654527", "horse": "John Dixen", "chance_pct": 3.5, "reason": "Lone habitual front-runner, may get an uncontested lead"},
+    {"horse_id": "hrs_39978204", "horse": "Finnicky Filly", "chance_pct": 2.0, "reason": "Best figure 61 (19 lb below field), figures 11 lb below mark"}
+  ], "checks": [
+    {"horse_id": "hrs_52897285", "horse": "The Cobblers Wife", "verdict": "BET", "reason": "Runner-up last two, has won at trip, quick 14-day turnaround; no specific negative"}
+  ]},
+  {"race_id": "rac_32306197755", "changes": [
+    {"horse_id": "hrs_50188432", "horse": "Potters Pal", "chance_pct": 19.0, "reason": "Best figure 112 (12 lb above field), 4 lb well handicapped, finished strongly"},
+    {"horse_id": "hrs_54644541", "horse": "Courtbrack Boy", "chance_pct": 16.5, "reason": "Won last time at Clonmel, lone front-runner may get an easy lead"},
+    {"horse_id": "hrs_41013952", "horse": "Space Warrior", "chance_pct": 6.0, "reason": "OR 16 lb below field, winless in six, poor recent finishes"},
+    {"horse_id": "hrs_40493803", "horse": "Haveigotnewsforyou", "chance_pct": 3.8, "reason": "176-day break, trainer 0/13, unseat in last 3"}
+  ], "checks": [
+    {"horse_id": "hrs_50188432", "horse": "Potters Pal", "verdict": "BET", "reason": "Top figure in field, well handicapped, good recent form at the trip"}
+  ]},
+  {"race_id": "rac_32306199692", "changes": [
+    {"horse_id": "hrs_51186009", "horse": "Straight John", "chance_pct": 9.0, "reason": "Pulled up last time, likely to be taken on in a strongly contested lead"},
+    {"horse_id": "hrs_39431777", "horse": "Kir", "chance_pct": 9.0, "reason": "Habitual leader likely to be taken on with 5 front-runners"},
+    {"horse_id": "hrs_50875181", "horse": "Grey Jude", "chance_pct": 7.5, "reason": "216-day break, faded last time, first run over fences"}
+  ], "checks": []}
+]}

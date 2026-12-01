@@ -1,0 +1,46 @@
+{"meeting": "southwell", "races": [
+  {"race_id": "rac_32306124149", "changes": [
+    {"horse_id": "hrs_29522535", "horse": "Ballymackie", "chance_pct": 33.0, "reason": "Returns from a 294-day absence carrying 161lb; model 29.1% below market"},
+    {"horse_id": "hrs_32075365", "horse": "Irandando Has", "chance_pct": 10.0, "reason": "Recent figures 9lb below current mark, faded last time (-2.3%), PU two back"},
+    {"horse_id": "hrs_57942031", "horse": "Nice One Eric", "chance_pct": 10.0, "reason": "Back-to-back pull-ups (PU in 2 of last 4 jumps runs)"},
+    {"horse_id": "hrs_24758636", "horse": "William Cody", "chance_pct": 3.5, "reason": "Recent figures 13lb below current mark; best fig 102 is 6lb below field average"}
+  ], "checks": []},
+  {"race_id": "rac_32306126086", "changes": [
+    {"horse_id": "hrs_28400099", "horse": "Gambie Tiep", "chance_pct": 18.0, "reason": "Winless recently, last-run figure 76 is 7lb below his mark of 83; model only 13.7%"},
+    {"horse_id": "hrs_412694072", "horse": "Livy's Lad", "chance_pct": 19.0, "reason": "Returns from 258-day break after fading (-3.7%) when fifth last time"},
+    {"horse_id": "hrs_32568592", "horse": "Orbys River", "chance_pct": 10.0, "reason": "Recent figures 13lb below mark, seventh last time and quick back after 7 days"},
+    {"horse_id": "hrs_50402345", "horse": "Quinta Brigada", "chance_pct": 8.0, "reason": "Won last time finishing strongly (+3.0%) and has won at this trip; model 13.1%"}
+  ], "checks": [
+    {"horse_id": "hrs_28400099", "horse": "Gambie Tiep", "verdict": "SKIP", "reason": "Figures 7lb below his mark, fifth of five last time and winless in recent starts"}
+  ]},
+  {"race_id": "rac_32306128023", "changes": [
+    {"horse_id": "hrs_34571600", "horse": "Hell Hound", "chance_pct": 22.0, "reason": "Trainer 0 from 17 in last 14 days and returns from a 195-day break"},
+    {"horse_id": "hrs_33774482", "horse": "Latenightrumble", "chance_pct": 14.0, "reason": "Won last time finishing strongly (+4.4%), top-rated on OR; model 28.3%"}
+  ], "checks": []},
+  {"race_id": "rac_32306129960", "changes": [
+    {"horse_id": "hrs_17395921340", "horse": "Achille de Maine", "chance_pct": 21.0, "reason": "Trainer in hot form, 28 wins from 111 (25%) in last 14 days"},
+    {"horse_id": "hrs_17394072101", "horse": "Home Preserves", "chance_pct": 15.0, "reason": "Unseated last time and pulled up before that, returns after 219 days"},
+    {"horse_id": "hrs_17395413399", "horse": "Miretix du Moulin", "chance_pct": 16.0, "reason": "Last-run NH Flat figure 110 is the best in the field, ran 17 days ago"},
+    {"horse_id": "hrs_17395019145", "horse": "Gaoithe", "chance_pct": 6.5, "reason": "NH Flat figure 106 at Sandown is second best in field; model 11.6%"},
+    {"horse_id": "hrs_17396323938", "horse": "Coast Path", "chance_pct": 4.0, "reason": "Won last time out and first-time tongue tie"}
+  ], "checks": [
+    {"horse_id": "hrs_17393571461", "horse": "Idaho Road", "verdict": "BET", "reason": "Second on only start; 233-day break is shared by several rivals and no specific form negative"}
+  ]},
+  {"race_id": "rac_32306131897", "changes": [
+    {"horse_id": "hrs_59150637", "horse": "Loveable Reprobate", "chance_pct": 16.0, "reason": "Returns from a 284-day break, only one run in data"},
+    {"horse_id": "hrs_51434320", "horse": "Maskarvel", "chance_pct": 16.0, "reason": "Consistent placings (2-3-2 last three over hurdles), OR 107; model 27.4%"}
+  ], "checks": []},
+  {"race_id": "rac_32306133834", "changes": [
+    {"horse_id": "hrs_33110504", "horse": "Mr Mackay", "chance_pct": 17.0, "reason": "Best figure 113 is 6lb above field average and finished strongly (+2.6%) when second"},
+    {"horse_id": "hrs_39848599", "horse": "Crystal Glance", "chance_pct": 12.5, "reason": "Best figure 113 is 6lb above field average and finished strongly (+2.9%)"},
+    {"horse_id": "hrs_34268878", "horse": "Looking As You Are", "chance_pct": 7.5, "reason": "Recent figures 11lb below current mark, eighth last time"},
+    {"horse_id": "hrs_29622411", "horse": "Court Cian", "chance_pct": 5.0, "reason": "Recent figures 13lb below mark and faded (-4.4%) when seventh last time"},
+    {"horse_id": "hrs_51091054", "horse": "King Jon Oliver", "chance_pct": 5.0, "reason": "Pulled up in 3 of last 5 with jumping mistakes noted in 3 of last 5"},
+    {"horse_id": "hrs_21650580", "horse": "Dartan", "chance_pct": 1.8, "reason": "Recent jumps figure 114 is 7lb above field average"}
+  ], "checks": []},
+  {"race_id": "rac_32306135771", "changes": [
+    {"horse_id": "hrs_58931152", "horse": "Pippin's Legend", "chance_pct": 27.0, "reason": "Won last time finishing strongly (+5.5%), best figure 101 is 15lb above field average"},
+    {"horse_id": "hrs_412694884", "horse": "Jukebox Joker", "chance_pct": 6.0, "reason": "210-day break, trainer 1 from 26, and likely to be taken on for the lead"},
+    {"horse_id": "hrs_39059783", "horse": "Calibos", "chance_pct": 3.0, "reason": "Faded badly last time (-10.7%) and likely to be taken on for the lead"}
+  ], "checks": []}
+]}

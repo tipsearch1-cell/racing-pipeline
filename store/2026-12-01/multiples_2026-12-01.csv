@@ -1,0 +1,6 @@
+day,off_uk,course,race_id,horse,horse_id,best_price,median,bookmaker,price,also_ok_at,bet_id,bet_type,n_lines,stake_per_line,total_stake
+2026-12-01,4:30,Kempton (AW),rac_32306102842,Valdoro,hrs_64487948,3.75,3.75,Betfred,3.75,"Bet Victor 3.75, William Hill 3.75",2026-12-01-Betfred-1,Lucky 15,15,0.5,7.5
+2026-12-01,4:45,Wolverhampton (AW),rac_32306139645,Pride's Queen,hrs_64968029,4.0,4.0,Betfred,4.0,William Hill 4,2026-12-01-Betfred-1,Lucky 15,15,0.5,7.5
+2026-12-01,6:30,Kempton (AW),rac_32306110590,Chilli King,hrs_63323694,3.5,3.5,Betfred,3.5,"Bet Victor 3.5, William Hill 3.5",2026-12-01-Betfred-1,Lucky 15,15,0.5,7.5
+2026-12-01,6:45,Wolverhampton (AW),rac_32306145456,Midnight's Dream,hrs_36207563,4.0,4.0,Betfred,4.0,William Hill 4,2026-12-01-Betfred-1,Lucky 15,15,0.5,7.5
+2026-12-01,7:15,Wolverhampton (AW),rac_32306147393,Chalk Mountain,hrs_31631355,5.0,5.0,Betfred,5.0,William Hill 5,2026-12-01-Betfred-single,Single only (no partner leg),1,0.5,0.5

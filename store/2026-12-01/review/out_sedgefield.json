@@ -1,0 +1,40 @@
+{"meeting": "sedgefield", "races": [
+  {"race_id": "rac_32306112527", "changes": [
+    {"horse_id": "hrs_58843974", "horse": "Elated", "chance_pct": 20.0, "reason": "First-time tongue tie and pace data says lone leader likely to get an uncontested lead; consistent runner-up form 32F222"},
+    {"horse_id": "hrs_26408648", "horse": "Yashin", "chance_pct": 3.0, "reason": "Trainer 0/10 last 14 days and faded last time (-6.4% finishing speed)"}
+  ], "checks": []},
+  {"race_id": "rac_32306114464", "changes": [
+    {"horse_id": "hrs_62549242", "horse": "Midday Rendezvous", "chance_pct": 39.0, "reason": "Returns from 225-day break, first run over hurdles, and hold-up style faces a steady pace"},
+    {"horse_id": "hrs_37110850", "horse": "Brosna Town", "chance_pct": 38.0, "reason": "Trainer 0/10 last 14 days and jumping mistakes noted in 3 of last 5 runs"}
+  ], "checks": []},
+  {"race_id": "rac_32306116401", "changes": [
+    {"horse_id": "hrs_52741367", "horse": "Alidam", "chance_pct": 20.0, "reason": "Recent figures 6 lb below current mark, top weight 168 lb, winless in last five; form model only 7.2%"},
+    {"horse_id": "hrs_58099321", "horse": "Diaduit Buachaill", "chance_pct": 13.0, "reason": "First run over fences, top weight 168 lb and recent figures 6 lb below mark"},
+    {"horse_id": "hrs_33478809", "horse": "Knacker Trapper", "chance_pct": 14.5, "reason": "Won last time over this course 18 days ago and finished strongly (+2.7%)"},
+    {"horse_id": "hrs_40786081", "horse": "Kaviar Wood", "chance_pct": 7.0, "reason": "Pulled up last time, fell two runs back, yard 1/26 lately"},
+    {"horse_id": "hrs_57470154", "horse": "Double Indemnity", "chance_pct": 9.0, "reason": "Wind surgery and one of only two likely leaders in an even pace; form model 12.7%"},
+    {"horse_id": "hrs_55148625", "horse": "Ms Cindy Kate", "chance_pct": 4.0, "reason": "First run over fences, recent figures 8 lb below mark and best figure 8 lb below field"}
+  ], "checks": [
+    {"horse_id": "hrs_52741367", "horse": "Alidam", "verdict": "SKIP", "reason": "Recent figures 6 lb below his mark under top weight and winless in last five; model 7.2% vs market 24.8%"}
+  ]},
+  {"race_id": "rac_32306118338", "changes": [
+    {"horse_id": "hrs_32030768", "horse": "Always Busy", "chance_pct": 24.0, "reason": "Returns from 144-day break under 168 lb top weight and faded last time (-5.8%)"},
+    {"horse_id": "hrs_61171838", "horse": "Wings of Arion", "chance_pct": 14.7, "reason": "275-day absence, first run over fences, poor recent placings and hold-up style in a steady pace"},
+    {"horse_id": "hrs_24819662", "horse": "Walkinthewoods", "chance_pct": 4.0, "reason": "Jumping a major risk: unseated last time, fell/refused before that"}
+  ], "checks": [
+    {"horse_id": "hrs_49577955", "horse": "C'Mon So", "verdict": "BET", "reason": "In-form (won two back, second last time, best figure in field), finished strongly; model 32.2% supports market"}
+  ]},
+  {"race_id": "rac_32306120275", "changes": [
+    {"horse_id": "hrs_25027233", "horse": "Langton Wold", "chance_pct": 18.0, "reason": "Trainer 0/10 last 14 days, unseated in 1 of last 4 jumps runs; form model only 10.2%"},
+    {"horse_id": "hrs_24758650", "horse": "Clean Getaway", "chance_pct": 20.0, "reason": "Recent figures 4 lb above his mark (well handicapped), finished strongly last time, course winner"},
+    {"horse_id": "hrs_35336427", "horse": "Character Testing", "chance_pct": 15.5, "reason": "Lone habitual front-runner likely to get an easy lead; best recent figure 99 tops field"},
+    {"horse_id": "hrs_21327733", "horse": "Zamond", "chance_pct": 13.0, "reason": "First four in each of last six with best figure 96 above field average"},
+    {"horse_id": "hrs_50401666", "horse": "Lights Go Down", "chance_pct": 7.0, "reason": "Returns from 257-day break carrying 168 lb top weight"}
+  ], "checks": [
+    {"horse_id": "hrs_25027233", "horse": "Langton Wold", "verdict": "SKIP", "reason": "Trainer 0/10 in last 14 days and a recent unseat; model rates him only 10.2%"}
+  ]},
+  {"race_id": "rac_32306122212", "changes": [
+    {"horse_id": "hrs_17396308293", "horse": "Mere Scutcheon", "chance_pct": 27.0, "reason": "Trainer in form, 4/17 (24%) last 14 days"},
+    {"horse_id": "hrs_17396307250", "horse": "Danger House", "chance_pct": 4.3, "reason": "Returns from 211-day break with only P-6 form"}
+  ], "checks": []}
+]}

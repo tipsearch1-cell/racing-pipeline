@@ -1,0 +1,37 @@
+{
+ "clonmel": {
+  "course": "Clonmel",
+  "in": "/home/claude/racing-pipeline/store/2026-12-01/review/in_clonmel.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-01/review/out_clonmel.json",
+  "races": 8,
+  "checks": 5
+ },
+ "southwell": {
+  "course": "Southwell",
+  "in": "/home/claude/racing-pipeline/store/2026-12-01/review/in_southwell.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-01/review/out_southwell.json",
+  "races": 7,
+  "checks": 2
+ },
+ "sedgefield": {
+  "course": "Sedgefield",
+  "in": "/home/claude/racing-pipeline/store/2026-12-01/review/in_sedgefield.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-01/review/out_sedgefield.json",
+  "races": 6,
+  "checks": 3
+ },
+ "kempton_aw": {
+  "course": "Kempton (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-01/review/in_kempton_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-01/review/out_kempton_aw.json",
+  "races": 9,
+  "checks": 4
+ },
+ "wolverhampton_aw": {
+  "course": "Wolverhampton (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-01/review/in_wolverhampton_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-01/review/out_wolverhampton_aw.json",
+  "races": 9,
+  "checks": 6
+ }
+}
