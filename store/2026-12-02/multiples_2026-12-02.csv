@@ -1,0 +1,9 @@
+day,off_uk,course,race_id,horse,horse_id,best_price,median,bookmaker,price,also_ok_at,bet_id,bet_type,n_lines,stake_per_line,total_stake
+2026-12-02,3:00,Southwell (AW),rac_32306250054,Toastmaster,hrs_50434762,3.25,3.25,Betfred,3.25,William Hill 3.25,2026-12-02-Betfred-1,Lucky 15,15,0.5,7.5
+2026-12-02,4:30,Southwell (AW),rac_32306253928,Mehmar,hrs_30208255,3.25,3.0,Betfred,3.25,William Hill 3,2026-12-02-Betfred-1,Lucky 15,15,0.5,7.5
+2026-12-02,4:50,Newcastle (AW),rac_32306234558,Frankies Dream,hrs_42226156,4.5,4.33,Betfred,4.33,William Hill 4.5,2026-12-02-Betfred-1,Lucky 15,15,0.5,7.5
+2026-12-02,5:30,Southwell (AW),rac_32306257802,So Darn Hot,hrs_41442072,3.25,3.25,Betfred,3.25,"Bet Victor 3.25, William Hill 3.25",2026-12-02-Betfred-1,Lucky 15,15,0.5,7.5
+2026-12-02,6:20,Newcastle (AW),rac_32306616147,Cavallo Pazzo,hrs_30469544,4.33,4.33,Betfred,4.33,William Hill 4.33,2026-12-02-Betfred-2,Trixie (3 doubles + treble),4,0.5,2.0
+2026-12-02,6:50,Newcastle (AW),rac_32306240369,Prosperitas,hrs_43508451,3.25,3.25,Betfred,3.25,William Hill 3.25,2026-12-02-Betfred-2,Trixie (3 doubles + treble),4,0.5,2.0
+2026-12-02,7:20,Newcastle (AW),rac_32306242306,Uncle Sam,hrs_412652982,3.5,3.25,Betfred,3.5,"Bet Victor 3.25, William Hill 3.25",2026-12-02-Betfred-2,Trixie (3 doubles + treble),4,0.5,2.0
+2026-12-02,1:55,Southwell (AW),rac_32306246180,Sycamore Gap,hrs_38648876,3.75,3.75,William Hill,3.75,,2026-12-02-William Hill-single,Single only (no partner leg),1,0.5,0.5

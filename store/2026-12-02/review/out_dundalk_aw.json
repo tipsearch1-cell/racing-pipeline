@@ -1,0 +1,63 @@
+{"meeting": "dundalk_aw", "races": [
+  {"race_id": "rac_32306259739", "changes": [
+    {"horse_id": "hrs_17390487310", "horse": "New World Order", "chance_pct": 18.0, "reason": "Held up (led 5%) into a slow/tactical pace; only 2 runs in data and model 11.6% well below market"},
+    {"horse_id": "hrs_17392272926", "horse": "Sonny Hayes", "chance_pct": 7.0, "reason": "Prominent racer (led 38%) suits the slow pace with no established front-runner; model 14.6%"},
+    {"horse_id": "hrs_17391308151", "horse": "Kilcullen", "chance_pct": 7.5, "reason": "Held up into a steady gallop, hard to close; 76 days off; model 3.6%"},
+    {"horse_id": "hrs_17393027015", "horse": "Yacht Club", "chance_pct": 0.9, "reason": "Best figure 31, 19 lb below field average; 13/13 on only run"},
+    {"horse_id": "hrs_7000000567", "horse": "Nando The Great", "chance_pct": 0.7, "reason": "Returns from 110-day break, held up into slow pace, form 00"}
+  ], "checks": [
+    {"horse_id": "hrs_17390487310", "horse": "New World Order", "verdict": "SKIP", "reason": "Hold-up style against a slow pace and very lightly raced (model 11.6%)"}
+  ]},
+  {"race_id": "rac_32306261676", "changes": [
+    {"horse_id": "hrs_42296870", "horse": "Daler", "chance_pct": 10.5, "reason": "142 lb from stall 15, seventh last time and faded (-2.1% finishing speed)"},
+    {"horse_id": "hrs_30123702", "horse": "Apache Outlaw", "chance_pct": 8.5, "reason": "Won two starts back (fig 77), OR 81 is 12 lb above field average; model 15.4%"},
+    {"horse_id": "hrs_30540783", "horse": "Wiltshire", "chance_pct": 4.0, "reason": "Form 100000 with poor recent finishing positions and faded last time (-4.6%)"},
+    {"horse_id": "hrs_39604719", "horse": "Jolly Jack Tar", "chance_pct": 4.0, "reason": "89-day absence after two unplaced runs; faded -5.3% last time"},
+    {"horse_id": "hrs_59246964", "horse": "Sayonara", "chance_pct": 1.8, "reason": "Trainer 0/12 last 14 days; best figure 16 lb below field average"},
+    {"horse_id": "hrs_18518927", "horse": "Notforalongtime", "chance_pct": 1.5, "reason": "Best recent figure 15, 47 lb below field average; 14/14 last time"},
+    {"horse_id": "hrs_31188213", "horse": "Hasiyna", "chance_pct": 1.0, "reason": "OR 36, 33 lb below field average; trainer 0/15 last 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32306263613", "changes": [
+    {"horse_id": "hrs_65225258", "horse": "Avalon Queen", "chance_pct": 23.0, "reason": "Returns from a 125-day break; model 19.7% below market"},
+    {"horse_id": "hrs_65869594", "horse": "The Pipeman", "chance_pct": 30.0, "reason": "Won last time over 7f at Dundalk, finished strongly (+2.6%), OR 95 tops field; model 34.1%"},
+    {"horse_id": "hrs_62168071", "horse": "Edward Thatch", "chance_pct": 17.0, "reason": "213-day absence, fitness the question per comment; only 2 runs"}
+  ], "checks": [
+    {"horse_id": "hrs_65225258", "horse": "Avalon Queen", "verdict": "SKIP", "reason": "125 days off and model rates her below The Pipeman"}
+  ]},
+  {"race_id": "rac_32306265550", "changes": [
+    {"horse_id": "hrs_50282106", "horse": "Go Out", "chance_pct": 16.0, "reason": "Held up (led 8%) into slow/tactical pace; model 10.8% about half the market"},
+    {"horse_id": "hrs_47868625", "horse": "Jazzit", "chance_pct": 14.5, "reason": "Won last time with rising figures 56-60-64 over C&D; trainer 1/5"},
+    {"horse_id": "hrs_53181415", "horse": "Lahore Da King", "chance_pct": 8.0, "reason": "Winless in six, eighth last time, back from 54 days; model 4.3%"},
+    {"horse_id": "hrs_63551180", "horse": "Coasting", "chance_pct": 7.0, "reason": "Recent figures 8 lb below current mark (high in weights)"},
+    {"horse_id": "hrs_32597908", "horse": "Brewing", "chance_pct": 2.5, "reason": "Figures 10 lb below mark, poor recent finishes, held up into slow pace"},
+    {"horse_id": "hrs_23208948", "horse": "Darkdeserthighway", "chance_pct": 2.4, "reason": "Winless in six and held up into a steady gallop"},
+    {"horse_id": "hrs_21676816", "horse": "Ransom", "chance_pct": 1.0, "reason": "264-day break, faded -15.7% last time, aged 9"}
+  ], "checks": [
+    {"horse_id": "hrs_50282106", "horse": "Go Out", "verdict": "SKIP", "reason": "Hold-up runner against a slow pace and model rates him well below market"}
+  ]},
+  {"race_id": "rac_32306267487", "changes": [
+    {"horse_id": "hrs_30208178", "horse": "Phil's Dream", "chance_pct": 7.0, "reason": "Comment: hard to fancy, yard 1/20, draw 16; model 3.7%"},
+    {"horse_id": "hrs_43859977", "horse": "Chester Nimitz", "chance_pct": 10.0, "reason": "Best figure 65, 11 lb above field average and 6 lb well handicapped"},
+    {"horse_id": "hrs_51897622", "horse": "This Guy", "chance_pct": 5.0, "reason": "166-day absence after six unplaced runs"},
+    {"horse_id": "hrs_16763194", "horse": "Hero Of The Hour", "chance_pct": 3.8, "reason": "130 days off, aged 9"},
+    {"horse_id": "hrs_57255065", "horse": "Caislean Ni Cuan", "chance_pct": 2.5, "reason": "Lone habitual leader, may get an uncontested lead"},
+    {"horse_id": "hrs_45255931", "horse": "Perfect Base", "chance_pct": 3.3, "reason": "Poor recent finishes, 140 lb from stall 14 after 40 days"},
+    {"horse_id": "hrs_35499513", "horse": "Platino Bianco", "chance_pct": 3.5, "reason": "Seventh last time 63 days ago; comment says hard to fancy"}
+  ], "checks": [
+    {"horse_id": "hrs_55700785", "horse": "The Cosy Corner", "verdict": "BET", "reason": "Won last time, figures 8 lb above mark, good recent positions; no specific negative"}
+  ]},
+  {"race_id": "rac_32306269424", "changes": [
+    {"horse_id": "hrs_66399466", "horse": "Pennsylvania Ave", "chance_pct": 13.5, "reason": "Recent figures 14 lb below current mark and carries 11 lb more than average"},
+    {"horse_id": "hrs_17392264582", "horse": "Maxims Of Equity", "chance_pct": 5.5, "reason": "OR 11 lb below field, held up into slow pace; model 1.5%"},
+    {"horse_id": "hrs_17391307108", "horse": "Elzante", "chance_pct": 3.5, "reason": "Figures 16 lb below mark, trainer 0/11, poor recent finishes"},
+    {"horse_id": "hrs_17393029101", "horse": "Angel Invincible", "chance_pct": 6.5, "reason": "Rising form, best figure 71 is 12 lb above field average"}
+  ], "checks": []},
+  {"race_id": "rac_32306271361", "changes": [
+    {"horse_id": "hrs_17391956897", "horse": "Drummond Hill", "chance_pct": 27.0, "reason": "Comment: hard to trust, 133 lb from stall 1 after 40 days; held up with a lone leader; model 12.9%"},
+    {"horse_id": "hrs_54304341", "horse": "Honouramongthieves", "chance_pct": 10.5, "reason": "Recent figures 7 lb below mark; best figure 8 lb below field average"},
+    {"horse_id": "hrs_36823990", "horse": "Nakasero", "chance_pct": 7.5, "reason": "Only habitual front-runner, may get an uncontested lead"},
+    {"horse_id": "hrs_48818994", "horse": "Calm The Jets", "chance_pct": 5.5, "reason": "Poor recent book, winless in six, 53 days off"},
+    {"horse_id": "hrs_38632832", "horse": "Ohailbhic", "chance_pct": 6.5, "reason": "Comment: hard to fancy, 47 days off"},
+    {"horse_id": "hrs_48886306", "horse": "Selenic", "chance_pct": 3.0, "reason": "173-day absence, fitness the question"}
+  ], "checks": []}
+]}

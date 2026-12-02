@@ -1,0 +1,40 @@
+{"meeting": "haydock", "races": [
+  {"race_id": "rac_32306215188", "changes": [
+    {"horse_id": "hrs_40766712", "horse": "The Final Word", "chance_pct": 27.0, "reason": "Only habitual front-runner; pace data says may get an uncontested lead"},
+    {"horse_id": "hrs_50401722", "horse": "Granite Sands", "chance_pct": 14.0, "reason": "Returns from 154-day break and trainer 0/10 in last 14 days"},
+    {"horse_id": "hrs_38466190", "horse": "Jacksbar", "chance_pct": 7.5, "reason": "Pulled up last time out; OR 91 is 11 lb below field average"},
+    {"horse_id": "hrs_29313067", "horse": "Maillot Blanc", "chance_pct": 2.8, "reason": "Recent figures 11 lb below mark, poor recent finishes, trainer 0/8"}
+  ], "checks": []},
+  {"race_id": "rac_32306217125", "changes": [
+    {"horse_id": "hrs_40920082", "horse": "Gatineau Park", "chance_pct": 27.0, "reason": "Three wins in last five, won last time, strong finishing speed +4.4%, yard 6/20"},
+    {"horse_id": "hrs_40095846", "horse": "Doujadou", "chance_pct": 14.5, "reason": "Returns from 234-day break and first run over fences"},
+    {"horse_id": "hrs_40786494", "horse": "The Blue Room", "chance_pct": 11.5, "reason": "Pulled up last time and absent 312 days"},
+    {"horse_id": "hrs_19107795", "horse": "Green Book", "chance_pct": 6.5, "reason": "284-day break, first run over fences, OR 7 lb below field average"}
+  ], "checks": []},
+  {"race_id": "rac_32306219062", "changes": [
+    {"horse_id": "hrs_52495282", "horse": "Solid Performer", "chance_pct": 21.0, "reason": "First-time cheekpieces and likely uncontested lead as lone front-runner"},
+    {"horse_id": "hrs_52495240", "horse": "Le Roi Remi", "chance_pct": 25.0, "reason": "Trainer 0 wins from 16 runs in last 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32306220999", "changes": [], "checks": []},
+  {"race_id": "rac_32306222936", "changes": [
+    {"horse_id": "hrs_18487686", "horse": "Fanion d'Estruval", "chance_pct": 17.0, "reason": "Card flags 49-day layoff, 156 lb and no win in last five; model only 13.6%"},
+    {"horse_id": "hrs_18415390", "horse": "Your Darling", "chance_pct": 21.0, "reason": "Best recent figure 149, 11 lb above field; looks 4 lb well handicapped; finished strongly last time"},
+    {"horse_id": "hrs_23103948", "horse": "Top of The Bill", "chance_pct": 13.0, "reason": "Fell last time, jumping mistakes in last 2 runs, returns from 235 days"},
+    {"horse_id": "hrs_11067266", "horse": "Our Power", "chance_pct": 12.0, "reason": "Returns from 221-day break"},
+    {"horse_id": "hrs_30315824", "horse": "O'Connell", "chance_pct": 10.0, "reason": "Returns from 340-day break"}
+  ], "checks": [
+    {"horse_id": "hrs_18487686", "horse": "Fanion d'Estruval", "verdict": "SKIP", "reason": "Card flags 49-day layoff, 156 lb and no win in last five; model 13.6% well below market"}
+  ]},
+  {"race_id": "rac_32306224873", "changes": [
+    {"horse_id": "hrs_58196502", "horse": "Corner Forward", "chance_pct": 27.0, "reason": "Recent figures 7 lb below current mark; best figure 4 lb below field average"},
+    {"horse_id": "hrs_59961496", "horse": "Queen Maeve", "chance_pct": 16.5, "reason": "Yard in form (29/106) and finished strongly last time"},
+    {"horse_id": "hrs_42326627", "horse": "All Well And Good", "chance_pct": 13.0, "reason": "Best recent figure 116, 11 lb above field; frame in last four"},
+    {"horse_id": "hrs_39959395", "horse": "High Dancer", "chance_pct": 6.5, "reason": "Recent figures 11 lb below mark and faded last time under top weight"}
+  ], "checks": []},
+  {"race_id": "rac_32306226810", "changes": [
+    {"horse_id": "hrs_51341479", "horse": "Lasko des Obeaux", "chance_pct": 11.5, "reason": "Form slipping: seventh and sixth in last two, winless in last five"},
+    {"horse_id": "hrs_47744242", "horse": "Count Adhemar", "chance_pct": 13.5, "reason": "Cracking recent form (2-1-2-2) and has won at this trip or further"},
+    {"horse_id": "hrs_37095975", "horse": "Windsurfer", "chance_pct": 4.3, "reason": "Faded -7.0% last time and jumping mistakes in 2 of last 3"},
+    {"horse_id": "hrs_47985616", "horse": "Krak", "chance_pct": 2.5, "reason": "Recent figures 12 lb below mark and faded last time"}
+  ], "checks": []}
+]}

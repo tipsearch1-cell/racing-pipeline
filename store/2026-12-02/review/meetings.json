@@ -1,0 +1,37 @@
+{
+ "haydock": {
+  "course": "Haydock",
+  "in": "/home/claude/racing-pipeline/store/2026-12-02/review/in_haydock.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-02/review/out_haydock.json",
+  "races": 7,
+  "checks": 1
+ },
+ "catterick": {
+  "course": "Catterick",
+  "in": "/home/claude/racing-pipeline/store/2026-12-02/review/in_catterick.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-02/review/out_catterick.json",
+  "races": 7,
+  "checks": 2
+ },
+ "southwell_aw": {
+  "course": "Southwell (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-02/review/in_southwell_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-02/review/out_southwell_aw.json",
+  "races": 9,
+  "checks": 5
+ },
+ "newcastle_aw": {
+  "course": "Newcastle (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-02/review/in_newcastle_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-02/review/out_newcastle_aw.json",
+  "races": 9,
+  "checks": 4
+ },
+ "dundalk_aw": {
+  "course": "Dundalk (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-02/review/in_dundalk_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-02/review/out_dundalk_aw.json",
+  "races": 7,
+  "checks": 4
+ }
+}

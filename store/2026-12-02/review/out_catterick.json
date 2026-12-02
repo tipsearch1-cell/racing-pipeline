@@ -1,0 +1,50 @@
+{"meeting": "catterick", "races": [
+  {"race_id": "rac_32306201629", "changes": [
+    {"horse_id": "hrs_34788817", "horse": "Monsieur Le Fuzz", "chance_pct": 21.0, "reason": "Recent form 8th, PU, 5th and trainer only 1/20 in last 14 days"},
+    {"horse_id": "hrs_25427598", "horse": "Masterminding", "chance_pct": 16.0, "reason": "Comment says hard to fancy after 6th last time; jumping mistakes in 2 of last 5"},
+    {"horse_id": "hrs_52236695", "horse": "Moonlightinthepark", "chance_pct": 11.5, "reason": "Held up in a steady pace, figures 11 lb below mark and faded last time"},
+    {"horse_id": "hrs_32046462", "horse": "Luminaries", "chance_pct": 7.5, "reason": "Two recent seconds, prominent racer suits slow pace, carries 6 lb less than average"},
+    {"horse_id": "hrs_27846609", "horse": "Rebel Intentions", "chance_pct": 3.5, "reason": "Returns from 250-day absence with poor last form"}
+  ], "checks": [
+    {"horse_id": "hrs_40687493", "horse": "East Eagle", "verdict": "BET", "reason": "Top figure 96 (11 lb above field), consistent placings, finished strongly last time; weight is only a minor doubt"}
+  ]},
+  {"race_id": "rac_32306203566", "changes": [
+    {"horse_id": "hrs_51491454", "horse": "Rose Warrior", "chance_pct": 31.0, "reason": "Held-up style against a likely steady gallop"},
+    {"horse_id": "hrs_57471092", "horse": "Princess of Ballea", "chance_pct": 17.0, "reason": "65 days off, held up in slow pace, unseated in last 5"},
+    {"horse_id": "hrs_58686824", "horse": "Mac's Max", "chance_pct": 17.0, "reason": "First-time visor and best figure 110, 20 lb above field average"},
+    {"horse_id": "hrs_53359033", "horse": "Yanka Blue", "chance_pct": 8.5, "reason": "Faded last time, figures below field, held up in slow pace"},
+    {"horse_id": "hrs_35336700", "horse": "Royal Blaze", "chance_pct": 7.0, "reason": "Hurdles debut with modest Flat form (last fig 57)"},
+    {"horse_id": "hrs_26145763", "horse": "Mr Globalist", "chance_pct": 4.5, "reason": "Best recent figure 28 lb below field average and faded last time"}
+  ], "checks": []},
+  {"race_id": "rac_32306205503", "changes": [
+    {"horse_id": "hrs_57878156", "horse": "Our Peggy", "chance_pct": 44.0, "reason": "Figures 10 lb above mark, trainer 10/30 in 14 days, won last time finishing strongly"},
+    {"horse_id": "hrs_45007396", "horse": "Made U Blush", "chance_pct": 21.0, "reason": "Fell last time, 53-day absence and 164 lb"},
+    {"horse_id": "hrs_29623125", "horse": "Miss Maverick", "chance_pct": 14.0, "reason": "Best figure 121 last time, 11 days ago, in form"},
+    {"horse_id": "hrs_34990977", "horse": "Jolie Coeur Allen", "chance_pct": 10.0, "reason": "Winless in last five per comment and 64 days off"},
+    {"horse_id": "hrs_32197235", "horse": "Roarin' Success", "chance_pct": 13.0, "reason": "Won last time, consistent placings, 6 lb less than average"}
+  ], "checks": []},
+  {"race_id": "rac_32306207440", "changes": [
+    {"horse_id": "hrs_37687419", "horse": "Royal Time", "chance_pct": 23.0, "reason": "Trainer 0/20 in 14 days and faded last time"},
+    {"horse_id": "hrs_29227114", "horse": "In The Trenches", "chance_pct": 29.0, "reason": "Trainer 8/23 in 14 days and two straight seconds"},
+    {"horse_id": "hrs_32982299", "horse": "Illogical Logic", "chance_pct": 16.0, "reason": "Best figure 16 lb below field average and jumping mistakes in 2 of last 5"}
+  ], "checks": []},
+  {"race_id": "rac_32306209377", "changes": [
+    {"horse_id": "hrs_38532235", "horse": "Bathgate", "chance_pct": 15.0, "reason": "Form 7774 and held up against a likely steady pace, top-heavy weight"},
+    {"horse_id": "hrs_54059642", "horse": "Jambearee", "chance_pct": 13.0, "reason": "Trainer 0/11 in 14 days and figures 9 lb below mark"},
+    {"horse_id": "hrs_22626156", "horse": "Lightening Company", "chance_pct": 10.0, "reason": "76-day break and faded last time"},
+    {"horse_id": "hrs_40095692", "horse": "Paddys Policy", "chance_pct": 9.0, "reason": "Form 37P-5B with jumping mistakes, fall/unseat and PU in last 4"},
+    {"horse_id": "hrs_37774513", "horse": "Zenato", "chance_pct": 5.5, "reason": "Pulled up in both of last two runs"},
+    {"horse_id": "hrs_57845480", "horse": "Art Dancer", "chance_pct": 4.5, "reason": "Poor recent positions, OR 21 lb below field, faded last time"},
+    {"horse_id": "hrs_28891653", "horse": "Razzo Italiano", "chance_pct": 1.5, "reason": "Pulled up last time; comment says hard to fancy"}
+  ], "checks": [
+    {"horse_id": "hrs_41072759", "horse": "Littletown Lad", "verdict": "BET", "reason": "Three wins in last six, won last time finishing strongly, trainer 6/22; pace and 43-day break only mild doubts"}
+  ]},
+  {"race_id": "rac_32306211314", "changes": [
+    {"horse_id": "hrs_29409814", "horse": "Disco Annie", "chance_pct": 10.0, "reason": "Poor recent form (7th, 6th), figure 10 lb below field"},
+    {"horse_id": "hrs_30541329", "horse": "Applejack Poet", "chance_pct": 11.0, "reason": "Won last time finishing strongly, carries 15 lb less than average"}
+  ], "checks": []},
+  {"race_id": "rac_32306213251", "changes": [
+    {"horse_id": "hrs_62908482", "horse": "Kiki K", "chance_pct": 8.0, "reason": "Only figure 84, 13 lb below field average"},
+    {"horse_id": "hrs_63875441", "horse": "Belle Justice", "chance_pct": 5.0, "reason": "224-day break after 11th of 14 on debut"}
+  ], "checks": []}
+]}

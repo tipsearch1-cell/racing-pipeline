@@ -1,0 +1,71 @@
+{"meeting": "southwell_aw", "races": [
+  {"race_id": "rac_32306244243", "changes": [
+    {"horse_id": "hrs_39191495", "horse": "Cayman Tai", "chance_pct": 14.0, "reason": "Recent figures 7 lb below current mark; 40 days off"},
+    {"horse_id": "hrs_24183901", "horse": "Albegone", "chance_pct": 8.5, "reason": "Second in two of last three (figs 63/65) and trainer 3/15 last 14 days"},
+    {"horse_id": "hrs_56278257", "horse": "Numero Vingt", "chance_pct": 5.0, "reason": "Ninth in each of last two starts"},
+    {"horse_id": "hrs_29748740", "horse": "Let's Go Hugo", "chance_pct": 8.0, "reason": "Form 411212 with 2-1-2 last three at 5f; model 19.5%"},
+    {"horse_id": "hrs_52862740", "horse": "Duskaura", "chance_pct": 4.5, "reason": "Hold-up style, hold-up horses win 0.6x fair share at 5f here; 42-day break"},
+    {"horse_id": "hrs_30907968", "horse": "Hover On The Wind", "chance_pct": 4.0, "reason": "Three straight sevenths and 78 days off; trainer 0/3"}
+  ], "checks": []},
+  {"race_id": "rac_32306246180", "changes": [
+    {"horse_id": "hrs_56338548", "horse": "Cameclose", "chance_pct": 10.0, "reason": "Best figure 52, 10 lb below field average; held up in a likely slow pace; model 5.4%"},
+    {"horse_id": "hrs_57941982", "horse": "That Darn Cantor", "chance_pct": 15.0, "reason": "Best recent figure 71, 9 lb above field; finished strongly last time"},
+    {"horse_id": "hrs_33096490", "horse": "Market House", "chance_pct": 9.0, "reason": "Recent runs all over hurdles (no Flat figures); hold-up style against a steady pace"},
+    {"horse_id": "hrs_65549918", "horse": "Pseudonym", "chance_pct": 5.0, "reason": "Form 9676, yard 1/20, held up against a steady pace"},
+    {"horse_id": "hrs_57654338", "horse": "Belle of Kt", "chance_pct": 4.5, "reason": "Trainer 0/12 last 14 days; held up against a steady pace; form cooled"}
+  ], "checks": [
+    {"horse_id": "hrs_38648876", "horse": "Sycamore Gap", "verdict": "BET", "reason": "Won 2 of last 3 at Southwell at 14f-16.5f, figure 62 last time; only knock is cold yard 0/8"}
+  ]},
+  {"race_id": "rac_32306248117", "changes": [
+    {"horse_id": "hrs_63323736", "horse": "Poppeye", "chance_pct": 17.5, "reason": "Widest draw 14, 43 days off, trainer 0/8 in 14 days; model 13.0%"},
+    {"horse_id": "hrs_45193456", "horse": "Mini Mac", "chance_pct": 15.0, "reason": "Recent figures 11 lb below current mark; best figure 8 lb below field average"},
+    {"horse_id": "hrs_32780041", "horse": "Hitched", "chance_pct": 15.5, "reason": "Won last time with fig 75, 7 lb above mark; trainer 3/15"},
+    {"horse_id": "hrs_49143703", "horse": "Reader", "chance_pct": 4.0, "reason": "Best figure 75, 6 lb above mark, finished strongly when second last time"},
+    {"horse_id": "hrs_56188881", "horse": "Greatbritishdream", "chance_pct": 1.6, "reason": "240-day break, faded last run, trainer 0/8"},
+    {"horse_id": "hrs_55764464", "horse": "Station Bar", "chance_pct": 3.8, "reason": "Eighth last time and 56-day break; pace contested with Danehill Star"}
+  ], "checks": [
+    {"horse_id": "hrs_63323736", "horse": "Poppeye", "verdict": "SKIP", "reason": "Draw 14 of 14, 43-day break and trainer 0/8 last 14 days; winning figure only 67, equal to mark"}
+  ]},
+  {"race_id": "rac_32306250054", "changes": [
+    {"horse_id": "hrs_36022721", "horse": "Cogitate", "chance_pct": 13.5, "reason": "Winless in last six"},
+    {"horse_id": "hrs_30357768", "horse": "Benacre", "chance_pct": 13.5, "reason": "Trainer 0/17 last 14 days; inconsistent before last-time win"},
+    {"horse_id": "hrs_24948525", "horse": "Tolstoy", "chance_pct": 10.5, "reason": "Three straight thirds, figures 8 lb above mark, finished strongly"},
+    {"horse_id": "hrs_29987811", "horse": "Hale End", "chance_pct": 8.0, "reason": "Best figure 84 (7 lb above field), figures 5 lb above mark, trainer 2/11"},
+    {"horse_id": "hrs_41130082", "horse": "Studious", "chance_pct": 4.5, "reason": "Unplaced in last three; model 2.6%"},
+    {"horse_id": "hrs_54613713", "horse": "Oratorical", "chance_pct": 2.2, "reason": "Figures 12 lb below mark, faded last time, poor recent finishes"},
+    {"horse_id": "hrs_45475640", "horse": "Mwafaq", "chance_pct": 4.5, "reason": "Best figure 67, 10 lb below field; trainer 0/12"}
+  ], "checks": [
+    {"horse_id": "hrs_50434762", "horse": "Toastmaster", "verdict": "BET", "reason": "Won C&D last time with fig 84, 5 lb above mark, finished strongly; trainer 2/2"}
+  ]},
+  {"race_id": "rac_32306251991", "changes": [
+    {"horse_id": "hrs_66432233", "horse": "Mino", "chance_pct": 11.0, "reason": "98-day break, unplaced last time, model 6.5% (first-time tongue tie a small plus)"},
+    {"horse_id": "hrs_17393467161", "horse": "Boy Basilica", "chance_pct": 13.0, "reason": "Progressive figures 56 to 72, won two back; model 29%"},
+    {"horse_id": "hrs_65610405", "horse": "Kigali", "chance_pct": 9.5, "reason": "Lone leader, figures 8 lb above mark, finished strongly last time"}
+  ], "checks": []},
+  {"race_id": "rac_32306618084", "changes": [
+    {"horse_id": "hrs_45791935", "horse": "Bad Habits", "chance_pct": 10.5, "reason": "Won last time with fig 70, 16 lb above mark; trainer 3/15"},
+    {"horse_id": "hrs_66655498", "horse": "Esplanade", "chance_pct": 1.8, "reason": "Ninth last two, figures 16 lb below mark"}
+  ], "checks": []},
+  {"race_id": "rac_32306253928", "changes": [
+    {"horse_id": "hrs_64072988", "horse": "Little Roy", "chance_pct": 13.0, "reason": "101-day break, form 6093 with no Flat figures, model 2.7%"},
+    {"horse_id": "hrs_43605611", "horse": "Mister Sky Blue", "chance_pct": 12.0, "reason": "Figures 13 lb above mark, consistent placings, trainer 2/8"},
+    {"horse_id": "hrs_42803859", "horse": "Searchingtheblues", "chance_pct": 4.8, "reason": "Figures 12 lb below mark, poor recent finishes"},
+    {"horse_id": "hrs_36779932", "horse": "Homme de Fer", "chance_pct": 3.5, "reason": "Figures 28 lb below mark; ninth last time"},
+    {"horse_id": "hrs_31755773", "horse": "Blue Jay Way", "chance_pct": 5.5, "reason": "Second last time with fig 59, 11 lb above mark"},
+    {"horse_id": "hrs_54965519", "horse": "Danrana", "chance_pct": 3.5, "reason": "Last figure 58, 10 lb above field and 4 lb above mark"}
+  ], "checks": [
+    {"horse_id": "hrs_30208255", "horse": "Mehmar", "verdict": "BET", "reason": "Placed in last three, figures 10 lb above mark, prominent style suits steady pace"}
+  ]},
+  {"race_id": "rac_32306255865", "changes": [
+    {"horse_id": "hrs_63810866", "horse": "Public Affection", "chance_pct": 34.0, "reason": "130-day break, only 6th and 4th from two runs; model 14%"},
+    {"horse_id": "hrs_63810908", "horse": "Thai Ginger", "chance_pct": 8.0, "reason": "199-day break after modest 5th and 4th"}
+  ], "checks": []},
+  {"race_id": "rac_32306257802", "changes": [
+    {"horse_id": "hrs_43003359", "horse": "Hammer The Hammer", "chance_pct": 14.0, "reason": "Form -00000, poor recent finishes, 74 days off; model 6%"},
+    {"horse_id": "hrs_26767748", "horse": "Annaf", "chance_pct": 15.0, "reason": "Form 700409, ninth/tenth last two, 53 days off"},
+    {"horse_id": "hrs_39372361", "horse": "Marching Mac", "chance_pct": 4.8, "reason": "Won two of last three, best figure 91 (7 lb above field); model 20.3%"},
+    {"horse_id": "hrs_37342053", "horse": "Germanic", "chance_pct": 3.5, "reason": "Figures 16 lb below mark, eleventh last time"}
+  ], "checks": [
+    {"horse_id": "hrs_41442072", "horse": "So Darn Hot", "verdict": "BET", "reason": "Won last time with fig 95, 3 lb above mark, finished strongly; trainer 2/10"}
+  ]}
+]}
