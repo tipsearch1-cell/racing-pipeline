@@ -1,0 +1,52 @@
+{"meeting": "market_rasen", "races": [
+  {"race_id": "rac_32306385644", "changes": [
+    {"horse_id": "hrs_51557975", "horse": "Final Surprise", "chance_pct": 27.0, "reason": "Seventh last time out, trainer 0/9 in 14 days, model only 14.9%"},
+    {"horse_id": "hrs_29522605", "horse": "Ballygeary", "chance_pct": 28.0, "reason": "Form 2-2 at Market Rasen over trip/going, figures 107/104 match the top of the field"},
+    {"horse_id": "hrs_37686894", "horse": "Lightning Flash", "chance_pct": 17.0, "reason": "Sixth and faded last time (-2.5% finishing speed), jumping mistakes in 2 of last 5, top weight"},
+    {"horse_id": "hrs_57103466", "horse": "Tiny Riot", "chance_pct": 4.5, "reason": "Form 122 before PU, gets 13 lb from average, model 14%"}
+  ], "checks": []},
+  {"race_id": "rac_32306387581", "changes": [
+    {"horse_id": "hrs_63875364", "horse": "Changing Lanes", "chance_pct": 27.0, "reason": "Lone habitual leader may get uncontested lead; trainer 5/21 in 14 days; third last time"},
+    {"horse_id": "hrs_58412018", "horse": "Dastan", "chance_pct": 11.5, "reason": "Returns from 165-day break with no form; trainer 2/20"},
+    {"horse_id": "hrs_17395390453", "horse": "Lion In Zion", "chance_pct": 6.0, "reason": "Fell last time out; yard 1/23 in 14 days"}
+  ], "checks": [
+    {"horse_id": "hrs_55177052", "horse": "Mature", "verdict": "BET", "reason": "Unexposed with no specific negative on the card; strong trainer (7/47) and model figure reflects no data rather than poor form"}
+  ]},
+  {"race_id": "rac_32306389518", "changes": [
+    {"horse_id": "hrs_39020926", "horse": "Briery Butterfly", "chance_pct": 12.5, "reason": "Leader likely taken on in a strong, contested pace; fell in 1 of last 5"},
+    {"horse_id": "hrs_48853959", "horse": "Mild Magic", "chance_pct": 12.0, "reason": "Recent figures 7 lb below mark; trainer 0/17 in 14 days"},
+    {"horse_id": "hrs_41190093", "horse": "Stylia", "chance_pct": 11.5, "reason": "Best figure 81 is 6 lb below field average; model 4.3%"},
+    {"horse_id": "hrs_51434425", "horse": "Diamond Grace", "chance_pct": 14.5, "reason": "Won C&D last time with joint-best figure 95; model 20.9%"},
+    {"horse_id": "hrs_51558129", "horse": "Tantivy Vavoom", "chance_pct": 7.5, "reason": "Pulled up last time and returns from 234-day break"},
+    {"horse_id": "hrs_30589244", "horse": "Innisfree Lass", "chance_pct": 1.4, "reason": "Jumping mistakes in 3 of last 5, figures 6 lb below mark, trainer 0/8"}
+  ], "checks": [
+    {"horse_id": "hrs_40919984", "verdict": "BET", "horse": "Fireball Frenzy", "reason": "Second at course over trip last time; best figure 95 and OR both above field average; no specific negative"}
+  ]},
+  {"race_id": "rac_32306391455", "changes": [
+    {"horse_id": "hrs_52710427", "horse": "Stung By Tariffs", "chance_pct": 27.0, "reason": "Best figure 99 is 13 lb above field average and finished strongly last time"},
+    {"horse_id": "hrs_40075693", "horse": "Chief Sunday", "chance_pct": 15.0, "reason": "Form 6P9-78, faded last time, 49-day absence"},
+    {"horse_id": "hrs_412694870", "horse": "Dartmouth Rose", "chance_pct": 8.0, "reason": "Lone front-runner may get an easy lead; form 411-14 and won at trip; model 26.7%"}
+  ], "checks": [
+    {"horse_id": "hrs_28592487", "horse": "Lone Star", "verdict": "BET", "reason": "Won last time with figure 92, 7 lb above current mark (well handicapped)"}
+  ]},
+  {"race_id": "rac_32306393392", "changes": [
+    {"horse_id": "hrs_39488309", "horse": "Moor End", "chance_pct": 15.0, "reason": "Jumping mistakes in 4 of last 4 runs; recent figures 6 lb below mark"},
+    {"horse_id": "hrs_21378427", "horse": "Enjoy Your Life", "chance_pct": 13.0, "reason": "Returns from a 587-day break with top weight"},
+    {"horse_id": "hrs_46483087", "horse": "Washington Parks", "chance_pct": 13.0, "reason": "Form 400/0-, 226-day break, hold-up type in a slow-pace race"},
+    {"horse_id": "hrs_35243285", "horse": "La Higuera", "chance_pct": 14.0, "reason": "Best figure 97 is 15 lb above field average; prominent style suits steady pace"},
+    {"horse_id": "hrs_59367266", "horse": "Colonel Jack", "chance_pct": 1.6, "reason": "Pulled up in 3 of last 4 jumps runs"},
+    {"horse_id": "hrs_33165132", "horse": "Doonbeg Don", "chance_pct": 0.6, "reason": "Pulled up in each of last three"}
+  ], "checks": [
+    {"horse_id": "hrs_39488309", "horse": "Moor End", "verdict": "SKIP", "reason": "Jumping mistakes in all of last 4 runs and figures 6 lb below his mark"}
+  ]},
+  {"race_id": "rac_32306395329", "changes": [
+    {"horse_id": "hrs_26740252", "horse": "Ostrava du Berlais", "chance_pct": 15.0, "reason": "256-day absence, form 3P854 with no recent win, model 6.4%"},
+    {"horse_id": "hrs_40494013", "horse": "A Great Excuse", "chance_pct": 21.0, "reason": "Best figure 101 is 8 lb above field average and finished strongly last time"},
+    {"horse_id": "hrs_47621063", "horse": "Mymilkman", "chance_pct": 6.5, "reason": "269-day break, pulled up twice in last three, first run over fences"},
+    {"horse_id": "hrs_29226127", "horse": "Mersey Street", "chance_pct": 9.5, "reason": "Runner-up last time with figure 95, finished strongly, has won at trip"},
+    {"horse_id": "hrs_38305519", "horse": "Not Now Tayto", "chance_pct": 4.5, "reason": "Returns from a 901-day break"}
+  ], "checks": [
+    {"horse_id": "hrs_26740252", "horse": "Ostrava du Berlais", "verdict": "SKIP", "reason": "256-day absence on the card and no recent winning form (3P854)"}
+  ]},
+  {"race_id": "rac_32306397266", "changes": [], "checks": []}
+]}

@@ -1,0 +1,61 @@
+{"meeting": "thurles", "races": [
+  {"race_id": "rac_32306273298", "changes": [
+    {"horse_id": "hrs_37407377", "horse": "Poniros", "chance_pct": 31.0, "reason": "Returns from 268-day break after a sixth last time, first run over fences; model only 5.1%"},
+    {"horse_id": "hrs_46045398", "horse": "Le Divin Enfant", "chance_pct": 20.5, "reason": "305-day absence raises fitness questions (comment), sixth last time out"},
+    {"horse_id": "hrs_46450145", "horse": "Free Spirit", "chance_pct": 7.0, "reason": "Eighth last time and faded (-3.8% finishing speed), 219 days off, first run over fences"},
+    {"horse_id": "hrs_58596629", "horse": "Mode Avion", "chance_pct": 7.5, "reason": "Only runner with chase form (2nd, 3rd fig 113), fit after 29 days, model 25.9%"},
+    {"horse_id": "hrs_39826892", "horse": "Time Is A Thief", "chance_pct": 2.4, "reason": "Has chase experience and consistent placed form, fit after 19 days; model 13.9%"}
+  ], "checks": []},
+  {"race_id": "rac_32306275235", "changes": [
+    {"horse_id": "hrs_30122974", "horse": "Onefortheditch", "chance_pct": 18.0, "reason": "Unseated in both recent chase runs, jumping mistakes in 3 of last 5, likely taken on for lead; win came over hurdles"},
+    {"horse_id": "hrs_31287816", "horse": "Island McCoo", "chance_pct": 11.5, "reason": "Second last time over C&D-type trip at Thurles, finished strongly (+3.7%)"},
+    {"horse_id": "hrs_48854001", "horse": "Mister Loolah", "chance_pct": 7.5, "reason": "Fell on last chase start, jumping mistakes in 3 of last 5 runs"},
+    {"horse_id": "hrs_34746621", "horse": "My Good Pal", "chance_pct": 8.5, "reason": "Won last time, finished strongly (+4.4%), figures 9 lb above mark"},
+    {"horse_id": "hrs_38433507", "horse": "Depalma", "chance_pct": 8.0, "reason": "Top-three in each of last six starts, best figure 101 is 13 lb above field average"},
+    {"horse_id": "hrs_412672925", "horse": "Orlando Spirit", "chance_pct": 4.2, "reason": "204-day break and first run over fences"},
+    {"horse_id": "hrs_21327656", "horse": "Doyen Wolf", "chance_pct": 3.3, "reason": "Eighth last time and faded (-4.7%), 121 days off"},
+    {"horse_id": "hrs_30865527", "horse": "Rockstown Girl", "chance_pct": 1.9, "reason": "Trainer 0/8 in 14 days, jumping mistakes in 3 of last 5, top weight"},
+    {"horse_id": "hrs_35828023", "horse": "Andyourbirdcansing", "chance_pct": 1.6, "reason": "Trainer 0/10, faded last time, figures 7 lb below mark, likely taken on for lead"},
+    {"horse_id": "hrs_34253730", "horse": "Zolpharine", "chance_pct": 1.6, "reason": "Pulled up in 2 of last 3, trainer 0/10 in 14 days"}
+  ], "checks": [
+    {"horse_id": "hrs_30122974", "horse": "Onefortheditch", "verdict": "SKIP", "reason": "Two unseats in last three chase runs and jumping errors in 3 of 5; lead likely contested"}
+  ]},
+  {"race_id": "rac_32306277172", "changes": [
+    {"horse_id": "hrs_17395252777", "horse": "Quatre Saison", "chance_pct": 15.0, "reason": "Only 12th of 14 on debut, hold-up style vs slow tactical pace"}
+  ], "checks": []},
+  {"race_id": "rac_32306279109", "changes": [
+    {"horse_id": "hrs_61911563", "horse": "Whisky Lads", "chance_pct": 47.0, "reason": "Jumping mistakes mentioned in 2 of last 3 runs"},
+    {"horse_id": "hrs_47065060", "horse": "Marhaba Ghaiyyath", "chance_pct": 10.5, "reason": "Hurdle debut figure 116 is 19 lb above field average, at Thurles 14 days ago"}
+  ], "checks": []},
+  {"race_id": "rac_32306281046", "changes": [
+    {"horse_id": "hrs_35699587", "horse": "Johnny Blue", "chance_pct": 5.0, "reason": "Returns from a 642-day break"},
+    {"horse_id": "hrs_37192295", "horse": "Eben Zaabeel", "chance_pct": 10.0, "reason": "Well beaten 13th of 16 last time and 15th before that; model 5.5%"},
+    {"horse_id": "hrs_36428084", "horse": "Approval", "chance_pct": 3.7, "reason": "Unseated last time, jumping mistakes in 2 of last 5"}
+  ], "checks": [
+    {"horse_id": "hrs_54304558", "horse": "Rokanako", "verdict": "BET", "reason": "Won last time (fig 110), consistent placed form, has won at the trip; no specific negative"}
+  ]},
+  {"race_id": "rac_32306282983", "changes": [
+    {"horse_id": "hrs_58963184", "horse": "Calm Flight Ahead", "chance_pct": 6.5, "reason": "Lone habitual leader, may get an uncontested lead; two wins in last three; model 15.8%"},
+    {"horse_id": "hrs_55241676", "horse": "Figero", "chance_pct": 10.0, "reason": "Won at Thurles 14 days ago, finished strongly (+5.1%), fig 98 is 12 lb above field"},
+    {"horse_id": "hrs_52741878", "horse": "Marian Place", "chance_pct": 4.2, "reason": "Figures 6 lb below mark, trainer 0/11 in 14 days"},
+    {"horse_id": "hrs_52709041", "horse": "Speakasyoufind", "chance_pct": 3.2, "reason": "14th of 17 last time, figures 6 lb below mark"},
+    {"horse_id": "hrs_54644555", "horse": "Frontier Rose", "chance_pct": 3.9, "reason": "Figures 5 lb above mark, two recent fourths, 10 lb less than average"}
+  ], "checks": [
+    {"horse_id": "hrs_53539675", "horse": "Footstepstoglory", "verdict": "BET", "reason": "Won last hurdle start, finished strongly (+5.5%), has won at the trip; no specific negative"}
+  ]},
+  {"race_id": "rac_32306284920", "changes": [
+    {"horse_id": "hrs_59928701", "horse": "Pinndar", "chance_pct": 10.5, "reason": "271-day break, pulled up last time, first run over hurdles"},
+    {"horse_id": "hrs_51341787", "horse": "Lady Cosmo", "chance_pct": 8.5, "reason": "Poor recent finishing positions, 10th of 22 last time"},
+    {"horse_id": "hrs_17391809834", "horse": "Minella Maverick", "chance_pct": 5.5, "reason": "Trainer 0/10 in 14 days, hold-up style vs steady pace"},
+    {"horse_id": "hrs_46758292", "horse": "Sacramental", "chance_pct": 2.5, "reason": "308-day break, pulled up last time, hold-up vs steady pace"}
+  ], "checks": []},
+  {"race_id": "rac_32306286857", "changes": [
+    {"horse_id": "hrs_46233628", "horse": "Ersudaly", "chance_pct": 11.5, "reason": "55 days off, winless in last five, only one good run in last three; model 4.0%"},
+    {"horse_id": "hrs_17390030476", "horse": "Mystery Decision", "chance_pct": 9.0, "reason": "Third at Thurles over trip 14 days ago, finished strongly (+5.4%), first-time tp"},
+    {"horse_id": "hrs_50667400", "horse": "Kayla's Friend", "chance_pct": 5.5, "reason": "Second and third last two (figs 96, 97, 10 lb above field), fit after 16 days"},
+    {"horse_id": "hrs_64325688", "horse": "Bethpage Theatre", "chance_pct": 3.3, "reason": "Figures 13 lb below current mark, pulled up in 2 of last 5"},
+    {"horse_id": "hrs_40352291", "horse": "Eaglewood", "chance_pct": 5.2, "reason": "Fell last time, jumping mistakes in 2 of last 5"}
+  ], "checks": [
+    {"horse_id": "hrs_46233628", "horse": "Ersudaly", "verdict": "SKIP", "reason": "55-day break, winless in five, form figures 11th/8th before last-time second"}
+  ]}
+]}

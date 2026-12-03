@@ -1,0 +1,59 @@
+{"meeting": "southwell_aw", "races": [
+  {"race_id": "rac_32306399203", "changes": [
+    {"horse_id": "hrs_35321048", "horse": "South Shore", "chance_pct": 13.5, "reason": "Comment says out of sorts: 9th, 5th, 7th in last three (figs 70/75/68); model 11.6% below market"},
+    {"horse_id": "hrs_30850463", "horse": "Jax Edge", "chance_pct": 13.5, "reason": "Best recent figure in field (77, +7 lb) when 2nd over C&D last time"},
+    {"horse_id": "hrs_41152986", "horse": "Blinky", "chance_pct": 8.5, "reason": "Winless in six, hold-up style (course bias 0.6x at 5f) from widest draw 12"},
+    {"horse_id": "hrs_56219429", "horse": "Got The Booty", "chance_pct": 8.5, "reason": "Trainer 2/7 last 14 days and consistent recent placings; model 16.4%"},
+    {"horse_id": "hrs_28535885", "horse": "Sam's Hope", "chance_pct": 3.5, "reason": "154-day absence, poor recent finishing positions, hold-up style vs course bias"},
+    {"horse_id": "hrs_39191166", "horse": "Alondra", "chance_pct": 3.8, "reason": "40 days off, yard 1/27, held-up style disadvantaged at 5f here"}
+  ], "checks": [
+    {"horse_id": "hrs_35321048", "horse": "South Shore", "verdict": "SKIP", "reason": "Card says out of sorts with 9th-5th-7th recently; model (11.6%) well below market"}
+  ]},
+  {"race_id": "rac_32306401140", "changes": [
+    {"horse_id": "hrs_17394897114", "horse": "Apricot", "chance_pct": 27.0, "reason": "Only fig 52 (below field avg), held-up style in a steady pace, trainer 0/9 last 14 days"},
+    {"horse_id": "hrs_65973439", "horse": "Better Yet", "chance_pct": 16.0, "reason": "First-time tongue tie, prominent style suits slow pace, model 33.3%"}
+  ], "checks": []},
+  {"race_id": "rac_32306403077", "changes": [
+    {"horse_id": "hrs_35123662", "horse": "Golspie", "chance_pct": 21.0, "reason": "Best recent figure 67 (+13 lb), finished strongly last time, model 26.8%"},
+    {"horse_id": "hrs_36738604", "horse": "Tortured Soul", "chance_pct": 11.0, "reason": "Yard cold 3/56, winless in six, model only 3.8%"},
+    {"horse_id": "hrs_62296780", "horse": "Ganodin", "chance_pct": 4.0, "reason": "Recent figures 39 lb below mark, faded last time, 42 days off, yard 2/40"},
+    {"horse_id": "hrs_36386861", "horse": "Meet Me In Meraki", "chance_pct": 3.8, "reason": "Won two starts before last run incl. at Southwell 11f; model 11.5%"}
+  ], "checks": []},
+  {"race_id": "rac_32306405014", "changes": [
+    {"horse_id": "hrs_17394429850", "horse": "Seddeeg", "chance_pct": 19.5, "reason": "Debut C&D figure 60 is 21 lb above field average; model 23.6%"}
+  ], "checks": []},
+  {"race_id": "rac_32306771107", "changes": [
+    {"horse_id": "hrs_36779883", "horse": "Imola", "chance_pct": 17.0, "reason": "Best figure 68 (+12 lb) when 2nd last time, 9 lb above current mark"},
+    {"horse_id": "hrs_39961733", "horse": "Concert Party", "chance_pct": 7.0, "reason": "Poor recent finishing positions, 92-day break, model 2.7%"},
+    {"horse_id": "hrs_54525485", "horse": "Burford Beauty", "chance_pct": 8.5, "reason": "Recent winner, prominent style suits steady pace; model 20.4%"},
+    {"horse_id": "hrs_37275420", "horse": "King of Charm", "chance_pct": 4.0, "reason": "Figures 7 lb below mark, two recent 9ths, held up in steady pace"}
+  ], "checks": [
+    {"horse_id": "hrs_45095134", "horse": "Mythical Isle", "verdict": "BET", "reason": "Won last time 3 days ago, figures 6 lb above mark, form 2-1 recently; no specific negative"}
+  ]},
+  {"race_id": "rac_32306406951", "changes": [
+    {"horse_id": "hrs_35767599", "horse": "Under The Sun", "chance_pct": 22.0, "reason": "Fifth in each of last three, held-up style in a steady pace; model 15.9%"},
+    {"horse_id": "hrs_32076037", "horse": "Have You A Minute", "chance_pct": 9.0, "reason": "Figures 6 lb below mark, 9th last time, held up in steady pace"},
+    {"horse_id": "hrs_43508556", "horse": "Keats House", "chance_pct": 13.0, "reason": "Solid 2-2-3 recent form, fig 57 above field avg; model 15.5%"},
+    {"horse_id": "hrs_50590337", "horse": "Typeface", "chance_pct": 8.5, "reason": "Last of 12 (fig 27) just two days ago; yard 2/40"}
+  ], "checks": [
+    {"horse_id": "hrs_35767599", "horse": "Under The Sun", "verdict": "SKIP", "reason": "Three straight 5ths and hold-up style vs steady pace; model 15.9% well below market"}
+  ]},
+  {"race_id": "rac_32306408888", "changes": [], "checks": []},
+  {"race_id": "rac_32306410825", "changes": [
+    {"horse_id": "hrs_50433558", "horse": "Orange Emperor", "chance_pct": 19.0, "reason": "Leader likely taken on in contested pace, winless in six, 135 lb from stall 12"},
+    {"horse_id": "hrs_52710343", "horse": "Head For Freedom", "chance_pct": 24.0, "reason": "Hold-up style suited by contested lead; figures 6 lb above mark"},
+    {"horse_id": "hrs_58843904", "horse": "My Mate Mackley", "chance_pct": 8.0, "reason": "Front-runner likely taken on for the lead; two recent 6ths"},
+    {"horse_id": "hrs_49144067", "horse": "Cosmic Clarets", "chance_pct": 4.0, "reason": "Last figure 23, 36 lb below mark; trainer 1/27"},
+    {"horse_id": "hrs_54525527", "horse": "Jenny Jerome", "chance_pct": 3.2, "reason": "Best figure 62 (+10 lb), 4 lb above mark, trainer 1/5"}
+  ], "checks": [
+    {"horse_id": "hrs_50433558", "horse": "Orange Emperor", "verdict": "SKIP", "reason": "Pace data says leader will be taken on in 4-way speed duel; winless in six from wide draw"}
+  ]},
+  {"race_id": "rac_32306412762", "changes": [
+    {"horse_id": "hrs_45662183", "horse": "Our Planet", "chance_pct": 24.0, "reason": "Ran 7/8 (fig 47) only 1 day ago, quick back-up after a poor run"},
+    {"horse_id": "hrs_48112323", "horse": "Fantasy Obsessor", "chance_pct": 24.0, "reason": "Lone leader, may get an uncontested lead; C&D placings"},
+    {"horse_id": "hrs_42042126", "horse": "HK Fourteen", "chance_pct": 6.0, "reason": "Figures 29 lb below mark, unplaced last two"},
+    {"horse_id": "hrs_35864409", "horse": "Blue Force", "chance_pct": 6.5, "reason": "Best figure 62 (+9 lb), won at trip; model 14.9%"}
+  ], "checks": [
+    {"horse_id": "hrs_45662183", "horse": "Our Planet", "verdict": "SKIP", "reason": "Beaten 7th of 8 with fig 47 yesterday; backing up after 1 day is a specific doubt"}
+  ]}
+]}

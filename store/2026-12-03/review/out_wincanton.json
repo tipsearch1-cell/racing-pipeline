@@ -1,0 +1,35 @@
+{"meeting": "wincanton", "races": [
+  {"race_id": "rac_32306418573", "changes": [
+    {"horse_id": "hrs_59710847", "horse": "Roxy Russet", "chance_pct": 28.0, "reason": "Best recent figure 111, 12 lb above field average; prominent style suits the expected slow pace; trainer 3/12 in 14 days"},
+    {"horse_id": "hrs_46449844", "horse": "Just A Heartbeat", "chance_pct": 30.0, "reason": "Held-up runner facing a steady gallop, hard to come from off the pace"},
+    {"horse_id": "hrs_17395298669", "horse": "Maxi Mirage", "chance_pct": 11.0, "reason": "Best recent figure 92, 7 lb below field average"},
+    {"horse_id": "hrs_60884859", "horse": "Briery Bluebelle", "chance_pct": 4.5, "reason": "Pulled up on only hurdles start last time"}
+  ], "checks": []},
+  {"race_id": "rac_32306414699", "changes": [
+    {"horse_id": "hrs_34788572", "horse": "Ellerton", "chance_pct": 33.0, "reason": "Lone habitual front-runner likely to get an easy lead; trainer 11/31 in 14 days; offset partly by 66-day absence"},
+    {"horse_id": "hrs_40920096", "horse": "Thankyouandplease", "chance_pct": 18.0, "reason": "Jumping mistakes in 2 of last 5 and an unseat/fall; ran only 3 days ago"},
+    {"horse_id": "hrs_24216962", "horse": "Western Soldier", "chance_pct": 15.5, "reason": "Best recent figure 82, 16 lb below field average; winless in last six"}
+  ], "checks": []},
+  {"race_id": "rac_32306416636", "changes": [
+    {"horse_id": "hrs_17393186594", "horse": "Our Wee Horse", "chance_pct": 38.0, "reason": "Only runner with established prominent style (led 29%) in a slow/tactical race with no front-runner; consistent 252 form"}
+  ], "checks": []},
+  {"race_id": "rac_32306420510", "changes": [
+    {"horse_id": "hrs_32733463", "horse": "Woodstock City", "chance_pct": 47.0, "reason": "Two recent wins, figures 9 lb above current mark (well handicapped), trainer 11/46 in 14 days"},
+    {"horse_id": "hrs_51090914", "horse": "Religous Cross", "chance_pct": 23.0, "reason": "Trainer 0/17 in 14 days; held-up runner facing a steady gallop; 55 days off"},
+    {"horse_id": "hrs_46265506", "horse": "Secret Sniper", "chance_pct": 19.0, "reason": "Best recent figure 104, 5 lb below field average; held up in a slow-pace race"}
+  ], "checks": []},
+  {"race_id": "rac_32306422447", "changes": [
+    {"horse_id": "hrs_34637981", "horse": "Rangatira Jack", "chance_pct": 18.5, "reason": "Lone habitual front-runner, may get an uncontested lead; has won at this trip or further"},
+    {"horse_id": "hrs_37489753", "horse": "Giddyupadingdong", "chance_pct": 10.0, "reason": "Trainer 0/17 in 14 days; faded last time (-3.8% finishing speed); OR 10 lb below field average"},
+    {"horse_id": "hrs_34471843", "horse": "Mach Ten", "chance_pct": 8.5, "reason": "Fitness doubt after 342 days off; poor form figures /88P9"},
+    {"horse_id": "hrs_58844009", "horse": "Look Don't Stare", "chance_pct": 3.5, "reason": "Poor recent finishes 997-78 and faded last time (-7.5%)"}
+  ], "checks": []},
+  {"race_id": "rac_32306424384", "changes": [
+    {"horse_id": "hrs_49578025", "horse": "Saint Invictus", "chance_pct": 13.0, "reason": "Recent figures 8 lb below current mark, poor finishes, carries 168 lb; model only 4.2%"},
+    {"horse_id": "hrs_50841924", "horse": "Daring To Dream", "chance_pct": 16.0, "reason": "Comment says hard to fancy; OR 14 lb below field average; held up in a slow-pace race"},
+    {"horse_id": "hrs_45920595", "horse": "Lacrima", "chance_pct": 5.0, "reason": "Faded badly last time (-16.8%); trainer 0/11 in 14 days"},
+    {"horse_id": "hrs_22907164", "horse": "Great d'Ange", "chance_pct": 4.0, "reason": "Poor recent finishes including pulled up last time; aged 10"}
+  ], "checks": [
+    {"horse_id": "hrs_57654415", "horse": "Black Dakota", "verdict": "BET", "reason": "Best recent figure in field (91, 6 lb above average), consistent placed form and second last time; the steady-pace concern is the only negative and not enough to doubt him"}
+  ]}
+]}

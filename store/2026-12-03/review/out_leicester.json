@@ -1,0 +1,29 @@
+{"meeting": "leicester", "races": [
+  {"race_id": "rac_32306426321", "changes": [
+    {"horse_id": "hrs_65225328", "horse": "Retro Rocket", "chance_pct": 2.0, "reason": "Poor recent finishing positions, trainer 0/6 in 14 days, and a hold-up horse in a race expected to be steadily run"}
+  ], "checks": []},
+  {"race_id": "rac_32306428258", "changes": [
+    {"horse_id": "hrs_17395805567", "horse": "Ava's Friend Bill", "chance_pct": 4.0, "reason": "Faded last time (-3.5% finishing speed) and is held up when a steady pace is expected"}
+  ], "checks": []},
+  {"race_id": "rac_32306430195", "changes": [
+    {"horse_id": "hrs_41090861", "horse": "Assured", "chance_pct": 4.0, "reason": "Form 60 with poor recent positions, trainer 0/7, and held up in a race expected to be steadily run"}
+  ], "checks": []},
+  {"race_id": "rac_32306432132", "changes": [
+    {"horse_id": "hrs_29422449", "horse": "Welsh Charger", "chance_pct": 24.0, "reason": "Form 6U67-8 with poor positions, trainer 0/9 in 14 days, faded last time, and top weight of 168lb"},
+    {"horse_id": "hrs_29801800", "horse": "Aimeric", "chance_pct": 30.0, "reason": "Two wins in his last six, has won at this trip, and the yard is 9/26 in the last 14 days"},
+    {"horse_id": "hrs_51091054", "horse": "King Jon Oliver", "chance_pct": 13.0, "reason": "Pulled up in his last two runs, with jumping mistakes in 3 of his last 5; first-time blinkers only partly offset this"},
+    {"horse_id": "hrs_22655857", "horse": "Spot On Soph", "chance_pct": 9.0, "reason": "Recent figures are 12lb below her mark, she is 10yo, and she is held up when a steady pace is expected"}
+  ], "checks": []},
+  {"race_id": "rac_32306434069", "changes": [
+    {"horse_id": "hrs_44721733", "horse": "Zaraquelle", "chance_pct": 19.0, "reason": "Held up when a steady pace is expected, and winless in her last five"},
+    {"horse_id": "hrs_59059280", "horse": "Viva Vincente", "chance_pct": 14.0, "reason": "Yard 1/22 in the last fortnight, form 6050-8, and faded last time"},
+    {"horse_id": "hrs_37673370", "horse": "Charles Morin", "chance_pct": 17.0, "reason": "Recent figures 4lb above his mark, finished strongly when second last time, and carries 7lb less than average"},
+    {"horse_id": "hrs_63357364", "horse": "Georgie's Lady", "chance_pct": 5.0, "reason": "Recent figures 9lb above her mark and the field's best recent figure (95), though she has made jumping errors"}
+  ], "checks": [
+    {"horse_id": "hrs_57439242", "horse": "Burning Embers", "verdict": "BET", "reason": "Top-rated (OR 90), improving (6-2-4) with recent figures 86 and 88, and the yard is 30/102; 166lb is the only drawback"}
+  ]},
+  {"race_id": "rac_32306436006", "changes": [
+    {"horse_id": "hrs_45661714", "horse": "Chambers", "chance_pct": 12.0, "reason": "Fell last time, form 667F, and trainer 0/14 in 14 days"},
+    {"horse_id": "hrs_52021319", "horse": "Mc'flo", "chance_pct": 12.0, "reason": "Lone front-runner who may get an easy lead, with recent figures 8lb above her mark and second last time"}
+  ], "checks": []}
+]}

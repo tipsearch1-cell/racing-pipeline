@@ -1,0 +1,57 @@
+{"meeting": "chelmsford_aw", "races": [
+  {"race_id": "rac_32306370148", "changes": [
+    {"horse_id": "hrs_35714406", "horse": "Merrimack", "chance_pct": 11.5, "reason": "Comment: slipped to 7th and 6th, 59 days off, 134lb from stall 1; trainer 0/11 in 14 days"},
+    {"horse_id": "hrs_53081448", "horse": "King of Chaos", "chance_pct": 5.0, "reason": "Poor recent form, figures 8lb below mark, held-up style in slow-pace race"},
+    {"horse_id": "hrs_52709531", "horse": "Sapphire Steps", "chance_pct": 5.5, "reason": "Trainer 0/14 in 14 days, poor recent finishing positions, 57 days off"},
+    {"horse_id": "hrs_52897208", "horse": "Dawn Romance", "chance_pct": 4.2, "reason": "Best recent figure 51, 14lb below field; figures 16lb below mark"}
+  ], "checks": []},
+  {"race_id": "rac_32306372085", "changes": [
+    {"horse_id": "hrs_17394796986", "horse": "Hell of An Angel", "chance_pct": 30.0, "reason": "Held up in slow-pace race, trainer 0/9 in 14 days, model only 12.9%"},
+    {"horse_id": "hrs_65005213", "horse": "Celestial Fire", "chance_pct": 32.0, "reason": "Won last time at this trip, prominent style suits slow pace, model 37.5%"},
+    {"horse_id": "hrs_17394436108", "horse": "Moulton Queen", "chance_pct": 14.0, "reason": "Held-up style in slow-pace race; fig 53 only"},
+    {"horse_id": "hrs_7000000364", "horse": "Langdale Lass", "chance_pct": 4.8, "reason": "Returns from 121-day break and held up in slow-pace race"}
+  ], "checks": []},
+  {"race_id": "rac_32306374022", "changes": [
+    {"horse_id": "hrs_65610356", "horse": "Zambezi Shark", "chance_pct": 22.0, "reason": "133lb from stall 10 flagged by comment; trainer 0/11; model only 7.6%"},
+    {"horse_id": "hrs_7000002121", "horse": "Casablanca Dream", "chance_pct": 19.0, "reason": "Consistent placed form (2nd last time), trainer 3/13, model 32.6%"},
+    {"horse_id": "hrs_63034083", "horse": "Invincible Isaac", "chance_pct": 15.0, "reason": "Solid form, best figure 65 is 10lb above field average"},
+    {"horse_id": "hrs_65710848", "horse": "Angel Ang", "chance_pct": 4.5, "reason": "Pace: lone front-runner likely to get an easy lead"},
+    {"horse_id": "hrs_17389867768", "horse": "Pirates Paradise", "chance_pct": 2.3, "reason": "Three straight 7ths, best figure 18lb below field, faded last time"},
+    {"horse_id": "hrs_17390111830", "horse": "Reviens Demain", "chance_pct": 1.7, "reason": "Poor recent form, figures 10lb below mark, 49 days off"}
+  ], "checks": []},
+  {"race_id": "rac_32306375959", "changes": [
+    {"horse_id": "hrs_17394191003", "horse": "La Conquista", "chance_pct": 28.0, "reason": "Held-up style in slow-pace race from draw 9"},
+    {"horse_id": "hrs_17394017865", "horse": "Almanueva", "chance_pct": 12.5, "reason": "Fig 64 above field average and finished strongly last time"},
+    {"horse_id": "hrs_17391990273", "horse": "Selvage", "chance_pct": 4.0, "reason": "Trainer 0/8 in 14 days, 64 days off, 8th on debut"},
+    {"horse_id": "hrs_17394556053", "horse": "Heather Way", "chance_pct": 3.5, "reason": "Best figure 53 below field average; held up in slow-pace race"},
+    {"horse_id": "hrs_17392255195", "horse": "Banner Babe", "chance_pct": 2.4, "reason": "Fig 64 above field average, trainer 6/26 in 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32306377896", "changes": [
+    {"horse_id": "hrs_41014057", "horse": "Startling", "chance_pct": 15.0, "reason": "Lone leader likely to get uncontested lead; won over C&D (Chelmsford 5f) two runs back, well handicapped"},
+    {"horse_id": "hrs_29608880", "horse": "Michaela's Boy", "chance_pct": 15.0, "reason": "Best figure 92, 7lb above field; recent figures 8lb above mark"},
+    {"horse_id": "hrs_52742165", "horse": "Elara May", "chance_pct": 19.0, "reason": "68-day break flagged as main risk; held up behind lone leader"}
+  ], "checks": []},
+  {"race_id": "rac_32306379833", "changes": [
+    {"horse_id": "hrs_58251522", "horse": "Stellar Vision", "chance_pct": 10.5, "reason": "Figures 11lb below mark, trainer 0/11, poor recent finishing positions"},
+    {"horse_id": "hrs_40919102", "horse": "Lexington Jet", "chance_pct": 9.0, "reason": "Well beaten recently and returns from 90-day break; model 3.7%"},
+    {"horse_id": "hrs_40745978", "horse": "Tina's Indian", "chance_pct": 14.0, "reason": "First-time blinkers; best figure 86, 18lb above field average"},
+    {"horse_id": "hrs_17391594976", "horse": "Missmisfortune", "chance_pct": 9.0, "reason": "Figures 18lb below mark, trainer 0/9; comment says 130lb off 80 a big ask"},
+    {"horse_id": "hrs_25263273", "horse": "Bell Shot", "chance_pct": 5.5, "reason": "Unplaced latest, figures 13lb below mark"},
+    {"horse_id": "hrs_51619169", "horse": "Rock Iguana", "chance_pct": 1.0, "reason": "Figures 33lb below mark, best figure 26lb below field, faded last time"}
+  ], "checks": [
+    {"horse_id": "hrs_41814759", "horse": "Dapper Guest", "verdict": "BET", "reason": "Best figure 88, 20lb above field; two wins in last six, has won at trip; no specific doubt on card"}
+  ]},
+  {"race_id": "rac_32306381770", "changes": [
+    {"horse_id": "hrs_56065989", "horse": "Blue Samuna", "chance_pct": 20.0, "reason": "Comment: winless in six, form tailing off (4th, 5th, 6th)"},
+    {"horse_id": "hrs_17392137336", "horse": "Raider", "chance_pct": 11.0, "reason": "Two 8ths, figures 17lb below mark, held up in slow-pace race"},
+    {"horse_id": "hrs_43892485", "horse": "Liberate", "chance_pct": 4.5, "reason": "Winless in six, faded 7.2% last time, last of 12"}
+  ], "checks": []},
+  {"race_id": "rac_32306383707", "changes": [
+    {"horse_id": "hrs_37774590", "horse": "Assail", "chance_pct": 23.0, "reason": "Held-up style in slow-pace race, 50 days off, 5th last time"},
+    {"horse_id": "hrs_54842515", "horse": "Oppenheimer", "chance_pct": 23.0, "reason": "Back-to-back wins two and three runs back, prominent style, 13lb less than average, trainer 7/47"},
+    {"horse_id": "hrs_26961459", "horse": "Parlando", "chance_pct": 15.5, "reason": "Trainer 2/40 and 58 days off per comment; held up in slow-pace race"},
+    {"horse_id": "hrs_40514663", "horse": "Wyld Bill", "chance_pct": 11.5, "reason": "Figures 7lb below mark, poor recent finishing positions, top weight"}
+  ], "checks": [
+    {"horse_id": "hrs_37774590", "horse": "Assail", "verdict": "SKIP", "reason": "Held-up runner in slow tactical pace (DATA against) after 50 days off; chance lowered"}
+  ]}
+]}
