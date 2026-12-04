@@ -1,0 +1,77 @@
+{"meeting": "dundalk_aw", "races": [
+  {"race_id": "rac_32306620021",
+   "changes": [
+     {"horse_id": "hrs_41228803", "horse": "Lethimfly", "chance_pct": 19.0, "reason": "Lone habitual leader, may get uncontested lead; form 12 with best fig 78 at this trip"},
+     {"horse_id": "hrs_43417990", "horse": "Prairie Girl", "chance_pct": 7.5, "reason": "93-day absence, trainer 0/8 in 14 days, carries 5 lb more than average"},
+     {"horse_id": "hrs_35513198", "horse": "Clonmacash", "chance_pct": 4.5, "reason": "65-day absence and two sixths since last win"},
+     {"horse_id": "hrs_28533918", "horse": "Cuban Grey", "chance_pct": 8.0, "reason": "Winless in six, best recent fig 70 is 4 lb below field average"}
+   ],
+   "checks": [
+     {"horse_id": "hrs_41228803", "horse": "Lethimfly", "verdict": "BET", "reason": "Lone front-runner with improving figs 75-78 and form 12; no specific doubt on card"}
+   ]},
+  {"race_id": "rac_32306621958",
+   "changes": [
+     {"horse_id": "hrs_17394009521", "horse": "Unstoppable Army", "chance_pct": 6.0, "reason": "Fig 61 12 lb above field average and finished strongly last time"},
+     {"horse_id": "hrs_17395962017", "horse": "Se Per Caso", "chance_pct": 1.5, "reason": "Only fig 30, 20 lb below field average"},
+     {"horse_id": "hrs_17395963060", "horse": "Sea The Sol", "chance_pct": 1.0, "reason": "Fig 17, 32 lb below field average, faded last time"}
+   ],
+   "checks": [
+     {"horse_id": "hrs_65774919", "horse": "On Just Terms", "verdict": "BET", "reason": "Best fig 69 is 20 lb clear of field average and finished strongly last time"}
+   ]},
+  {"race_id": "rac_32306623895",
+   "changes": [
+     {"horse_id": "hrs_17393888533", "horse": "Dublin's Knight", "chance_pct": 11.0, "reason": "Recent figs 18 lb below current mark, carrying 15 lb more than average"}
+   ],
+   "checks": [
+     {"horse_id": "hrs_59862467", "horse": "Son Of Beauty", "verdict": "BET", "reason": "Last-time-out C&D winner with fig 86, 4 lb above field average; no specific doubt"}
+   ]},
+  {"race_id": "rac_32306889264",
+   "changes": [
+     {"horse_id": "hrs_59025295", "horse": "Pocket Jacks", "chance_pct": 24.0, "reason": "Figs 6 lb above mark, best fig 18 lb above field, prominent in slow-pace race"},
+     {"horse_id": "hrs_66655253", "horse": "Aghadrum Boy", "chance_pct": 9.5, "reason": "Hold-up horse in steady-pace race; winless in six"},
+     {"horse_id": "hrs_41596842", "horse": "Local Lad", "chance_pct": 6.5, "reason": "Held up with steady gallop expected, poor recent positions, 9 lb more than average"},
+     {"horse_id": "hrs_23208983", "horse": "Morning Approach", "chance_pct": 4.0, "reason": "Two thirds, figs 11 lb above mark and finished strongly"},
+     {"horse_id": "hrs_66655281", "horse": "Private Peaceful", "chance_pct": 1.8, "reason": "Recent figs 36 lb below current mark"},
+     {"horse_id": "hrs_43003331", "horse": "Lady Chartwell", "chance_pct": 1.6, "reason": "Run of unplaced efforts, figs 10 lb below mark, held up from stall 15"},
+     {"horse_id": "hrs_29227289", "horse": "True Statesman", "chance_pct": 1.2, "reason": "855-day absence"}
+   ],
+   "checks": [
+     {"horse_id": "hrs_59025295", "horse": "Pocket Jacks", "verdict": "BET", "reason": "Form 12, looks well handicapped and pace setup suits a prominent racer"}
+   ]},
+  {"race_id": "rac_32306625832",
+   "changes": [
+     {"horse_id": "hrs_39848655", "horse": "Vibrato", "chance_pct": 6.5, "reason": "Figs 6 lb below mark, faded last time, held up in slow-pace race"},
+     {"horse_id": "hrs_17394041854", "horse": "Jenny Spider", "chance_pct": 6.0, "reason": "Poor recent positions, held up with steady gallop likely"},
+     {"horse_id": "hrs_53602234", "horse": "Spiritofthedawn", "chance_pct": 7.0, "reason": "Second last time, figs 7 lb above mark, prominent style suits pace"},
+     {"horse_id": "hrs_60626790", "horse": "Princess Chloe", "chance_pct": 5.0, "reason": "Figs 7 lb below mark, trainer 0/17 in 14 days"},
+     {"horse_id": "hrs_31149090", "horse": "God Knows", "chance_pct": 6.0, "reason": "Best fig 65 is 16 lb above field, figs 10 lb above mark"},
+     {"horse_id": "hrs_18504633", "horse": "Free Solo", "chance_pct": 4.0, "reason": "Best fig 67 is 18 lb above field, figs 12 lb above mark"}
+   ],
+   "checks": [
+     {"horse_id": "hrs_54304369", "horse": "Polanco", "verdict": "BET", "reason": "Last-time-out C&D winner, prominent in slow-pace race, first-time hood/tongue tie"}
+   ]},
+  {"race_id": "rac_32306627769",
+   "changes": [
+     {"horse_id": "hrs_17395964103", "horse": "Meet The Day", "chance_pct": 4.5, "reason": "Debut fig 68 is 10 lb above field average"}
+   ],
+   "checks": [
+     {"horse_id": "hrs_65974475", "horse": "Sunatia", "verdict": "BET", "reason": "Four straight seconds, OR 6 lb above field and model agrees at 42.8%"}
+   ]},
+  {"race_id": "rac_32306629706",
+   "changes": [
+     {"horse_id": "hrs_42451850", "horse": "In The Minus", "chance_pct": 17.0, "reason": "Hold-up horse in a slow/tactical race from stall 17; winless in five"},
+     {"horse_id": "hrs_51866388", "horse": "Showyoutheropes", "chance_pct": 17.0, "reason": "Two C&D seconds, best fig 59 11 lb above field, finished strongly"},
+     {"horse_id": "hrs_31188206", "horse": "Doctor Grace", "chance_pct": 9.5, "reason": "C&D winner two back, fig 57 and finished strongly last time"},
+     {"horse_id": "hrs_55545686", "horse": "Almenfee", "chance_pct": 4.0, "reason": "177-day absence, trainer 0/12 in 14 days"},
+     {"horse_id": "hrs_42326592", "horse": "Rising Sky", "chance_pct": 4.0, "reason": "111-day absence, trainer 0/9 in 14 days"}
+   ],
+   "checks": [
+     {"horse_id": "hrs_42451850", "horse": "In The Minus", "verdict": "SKIP", "reason": "Held-up style against expected steady gallop, wide draw 17, model only 6.5%"}
+   ]},
+  {"race_id": "rac_32306631643",
+   "changes": [
+     {"horse_id": "hrs_40260612", "horse": "Aeronautic", "chance_pct": 30.0, "reason": "125-day absence and carries 10 lb more than average"},
+     {"horse_id": "hrs_36614963", "horse": "Tatateo", "chance_pct": 17.0, "reason": "Held up with steady gallop likely; 132 lb on mark of 92"}
+   ],
+   "checks": []}
+]}

@@ -1,0 +1,41 @@
+{"meeting": "exeter", "races": [
+  {"race_id": "rac_32306496053", "changes": [
+    {"horse_id": "hrs_48953128", "horse": "Lydeard Girl", "chance_pct": 15.5, "reason": "Recent figures 7 lb below mark, faded last run (-2.4%), jumping mistakes in 2 of last 5 and carries 10 lb more than average"},
+    {"horse_id": "hrs_52709097", "horse": "Charlies Jetaway", "chance_pct": 12.5, "reason": "Pulled up last time and returns from 281 days off; comment says hard to fancy"},
+    {"horse_id": "hrs_38499293", "horse": "Bredon Hill Dart", "chance_pct": 6.5, "reason": "Two pulled-up runs, 234-day break, and held-up style against a slow tactical pace"},
+    {"horse_id": "hrs_27565944", "horse": "Hillsin", "chance_pct": 4.5, "reason": "Poor recent form (0P-P79), top weight 162 lb after 104 days off"}
+  ], "checks": []},
+  {"race_id": "rac_32306497990", "changes": [
+    {"horse_id": "hrs_60250120", "horse": "Valiant Soldier", "chance_pct": 19.0, "reason": "Best hurdle figure 111 (5 lb above field average, above favourite's 107), prominent in slow pace, trainer 5/25"},
+    {"horse_id": "hrs_58843995", "horse": "Guste's Dance", "chance_pct": 3.0, "reason": "Returns from 244-day break and first run over hurdles"}
+  ], "checks": []},
+  {"race_id": "rac_32306499927", "changes": [
+    {"horse_id": "hrs_47033098", "horse": "Top Jimmy", "chance_pct": 38.0, "reason": "Jumping mistakes in 2 of last 4 runs and fell in 1 of last 4 jumps runs; model only 27.5%"},
+    {"horse_id": "hrs_48258917", "horse": "Fountains Blenhein", "chance_pct": 37.0, "reason": "Lone habitual front-runner likely to get an uncontested lead; has won at this trip"}
+  ], "checks": []},
+  {"race_id": "rac_32306501864", "changes": [
+    {"horse_id": "hrs_18572358", "horse": "Time To Bite", "chance_pct": 15.5, "reason": "Recent figures 7 lb below mark, faded last run (-3.0%), and two likely leaders means a contested front"}
+  ], "checks": []},
+  {"race_id": "rac_32306503801", "changes": [
+    {"horse_id": "hrs_17391919349", "horse": "Action Replay", "chance_pct": 11.5, "reason": "Best figure 66 is 10 lb below field average and 14 lb below his mark, poor recent finishes"},
+    {"horse_id": "hrs_45445372", "horse": "Morissette", "chance_pct": 19.0, "reason": "Second last time with best figure 94, 18 lb above field average"},
+    {"horse_id": "hrs_47475190", "horse": "Border Gem", "chance_pct": 9.5, "reason": "First-time blinkers, best figure 82 above field average, prominent style suits slow pace"},
+    {"horse_id": "hrs_29691557", "horse": "Prince Rhinegold", "chance_pct": 4.5, "reason": "Refused last time out; OR 11 lb below field average"},
+    {"horse_id": "hrs_37027144", "horse": "Forest Hills", "chance_pct": 2.5, "reason": "Best figure 57, 19 lb below field average; held up against slow pace"}
+  ], "checks": [
+    {"horse_id": "hrs_43385377", "horse": "The Padster", "verdict": "BET", "reason": "Third 8 days ago with figure 81 (5 lb above field average) and prominent style suits the slow pace; no specific reason to doubt"}
+  ]},
+  {"race_id": "rac_32306505738", "changes": [
+    {"horse_id": "hrs_28824544", "horse": "Safe Destination", "chance_pct": 18.5, "reason": "Habitual leader likely taken on in a strong contested pace; jumping mistakes in 2 of last 3 runs"},
+    {"horse_id": "hrs_28824621", "horse": "Carrigmoorna Rowan", "chance_pct": 18.0, "reason": "Recent figures 7 lb below mark, best figure 88 is 6 lb below field average"},
+    {"horse_id": "hrs_29621977", "horse": "Daring Plan", "chance_pct": 20.5, "reason": "Won last time, finished strongly (+5.5%), carries 8 lb less than average; strong pace suits"},
+    {"horse_id": "hrs_23643305", "horse": "Valirann Gold", "chance_pct": 9.5, "reason": "Best figure 69 is 25 lb below field average and 10 lb below his mark"},
+    {"horse_id": "hrs_17371039", "horse": "Enjoy d'Allen", "chance_pct": 6.0, "reason": "Faded last run (-5.0%), aged 12, and likely taken on for the lead"}
+  ], "checks": [
+    {"horse_id": "hrs_28824544", "horse": "Safe Destination", "verdict": "SKIP", "reason": "Front-runner in a race with 3 habitual leaders (likely taken on) plus jumping mistakes in 2 of last 3 runs"}
+  ]},
+  {"race_id": "rac_32306507675", "changes": [
+    {"horse_id": "hrs_17393411882", "horse": "Iced Spirit", "chance_pct": 2.2, "reason": "Trainer 0 wins from 10 runs in last 14 days"},
+    {"horse_id": "hrs_17394955522", "horse": "Yellow N Red", "chance_pct": 1.2, "reason": "Faded badly on only run (-19.7% finishing speed, 12/13)"}
+  ], "checks": []}
+]}

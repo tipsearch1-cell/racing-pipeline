@@ -1,0 +1,74 @@
+{"meeting": "newcastle_aw", "races": [
+  {"race_id": "rac_32306509612", "changes": [
+    {"horse_id": "hrs_38648876", "horse": "Sycamore Gap", "chance_pct": 25.0, "reason": "Back after just 2 days (comment flags as a worry) and trainer 0/8 in 14 days"},
+    {"horse_id": "hrs_22354612", "horse": "Haveyoumissedme", "chance_pct": 19.0, "reason": "Trainer 0/15 in 14 days, 55-day absence, carries 7 lb above average; model 14.9%"},
+    {"horse_id": "hrs_45192602", "horse": "Naval Command", "chance_pct": 8.0, "reason": "Winless recent form 595584 and trainer 1/20; model 5.0%"},
+    {"horse_id": "hrs_27358926", "horse": "Matched", "chance_pct": 7.5, "reason": "Returns from 265-day absence, fitness doubt"},
+    {"horse_id": "hrs_22064812", "horse": "Clansman", "chance_pct": 2.6, "reason": "Poor recent placings, trainer 0/8, likely taken on for the lead in strong pace"},
+    {"horse_id": "hrs_45256764", "horse": "Uncle Liam", "chance_pct": 1.7, "reason": "Best recent figure 37, 18 lb below field; likely taken on for lead"}
+  ], "checks": [
+    {"horse_id": "hrs_38648876", "horse": "Sycamore Gap", "verdict": "SKIP", "reason": "Two-day turnaround after only 4th last time plus trainer 0/8 in 14 days"}
+  ]},
+  {"race_id": "rac_32306511549", "changes": [
+    {"horse_id": "hrs_412692889", "horse": "Kartini", "chance_pct": 11.5, "reason": "Best recent figure 65 (10 lb above field), won at trip; model 20.5%"},
+    {"horse_id": "hrs_55978580", "horse": "Saahir", "chance_pct": 12.0, "reason": "Lone leader, first-time blinkers, figures 8 lb above mark"},
+    {"horse_id": "hrs_35881223", "horse": "Naturalia", "chance_pct": 7.5, "reason": "Figures 7 lb above mark, finished strongly last time, consistent"},
+    {"horse_id": "hrs_55634292", "horse": "Senor Campanaro", "chance_pct": 10.5, "reason": "Ninth last time, 58 days off and trainer 0/9"},
+    {"horse_id": "hrs_40514670", "horse": "Lone Piper", "chance_pct": 4.0, "reason": "No better than 7th in last five, poor recent placings"},
+    {"horse_id": "hrs_49389277", "horse": "Palavar", "chance_pct": 3.5, "reason": "Pulled up twice in recent hurdle runs, 58 days off; model 2.0%"},
+    {"horse_id": "hrs_40919424", "horse": "Far Ahead", "chance_pct": 4.5, "reason": "Best figure 44, 11 lb below field; trainer 0/13"},
+    {"horse_id": "hrs_55731998", "horse": "Spirit of Nature", "chance_pct": 8.0, "reason": "Figures 6 lb below mark, best figure 11 lb below field"}
+  ], "checks": [
+    {"horse_id": "hrs_21926786", "horse": "Titian", "verdict": "BET", "reason": "Two recent 3rds with top figure 64 (9 lb above field), quick return over course and trip"}
+  ]},
+  {"race_id": "rac_32306513486", "changes": [
+    {"horse_id": "hrs_63033985", "horse": "Ranting Duke", "chance_pct": 33.0, "reason": "Returns from 123-day break, faded last time, form 5D79; model 10.5%"},
+    {"horse_id": "hrs_17391718050", "horse": "Cyberspace", "chance_pct": 37.0, "reason": "Four straight 2nds with rising figures (69 last over C&D); model 48%"}
+  ], "checks": []},
+  {"race_id": "rac_32306515423", "changes": [
+    {"horse_id": "hrs_54644730", "horse": "Darkwing", "chance_pct": 10.5, "reason": "Best figure 44, 23 lb below mark; three straight 5ths"},
+    {"horse_id": "hrs_62583087", "horse": "Keogie", "chance_pct": 7.0, "reason": "First-time hood and model 22%, though figures below mark"}
+  ], "checks": []},
+  {"race_id": "rac_32306517360", "changes": [
+    {"horse_id": "hrs_40205844", "horse": "Oriental Prince", "chance_pct": 17.5, "reason": "Trainer 1/21 and one win in last six; model 10.4%"},
+    {"horse_id": "hrs_50433670", "horse": "Big Fun", "chance_pct": 14.5, "reason": "Ninth and faded last time, 57 days off, stall 10"},
+    {"horse_id": "hrs_29748383", "horse": "Beaumadier", "chance_pct": 8.5, "reason": "Last figure 78, 4 lb above mark, won over C&D in October"},
+    {"horse_id": "hrs_54337437", "horse": "Sea Cookie", "chance_pct": 6.3, "reason": "Good recent placings, trainer 3/18; model 13.9%"},
+    {"horse_id": "hrs_36555512", "horse": "Curious Rover", "chance_pct": 3.8, "reason": "First-time tongue tie, figures 4 lb above mark"},
+    {"horse_id": "hrs_31492755", "horse": "Dark Kestrel", "chance_pct": 3.5, "reason": "Held up in a slow-pace race, figures 7 lb below mark"}
+  ], "checks": [
+    {"horse_id": "hrs_29227226", "horse": "Paddy's Day", "verdict": "BET", "reason": "Consistent C&D figures 79-83, well handicapped, prominent style suits slow pace"}
+  ]},
+  {"race_id": "rac_32306519297", "changes": [
+    {"horse_id": "hrs_39961719", "horse": "Victory Sound", "chance_pct": 20.0, "reason": "Back after 2 days following a 6th (comment's main risk); model 10.9%"},
+    {"horse_id": "hrs_29917818", "horse": "Concert Boy", "chance_pct": 15.0, "reason": "Best figure 65 (14 lb above field), 10 lb above mark, finished strongly"},
+    {"horse_id": "hrs_48818924", "horse": "Sovereign Class", "chance_pct": 5.8, "reason": "Figures 14 lb above mark"},
+    {"horse_id": "hrs_39059769", "horse": "Bantz", "chance_pct": 3.8, "reason": "92-day absence, winless in six"},
+    {"horse_id": "hrs_42326529", "horse": "Kinross Claret", "chance_pct": 1.6, "reason": "Figures 23 lb below mark, held up in slow pace"}
+  ], "checks": [
+    {"horse_id": "hrs_39961719", "horse": "Victory Sound", "verdict": "SKIP", "reason": "Two-day turnaround after a 6th; model 10.9% well below market"}
+  ]},
+  {"race_id": "rac_32306887327", "changes": [
+    {"horse_id": "hrs_51308348", "horse": "Spent All Me Money", "chance_pct": 19.0, "reason": "Form -00030, 86 days off; model 8.2%"},
+    {"horse_id": "hrs_31966137", "horse": "Book of Life", "chance_pct": 22.0, "reason": "Consistent placings, best figure 55 (13 lb above field)"},
+    {"horse_id": "hrs_55392834", "horse": "Ten Sixty Six", "chance_pct": 2.2, "reason": "Figures 27 lb below mark, two 9ths"},
+    {"horse_id": "hrs_43287741", "horse": "Dragonflame", "chance_pct": 5.5, "reason": "Poor recent form, figures 7 lb below mark, stable 1/20"},
+    {"horse_id": "hrs_43827014", "horse": "No Release", "chance_pct": 2.8, "reason": "Returns from 424-day absence, trainer 0/9"}
+  ], "checks": [
+    {"horse_id": "hrs_51308348", "horse": "Spent All Me Money", "verdict": "SKIP", "reason": "Form -00030 and 86-day absence; model 8.2% far below market"}
+  ]},
+  {"race_id": "rac_32306521234", "changes": [
+    {"horse_id": "hrs_35796677", "horse": "Bibendum", "chance_pct": 10.0, "reason": "Poor recent placings (11th last time); model 4.5%"},
+    {"horse_id": "hrs_55061832", "horse": "Contorno", "chance_pct": 3.3, "reason": "Figures 16 lb below mark, 13th of 13 last time"},
+    {"horse_id": "hrs_28332171", "horse": "Beneficiary", "chance_pct": 1.8, "reason": "220-day absence, trainer 0/8"}
+  ], "checks": [
+    {"horse_id": "hrs_33177837", "horse": "Too Much", "verdict": "BET", "reason": "Best figure 66 (15 lb above field), well handicapped, 2nd over C&D last time"}
+  ]},
+  {"race_id": "rac_32306523171", "changes": [
+    {"horse_id": "hrs_34874399", "horse": "Bright", "chance_pct": 13.0, "reason": "Poor recent placings, held up in slow pace; model 8.2%"},
+    {"horse_id": "hrs_21964040", "horse": "Asadjumeirah", "chance_pct": 6.5, "reason": "Good recent placings 1-2-3, model 15.9%"},
+    {"horse_id": "hrs_28577640", "horse": "Eldeyaar", "chance_pct": 3.3, "reason": "Won two back with figure 69, 15 lb above mark"}
+  ], "checks": [
+    {"horse_id": "hrs_36302553", "horse": "Havanagreattime", "verdict": "BET", "reason": "2nd over C&D last time with figure 64, joint-best in field"}
+  ]}
+]}

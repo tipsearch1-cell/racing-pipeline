@@ -1,0 +1,45 @@
+{"meeting": "sandown", "races": [
+  {"race_id": "rac_32306525108", "changes": [
+    {"horse_id": "hrs_59367280", "horse": "Wedonttellthetruth", "chance_pct": 5.0, "reason": "Only runner with a hurdle figure (fig 92, 4th at Warwick) while most rivals are hurdling debutants; held-up style in a slow pace limits the rise."},
+    {"horse_id": "hrs_53572309", "horse": "Valpovo", "chance_pct": 3.5, "reason": "Comment flags 55-day break and stable cold at 1/37 in 14 days."},
+    {"horse_id": "hrs_65451638", "horse": "Next Guilian", "chance_pct": 2.2, "reason": "Prominent racer (led 29%) in a slow/tactical race where prominent runners are favoured."},
+    {"horse_id": "hrs_62326453", "horse": "Rebel Legend", "chance_pct": 1.1, "reason": "Pulled up last time and a hold-up horse in a race expected to be steadily run."}
+  ], "checks": []},
+  {"race_id": "rac_32306527045", "changes": [
+    {"horse_id": "hrs_37633204", "horse": "Rula Bula", "chance_pct": 18.0, "reason": "Won last time with fig 126, best recent figure 6 lb above field average; trainer 5/30."},
+    {"horse_id": "hrs_24493847", "horse": "Haas Boy", "chance_pct": 10.0, "reason": "Recent figures 6 lb below his mark and best fig 114 below field average; 7th last time."},
+    {"horse_id": "hrs_32458629", "horse": "Joker de Mai", "chance_pct": 8.0, "reason": "Figures 6 lb below mark, 5th last time, 43-day absence and trainer 0/2."},
+    {"horse_id": "hrs_27766480", "horse": "Kotmask", "chance_pct": 7.0, "reason": "242-day break, top weight, jumping mistakes noted in 3 of last 5 runs."},
+    {"horse_id": "hrs_32982838", "horse": "Rumoursareflying", "chance_pct": 8.5, "reason": "Best recent fig 124 (4 lb above field average) and finished strongly (+4.2%) when 2nd last time."},
+    {"horse_id": "hrs_37988048", "horse": "Jack Sparrow Grey", "chance_pct": 4.2, "reason": "Returns from a 542-day break with OR 11 lb below field average."}
+  ], "checks": [
+    {"horse_id": "hrs_51558066", "horse": "Smoke Trail", "verdict": "BET", "reason": "Lone habitual front-runner likely to get an uncontested lead, consistent form (2nd last time, won two back) at the trip; 1/22 yard and 41-day break only mild concerns."}
+  ]},
+  {"race_id": "rac_32306528982", "changes": [
+    {"horse_id": "hrs_49974260", "horse": "Nimba", "chance_pct": 6.5, "reason": "Won at Sandown over 20f last time with fig 121, 8 lb above field average; model 20.7%."},
+    {"horse_id": "hrs_50401750", "horse": "Tread Carefully", "chance_pct": 6.5, "reason": "Lone leader likely to get an uncontested lead; won last time with fig 120 and finished strongly (+8.1%)."},
+    {"horse_id": "hrs_50666917", "horse": "Smokehouse", "chance_pct": 10.5, "reason": "Best recent fig 108 is 5 lb below field average, stepping up from 17.5f in Grade 2 company."}
+  ], "checks": []},
+  {"race_id": "rac_32306530919", "changes": [
+    {"horse_id": "hrs_28824467", "horse": "Captain Teague", "chance_pct": 13.0, "reason": "Best recent fig 141 is 8 lb above field average and the top figure here; trainer 29/96 in 14 days."},
+    {"horse_id": "hrs_39808531", "horse": "No Drama This End", "chance_pct": 28.0, "reason": "Finished last of 4 on chase debut at Aintree last time and pulled up in 1 of last 3 jumps runs."}
+  ], "checks": []},
+  {"race_id": "rac_32306532856", "changes": [
+    {"horse_id": "hrs_38203221", "horse": "Jarrive de Mee", "chance_pct": 12.0, "reason": "Recent figures 21 lb below his mark (looks high in the weights) and carries 7 lb more than average."},
+    {"horse_id": "hrs_45982279", "horse": "Kikijo", "chance_pct": 11.0, "reason": "Unplaced in last three (18th, 15th, 14th of 14) and first run over fences."},
+    {"horse_id": "hrs_27551125", "horse": "Blenkinsop", "chance_pct": 9.5, "reason": "Faded last time (-4.9% finishing speed) when 4th of 5 at Bangor."},
+    {"horse_id": "hrs_27251007", "horse": "Ile de Jersey", "chance_pct": 8.5, "reason": "2nd last time with fig 127, 8 lb above field average, over further than today."},
+    {"horse_id": "hrs_29379469", "horse": "Invincible Nao", "chance_pct": 5.0, "reason": "Pulled up last time and winless in last five."}
+  ], "checks": [
+    {"horse_id": "hrs_412693680", "horse": "Top Guy", "verdict": "BET", "reason": "Won last time (fig 118), looks 4 lb well handicapped, finished strongly, yard 29/96 and carries 6 lb less than average."}
+  ]},
+  {"race_id": "rac_32306534793", "changes": [
+    {"horse_id": "hrs_58132893", "horse": "Thewoodcorner", "chance_pct": 16.0, "reason": "Pulled up last time and returns from a 199-day break, as the comment flags."},
+    {"horse_id": "hrs_56278222", "horse": "Military Cross", "chance_pct": 15.5, "reason": "Lone leader likely to get an easy lead; won last time with figures 12 lb above his mark."},
+    {"horse_id": "hrs_44721880", "horse": "Gallivanted", "chance_pct": 7.0, "reason": "Best recent fig 108 is 8 lb below field average; winless in recent starts."},
+    {"horse_id": "hrs_61910646", "horse": "Mistral St Georges", "chance_pct": 4.2, "reason": "Fell or unseated in 2 of last 3 jumps runs and returns from 237 days off."},
+    {"horse_id": "hrs_47869136", "horse": "Love Sonnet", "chance_pct": 3.2, "reason": "Beaten last of 9 and faded (-3.5%) last time, 55-day break."}
+  ], "checks": [
+    {"horse_id": "hrs_58132893", "horse": "Thewoodcorner", "verdict": "SKIP", "reason": "Pulled up last time and off 199 days; chance lowered."}
+  ]}
+]}

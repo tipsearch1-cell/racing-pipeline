@@ -1,0 +1,51 @@
+{"meeting": "uttoxeter", "races": [
+  {"race_id": "rac_32306536730", "changes": [
+    {"horse_id": "hrs_54304810", "horse": "Blue Marvel", "chance_pct": 23.0, "reason": "Jumping mistakes in 3 of last 4 runs plus 165lb off OR 107 (comment's main risk)"},
+    {"horse_id": "hrs_29593144", "horse": "Mister Barclay", "chance_pct": 10.5, "reason": "Trainer 0/5 in 14d, PU two back, OR 5lb below field average"},
+    {"horse_id": "hrs_50666812", "horse": "Katie's Melody", "chance_pct": 7.0, "reason": "Recent figures 10lb below mark and faded last time"},
+    {"horse_id": "hrs_49578137", "horse": "Rumi Rock", "chance_pct": 5.5, "reason": "Figures 11lb below mark, trainer 0/9 in 14d, jumping mistakes"},
+    {"horse_id": "hrs_59430049", "horse": "Jonny Setaside", "chance_pct": 5.0, "reason": "246-day absence, trainer 0/15 in 14d, faded last run"}
+  ], "checks": [
+    {"horse_id": "hrs_54304810", "horse": "Blue Marvel", "verdict": "SKIP", "reason": "Jumping mistakes in 3 of last 4 runs and heavy 165lb burden give specific doubt"}
+  ]},
+  {"race_id": "rac_32306538667", "changes": [
+    {"horse_id": "hrs_17395539602", "horse": "Rio Blue", "chance_pct": 2.2, "reason": "Trainer 29/96 (30%) in 14d and first-time hood/tongue tie"}
+  ], "checks": []},
+  {"race_id": "rac_32306540604", "changes": [
+    {"horse_id": "hrs_47837195", "horse": "Kalkbrenner", "chance_pct": 41.0, "reason": "Only figure 123 is below George's Lad (132) and Vol Royale (129); comment flags off-day risk"},
+    {"horse_id": "hrs_40786459", "horse": "George's Lad", "chance_pct": 13.5, "reason": "Best figure 132 (8lb above field), top OR 137, trainer 4/17 in 14d"},
+    {"horse_id": "hrs_48731599", "horse": "Scorpio Rising", "chance_pct": 15.0, "reason": "Well beaten last two, faded -17.9% last run"},
+    {"horse_id": "hrs_34598095", "horse": "Fishery Lane", "chance_pct": 2.8, "reason": "Best figure 12lb below field average, jumping mistakes in 3 of last 5"}
+  ], "checks": []},
+  {"race_id": "rac_32306542541", "changes": [
+    {"horse_id": "hrs_40096028", "horse": "Bo Cruz", "chance_pct": 13.5, "reason": "Best recent figure 107, 8lb below field average"},
+    {"horse_id": "hrs_27237770", "horse": "Camulus", "chance_pct": 10.0, "reason": "237-day absence, PU last time, held-up style in slow-pace race"},
+    {"horse_id": "hrs_33774545", "horse": "Westerninthepark", "chance_pct": 9.0, "reason": "225-day absence, PU in 2 and UR in 1 of last 4"},
+    {"horse_id": "hrs_29116927", "horse": "Idalko Bihoue", "chance_pct": 12.5, "reason": "Best recent figure 119 (4lb above field), prominent in slow-pace race"},
+    {"horse_id": "hrs_29621837", "horse": "Support Act", "chance_pct": 5.5, "reason": "402-day absence, OR 11lb below field average"},
+    {"horse_id": "hrs_35015645", "horse": "Jacks Parrot", "chance_pct": 6.0, "reason": "203-day absence and faded -7.2% last run"}
+  ], "checks": [
+    {"horse_id": "hrs_40095902", "horse": "Warriors Destiny", "verdict": "BET", "reason": "Second over C&D-type trip at Uttoxeter last time (fig 117), prominent style suits slow pace; no specific negative"}
+  ]},
+  {"race_id": "rac_32306544478", "changes": [
+    {"horse_id": "hrs_40205557", "horse": "Madame La Papillon", "chance_pct": 14.5, "reason": "Pulled up last time, jumping mistakes in 2 of last 4"},
+    {"horse_id": "hrs_36123108", "horse": "Dancing Dame", "chance_pct": 12.5, "reason": "Figure 101 (7lb above field), won two back, prominent style"},
+    {"horse_id": "hrs_41090931", "horse": "Georgia's Charm", "chance_pct": 8.0, "reason": "Fell last time, OR 12lb below field average, winless in five"},
+    {"horse_id": "hrs_40820388", "horse": "Ample Warning", "chance_pct": 4.0, "reason": "Figures 8lb below mark, poor recent positions"},
+    {"horse_id": "hrs_41052592", "horse": "Colegram", "chance_pct": 4.0, "reason": "Figures 11lb below mark, PU last time"},
+    {"horse_id": "hrs_52772237", "horse": "Alibey", "chance_pct": 3.5, "reason": "Lone habitual leader likely to get an uncontested lead"}
+  ], "checks": [
+    {"horse_id": "hrs_48644673", "horse": "Gaelic Saint", "verdict": "BET", "reason": "Best recent figure 102 (8lb above field) and top-rated; no specific negative beyond weight"}
+  ]},
+  {"race_id": "rac_32306546415", "changes": [
+    {"horse_id": "hrs_49757225", "horse": "Kelijoe", "chance_pct": 19.0, "reason": "Jumping mistakes in 2 of last 4, unseated three back, 44 days off"},
+    {"horse_id": "hrs_30709959", "horse": "Mombasa", "chance_pct": 12.5, "reason": "265-day absence and faded last run"},
+    {"horse_id": "hrs_47377484", "horse": "Pertemps", "chance_pct": 6.0, "reason": "289-day absence, PU last time, first run over fences"},
+    {"horse_id": "hrs_46697273", "horse": "Plains Drifter", "chance_pct": 3.5, "reason": "Comment rates him a serious threat; won at trip, OR 114, quick 14-day return, prominent in slow pace"}
+  ], "checks": []},
+  {"race_id": "rac_32306548352", "changes": [
+    {"horse_id": "hrs_63389242", "horse": "Finjimk", "chance_pct": 8.0, "reason": "Figure 14lb below field average, trainer 0/12 in 14d, held up in slow pace"},
+    {"horse_id": "hrs_40959842", "horse": "Tao Enki", "chance_pct": 6.5, "reason": "First-time blinkers and figure 103 (6lb above field)"},
+    {"horse_id": "hrs_55545574", "horse": "Miss Jocund", "chance_pct": 2.8, "reason": "Jumping mistakes in 3 of last 3, trainer 0/15 in 14d, 134 days off"}
+  ], "checks": []}
+]}
