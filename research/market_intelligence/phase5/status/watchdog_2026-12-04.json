@@ -1,0 +1,16 @@
+{
+  "day": "2026-12-04",
+  "checked_utc": "2026-12-04T10:24:15Z",
+  "files_present": [
+    "store/2026-12-04/sealed_card.json.gz",
+    "archive_data/2026-12-04/phase5/components.json.gz",
+    "archive_data/2026-12-04/phase5/pred_0900.json.gz",
+    "archive_data/2026-12-04/phase5/stamps/*.json.gz (1)",
+    "archive_data/2026-12-04/phase5/snapshots/E/20261203T210922Z.json.gz"
+  ],
+  "files_missing": [],
+  "verify": {"ok": true, "archive_integrity_failures": 0, "frozen_model_sha256_ok": true, "races": 37, "eligible_0900": 37, "confirmatory_settled": 0, "timestamp_violations": 0, "mapping_errors": 0, "model_hash_discrepancies": 0, "missing_E": 0, "missing_M": 0, "duplicate_snapshots": 0},
+  "build_chain": "intact",
+  "build_task_tomorrow": {"name": "5 Dec 08:35 racing build", "id": "trig_01DZ2eZptLjP9oeCrspB1rFE", "next_run_at": "2026-12-05T08:35:00Z"},
+  "recurring_tasks_enabled": {"evening_snapshot_2100": true, "watchdog": true}
+}
