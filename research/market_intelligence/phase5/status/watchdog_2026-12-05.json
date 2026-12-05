@@ -1,0 +1,16 @@
+{
+  "day": "2026-12-05",
+  "checked_utc": "2026-12-05T10:24:04Z",
+  "files_present": [
+    "store/2026-12-05/sealed_card.json.gz",
+    "archive_data/2026-12-05/phase5/components.json.gz",
+    "archive_data/2026-12-05/phase5/pred_0900.json.gz",
+    "archive_data/2026-12-05/phase5/stamps/*.json.gz (1)",
+    "archive_data/2026-12-05/phase5/snapshots/E/20261204T210922Z.json.gz"
+  ],
+  "files_missing": [],
+  "verify": {"ok": true, "archive_integrity_failures": 0, "frozen_model_sha256_ok": true, "races": 45, "eligible_0900": 45, "confirmatory_settled": 0, "timestamp_violations": 0, "mapping_errors": 0, "model_hash_discrepancies": 0, "missing_E": 0, "missing_M": 0, "duplicate_snapshots": 0},
+  "build_chain": "intact",
+  "tomorrow_build_task": {"name": "6 Dec 08:35 racing build", "next_run_utc": "2026-12-06T08:35:00Z"},
+  "recurring_tasks_present": ["Racing research: 21:00 evening market snapshot", "Racing research: daily forward-test watchdog"]
+}
