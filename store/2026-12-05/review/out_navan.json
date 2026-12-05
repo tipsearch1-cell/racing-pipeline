@@ -1,0 +1,59 @@
+{"meeting": "navan", "races": [
+  {"race_id": "rac_32306953185", "changes": [
+    {"horse_id": "hrs_65451428", "horse": "Which Flannerys", "chance_pct": 33.0, "reason": "Returns from 131-day break, first run over hurdles, and held-up style faces a steady gallop"},
+    {"horse_id": "hrs_17395855631", "horse": "Hard Ball", "chance_pct": 4.5, "reason": "Best recent figure 106, 12 lb above field average"},
+    {"horse_id": "hrs_53993912", "horse": "Railwayview Lady", "chance_pct": 3.3, "reason": "Refused (R) last time and held-up style faces a steady gallop"},
+    {"horse_id": "hrs_17395857717", "horse": "Wild Swan", "chance_pct": 1.6, "reason": "Fell on last start and trainer 0/9 in last 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32306840839", "changes": [
+    {"horse_id": "hrs_62135913", "horse": "Ignite The Moment", "chance_pct": 30.0, "reason": "Best recent figure 110, 13 lb above field average"},
+    {"horse_id": "hrs_62256131", "horse": "Mustang De Mee", "chance_pct": 24.0, "reason": "Returns from a 279-day break"},
+    {"horse_id": "hrs_17393741470", "horse": "Greenbrier", "chance_pct": 12.0, "reason": "Best recent figure 89, 8 lb below field average"},
+    {"horse_id": "hrs_64325716", "horse": "Coolnagrattan", "chance_pct": 5.2, "reason": "First run over hurdles and held-up style faces a steady gallop"},
+    {"horse_id": "hrs_51678900", "horse": "Dark Summit", "chance_pct": 2.5, "reason": "Hurdle figure 97 at Cork and good recent finishing positions"}
+  ], "checks": []},
+  {"race_id": "rac_32306842776", "changes": [
+    {"horse_id": "hrs_59399718", "horse": "Charismatic Kid", "chance_pct": 50.0, "reason": "Best figure 120, 26 lb above field average, and may get an uncontested lead"},
+    {"horse_id": "hrs_62813058", "horse": "Glens Anthem", "chance_pct": 13.5, "reason": "Returns from 220-day break on first run over hurdles"},
+    {"horse_id": "hrs_50402366", "horse": "Low Kick", "chance_pct": 8.2, "reason": "Best recent figure 102, 8 lb above field average"}
+  ], "checks": []},
+  {"race_id": "rac_32306844713", "changes": [
+    {"horse_id": "hrs_51831752", "horse": "Minella Machine", "chance_pct": 21.0, "reason": "Best recent figure 106, 9 lb below field average"},
+    {"horse_id": "hrs_58316006", "horse": "Soul Asylum", "chance_pct": 14.5, "reason": "Best recent figure 124, 9 lb above field average, won last time"},
+    {"horse_id": "hrs_35767613", "horse": "Dallas Star", "chance_pct": 7.5, "reason": "Best recent figure 123, 8 lb above field average, consistent"},
+    {"horse_id": "hrs_39996621", "horse": "State Pension", "chance_pct": 7.5, "reason": "Model 27.7%, finished strongly last time, trainer 1/5 in 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32306058291", "changes": [
+    {"horse_id": "hrs_35243726", "horse": "Paddy's Milestone", "chance_pct": 9.0, "reason": "Best recent figure 117, 7 lb below field average; model only 4.2%"},
+    {"horse_id": "hrs_34571222", "horse": "Jalon d'Oudairies", "chance_pct": 7.5, "reason": "218-day absence, 6 lb more than average, likely taken on for the lead"},
+    {"horse_id": "hrs_34665456", "horse": "Oscars Brother", "chance_pct": 7.5, "reason": "221-day break, 12 lb more than average, first run over hurdles"},
+    {"horse_id": "hrs_37275427", "horse": "Blake", "chance_pct": 10.0, "reason": "Best figure 147, 8 lb above his mark; hold-up style suits strong pace"},
+    {"horse_id": "hrs_41090938", "horse": "Kashchei", "chance_pct": 3.5, "reason": "Recent figures 11 lb below mark and likely to be taken on for the lead"},
+    {"horse_id": "hrs_37807049", "horse": "Beckett Rock", "chance_pct": 4.8, "reason": "Best recent figure 140, 16 lb above field average"},
+    {"horse_id": "hrs_35068866", "horse": "World of Fortunes", "chance_pct": 4.2, "reason": "Best recent figure 135, 11 lb above field average"},
+    {"horse_id": "hrs_38089352", "horse": "Will The Wise", "chance_pct": 3.0, "reason": "Pulled up last time and first run over hurdles"}
+  ], "checks": [
+    {"horse_id": "hrs_35243726", "horse": "Paddy's Milestone", "verdict": "SKIP", "reason": "Best recent figure 117 is 7 lb below field average, a specific doubt despite good comment"}
+  ]},
+  {"race_id": "rac_32306846650", "changes": [
+    {"horse_id": "hrs_29523263", "horse": "Wingmen", "chance_pct": 21.0, "reason": "Recent figures 15 lb below current mark (looks high in the weights)"},
+    {"horse_id": "hrs_39699009", "horse": "Shuffle The Deck", "chance_pct": 21.0, "reason": "218-day absence and winless in last five"},
+    {"horse_id": "hrs_38433493", "horse": "Jacob's Ladder", "chance_pct": 8.5, "reason": "Recent figures 27 lb below current mark"},
+    {"horse_id": "hrs_37687412", "horse": "Release The Beast", "chance_pct": 4.5, "reason": "Pulled up last time, jumping mistakes in 3 of last 3 runs"},
+    {"horse_id": "hrs_20828731", "horse": "Thedevilscoachman", "chance_pct": 2.8, "reason": "Returns from a 643-day break"},
+    {"horse_id": "hrs_29326801", "horse": "Croke Park", "chance_pct": 2.5, "reason": "Best recent figure 142, 16 lb above field average"}
+  ], "checks": [
+    {"horse_id": "hrs_29523263", "horse": "Wingmen", "verdict": "SKIP", "reason": "DATA shows recent figures 15 lb below his current mark of 140"}
+  ]},
+  {"race_id": "rac_32306848587", "changes": [
+    {"horse_id": "hrs_56930972", "horse": "Proactif", "chance_pct": 30.0, "reason": "243-day absence and first run over fences"},
+    {"horse_id": "hrs_41053054", "horse": "Classical Creek", "chance_pct": 24.5, "reason": "Chase figure 130, 11 lb above field average, second over fences last time"},
+    {"horse_id": "hrs_44295279", "horse": "Hello Neighbour", "chance_pct": 9.0, "reason": "Has won at this trip, finished strongly last time"},
+    {"horse_id": "hrs_40096042", "horse": "I Started A Joke", "chance_pct": 5.2, "reason": "Pulled up last time, trainer 0/13 in 14 days"},
+    {"horse_id": "hrs_40553786", "horse": "Yeshil", "chance_pct": 2.0, "reason": "Pulled up in last two runs, 245-day break, first run over fences"}
+  ], "checks": []},
+  {"race_id": "rac_32306850524", "changes": [
+    {"horse_id": "hrs_17394708331", "horse": "Hernando De Soto", "chance_pct": 40.0, "reason": "Returns from a 615-day break"},
+    {"horse_id": "hrs_17390481052", "horse": "Bellahill", "chance_pct": 7.5, "reason": "Placed in all three recent runs, model 20.7%"}
+  ], "checks": []}
+]}

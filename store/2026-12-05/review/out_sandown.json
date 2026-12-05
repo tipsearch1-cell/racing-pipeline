@@ -1,0 +1,49 @@
+{"meeting": "sandown", "races": [
+  {"race_id": "rac_32306658761", "changes": [
+    {"horse_id": "hrs_59862495", "horse": "Red Metal", "chance_pct": 8.5, "reason": "Best recent figure 131 is 14 lb above field average, finished strongly last time, model 22.3%; trainer 0/8 tempers it"},
+    {"horse_id": "hrs_57878191", "horse": "Cowboy Casanova", "chance_pct": 3.2, "reason": "Pace data: lone habitual front-runner who may get an easy lead; course winner last time"},
+    {"horse_id": "hrs_43796438", "horse": "Too Soon", "chance_pct": 7.0, "reason": "First run over hurdles in our data; model only 4.6%"}
+  ], "checks": []},
+  {"race_id": "rac_32306660698", "changes": [
+    {"horse_id": "hrs_39827046", "horse": "Kingston Queen", "chance_pct": 11.5, "reason": "Returns from 244-day break, faded last time (-6.9%) and carries 14 lb more than average"},
+    {"horse_id": "hrs_33774727", "horse": "Fresh As A Daisy", "chance_pct": 5.0, "reason": "Returns after 227 days and pulled up in 1 of last 2 jumps runs"},
+    {"horse_id": "hrs_46547186", "horse": "Queen's Theatre", "chance_pct": 9.5, "reason": "Only sixth last time out (fig 106), model 5.5%"},
+    {"horse_id": "hrs_60089806", "horse": "Tunisya", "chance_pct": 1.5, "reason": "Poor recent positions, figures 13 lb below mark, trainer 0/12 in 14 days"},
+    {"horse_id": "hrs_39959591", "horse": "Pismo Beach", "chance_pct": 3.2, "reason": "Recent figures 12 lb below mark under 156 lb, winless in last five"}
+  ], "checks": [
+    {"horse_id": "hrs_48259407", "horse": "Ballymoreen", "verdict": "BET", "reason": "Won last two, best figure 107 tops field average, trainer 4/17, finished strongly, stays the trip; no specific negative"}
+  ]},
+  {"race_id": "rac_32306662635", "changes": [
+    {"horse_id": "hrs_51557639", "horse": "Port Station", "chance_pct": 16.0, "reason": "Best figure 11 lb below field average, 6 lb below mark, jumping mistakes in 2 of last 3, held-up style against a steady pace"},
+    {"horse_id": "hrs_30967356", "horse": "Wonderful Eagle", "chance_pct": 7.5, "reason": "Returns from a 645-day absence"},
+    {"horse_id": "hrs_58099846", "horse": "Our Guide", "chance_pct": 21.5, "reason": "Trainer 35% (8/23) in last 14 days, carries 6 lb less than average"},
+    {"horse_id": "hrs_30208542", "horse": "Lord Snootie", "chance_pct": 2.2, "reason": "Figures 9 lb below mark and trainer 0/18 in 14 days"}
+  ], "checks": [
+    {"horse_id": "hrs_51557639", "horse": "Port Station", "verdict": "SKIP", "reason": "Figures 11 lb below field, looks high in weights, jumping errors and hold-up style in a slowly run race"}
+  ]},
+  {"race_id": "rac_32306664572", "changes": [
+    {"horse_id": "hrs_41052543", "horse": "Newtown Rambler", "chance_pct": 2.6, "reason": "Pace data: lone front-runner may get an easy lead; model 13.3%, though fell last time"}
+  ], "checks": []},
+  {"race_id": "rac_32305318357", "changes": [
+    {"horse_id": "hrs_28550879", "horse": "Il Etait Temps", "chance_pct": 61.0, "reason": "Returns from 221-day break and fell in 1 of last 3 jumps runs"},
+    {"horse_id": "hrs_27398119", "horse": "Mirabad", "chance_pct": 4.0, "reason": "Last-run chase figure 155 is close to the best, model 15.4%, yard 30% last 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32306666509", "changes": [
+    {"horse_id": "hrs_58195466", "horse": "Mustang du Breuil", "chance_pct": 17.5, "reason": "Returns from a 270-day break after an eighth last time out"},
+    {"horse_id": "hrs_23000348", "horse": "Knickerbockerglory", "chance_pct": 11.5, "reason": "Fell last time, poor recent positions, aged 10, winless in five, model 4.8%"},
+    {"horse_id": "hrs_41305131", "horse": "Give It To Me Oj", "chance_pct": 2.3, "reason": "Recent figures 14 lb below mark and faded last time"},
+    {"horse_id": "hrs_32653544", "horse": "Iberico Lord", "chance_pct": 2.8, "reason": "Ninth last time, poor recent positions, carries 10 lb more than average"}
+  ], "checks": [
+    {"horse_id": "hrs_58195466", "horse": "Mustang du Breuil", "verdict": "SKIP", "reason": "270-day absence and only eighth on last start"}
+  ]},
+  {"race_id": "rac_32306668446", "changes": [
+    {"horse_id": "hrs_24568712", "horse": "Tanganyika", "chance_pct": 14.0, "reason": "Pulled up in last two starts and returns from a 343-day break, carrying 5 lb more than average"},
+    {"horse_id": "hrs_19983964", "horse": "Kitty's Light", "chance_pct": 14.0, "reason": "Trainer 0/18 in 14 days and jumping mistakes in both recent runs"},
+    {"horse_id": "hrs_32709572", "horse": "Rivers Corner", "chance_pct": 12.5, "reason": "Figures 7 lb below mark and jumping mistakes in 3 of last 5"},
+    {"horse_id": "hrs_22642018", "horse": "Marble Sands", "chance_pct": 10.5, "reason": "Held up in a likely slow pace, trainer 0/11, ninth last time and fell before, 168 lb"},
+    {"horse_id": "hrs_32568697", "horse": "Neo King", "chance_pct": 5.5, "reason": "Pulled up in last two starts; held-up style against a steady pace"},
+    {"horse_id": "hrs_34623218", "horse": "Jachar", "chance_pct": 3.2, "reason": "248-day break and trainer 0/18 in last 14 days"}
+  ], "checks": [
+    {"horse_id": "hrs_24568712", "horse": "Tanganyika", "verdict": "SKIP", "reason": "Pulled up on both recent starts and returns from 343 days off"}
+  ]}
+]}

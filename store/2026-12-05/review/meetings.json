@@ -1,0 +1,44 @@
+{
+ "chepstow": {
+  "course": "Chepstow",
+  "in": "/home/claude/racing-pipeline/store/2026-12-05/review/in_chepstow.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-05/review/out_chepstow.json",
+  "races": 8,
+  "checks": 5
+ },
+ "navan": {
+  "course": "Navan",
+  "in": "/home/claude/racing-pipeline/store/2026-12-05/review/in_navan.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-05/review/out_navan.json",
+  "races": 8,
+  "checks": 2
+ },
+ "aintree": {
+  "course": "Aintree",
+  "in": "/home/claude/racing-pipeline/store/2026-12-05/review/in_aintree.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-05/review/out_aintree.json",
+  "races": 7,
+  "checks": 5
+ },
+ "sandown": {
+  "course": "Sandown",
+  "in": "/home/claude/racing-pipeline/store/2026-12-05/review/in_sandown.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-05/review/out_sandown.json",
+  "races": 7,
+  "checks": 4
+ },
+ "wetherby": {
+  "course": "Wetherby",
+  "in": "/home/claude/racing-pipeline/store/2026-12-05/review/in_wetherby.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-05/review/out_wetherby.json",
+  "races": 6,
+  "checks": 3
+ },
+ "newcastle_aw": {
+  "course": "Newcastle (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-05/review/in_newcastle_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-05/review/out_newcastle_aw.json",
+  "races": 9,
+  "checks": 7
+ }
+}

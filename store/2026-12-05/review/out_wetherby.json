@@ -1,0 +1,38 @@
+{"meeting": "wetherby", "races": [
+  {"race_id": "rac_32306670383", "changes": [
+    {"horse_id": "hrs_58534777", "horse": "Jessmarvel", "chance_pct": 18.0, "reason": "Won last time at Kelso (fig 102) finishing strongly (+3.5%); model 29.8% well above market"},
+    {"horse_id": "hrs_29496495", "horse": "Chillingham", "chance_pct": 1.8, "reason": "Poor recent finishes on the Flat, faded last time and returns from a 133-day break"},
+    {"horse_id": "hrs_33303921", "horse": "Pfingstberg", "chance_pct": 0.4, "reason": "Best figure 87 is 11 lb below field average, trainer 0/18 in 14 days, faded last time"}
+  ], "checks": []},
+  {"race_id": "rac_32306672320", "changes": [
+    {"horse_id": "hrs_34991033", "horse": "Pescatorius", "chance_pct": 16.0, "reason": "Lone habitual front-runner likely to get an uncontested lead; cracking recent form, model 19.9%"},
+    {"horse_id": "hrs_34221117", "horse": "Cave Hill", "chance_pct": 14.0, "reason": "Winless in last five with inconsistency, jumping mistakes in 2 of last 5, OR 8 lb below field average"},
+    {"horse_id": "hrs_40625242", "horse": "Misteroddsocks", "chance_pct": 13.5, "reason": "Returns from a 185-day break and faded last time (-5.7%)"},
+    {"horse_id": "hrs_52055521", "horse": "Military Saint", "chance_pct": 3.0, "reason": "Poor recent finishes, pulled up in 1 of last 3, and first run over fences"},
+    {"horse_id": "hrs_42041636", "horse": "Chateau du Lys", "chance_pct": 1.5, "reason": "Pulled up last time and returns from 169 days off; OR 19 lb below field average"},
+    {"horse_id": "hrs_34470730", "horse": "Empty Nest", "chance_pct": 22.0, "reason": "Trainer 0 wins from 18 runs in the last 14 days"}
+  ], "checks": [
+    {"horse_id": "hrs_34194293", "horse": "Athair Mor", "verdict": "BET", "reason": "Consistent (four seconds and a third), top-rated by 11 lb, first-time cheekpieces and wind surgery; no specific reason to doubt"}
+  ]},
+  {"race_id": "rac_32306674257", "changes": [
+    {"horse_id": "hrs_30058140", "horse": "Uncle Bert", "chance_pct": 27.0, "reason": "Poor recent finishes, jumping mistakes in all of last 3 runs, carries 170 lb after 42 days off"},
+    {"horse_id": "hrs_29156792", "horse": "Major Fortune", "chance_pct": 22.0, "reason": "Placed in all five recent runs, trainer 30% in 14 days, first-time blinkers; model 28.7%"}
+  ], "checks": []},
+  {"race_id": "rac_32306676194", "changes": [
+    {"horse_id": "hrs_50401694", "horse": "Eternity Rose", "chance_pct": 13.5, "reason": "Jumping mistakes in 4 of last 5 runs; sixth last time"},
+    {"horse_id": "hrs_44232769", "horse": "Turn And Finish", "chance_pct": 5.5, "reason": "Poor recent finishes and pulled up in 1 of last 2 jumps runs"}
+  ], "checks": []},
+  {"race_id": "rac_32306678131", "changes": [
+    {"horse_id": "hrs_32780258", "horse": "Jeteye", "chance_pct": 31.0, "reason": "Four wins in a row, finished strongly last time, lone front-runner may get an uncontested lead"},
+    {"horse_id": "hrs_42452186", "horse": "Jehol de Thaix", "chance_pct": 17.0, "reason": "Returns from 229-day break, first run over fences, jumping mistakes in 3 of last 3"},
+    {"horse_id": "hrs_33479103", "horse": "The Big Breac", "chance_pct": 11.0, "reason": "Regressing since last win, faded badly last time (-13.4%), jumping mistakes in both recent runs"}
+  ], "checks": [
+    {"horse_id": "hrs_32780258", "horse": "Jeteye", "verdict": "BET", "reason": "Four straight wins, fit after 10 days, proven at trip and may get an easy lead"}
+  ]},
+  {"race_id": "rac_32306680068", "changes": [
+    {"horse_id": "hrs_17395804524", "horse": "Vendor", "chance_pct": 3.5, "reason": "Yard struggling with 1 win from 37 in the last fortnight"},
+    {"horse_id": "hrs_17396515850", "horse": "Sorry Not Sorry", "chance_pct": 9.5, "reason": "Trainer 25% wins (3/12) in the last 14 days"}
+  ], "checks": [
+    {"horse_id": "hrs_17396516893", "horse": "Waltzing Along", "verdict": "BET", "reason": "Unexposed debutant from a yard among winners (3/25); no specific card reason to doubt him"}
+  ]}
+]}

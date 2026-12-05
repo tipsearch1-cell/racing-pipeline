@@ -1,0 +1,68 @@
+{"meeting": "chepstow", "races": [
+  {"race_id": "rac_32306682005", "changes": [
+    {"horse_id": "hrs_28903686", "horse": "Genietoile", "chance_pct": 19.0, "reason": "Jumping mistakes noted in 3 of last 3 runs and fell twice in form 3F2F-1"},
+    {"horse_id": "hrs_17394923189", "horse": "Double Ten", "chance_pct": 23.0, "reason": "Trainer 4/13 last 14 days and finished strongly (+6.1%) last time"},
+    {"horse_id": "hrs_46634777", "horse": "Justalargewhisky", "chance_pct": 20.0, "reason": "Best recent figure 109, 5 lb above field average"},
+    {"horse_id": "hrs_40859462", "horse": "Not So Woolly", "chance_pct": 11.5, "reason": "Returns from a 377-day break"},
+    {"horse_id": "hrs_17395016016", "horse": "Exciting Ride", "chance_pct": 11.5, "reason": "Best recent figure 100, 4 lb below field average"}
+  ], "checks": [
+    {"horse_id": "hrs_28903686", "horse": "Genietoile", "verdict": "SKIP", "reason": "Jumping errors in all of last 3 runs and two falls in recent form"}
+  ]},
+  {"race_id": "rac_32306683942", "changes": [
+    {"horse_id": "hrs_34789741", "horse": "Diamond Ri", "chance_pct": 19.0, "reason": "Comment flags inconsistency (9th, PU, unplaced before win) and figures 7 lb below mark"},
+    {"horse_id": "hrs_52055535", "horse": "Boultydoolin", "chance_pct": 13.0, "reason": "Faded last time (-4.8%), comment hard to fancy, likely taken on for the lead"},
+    {"horse_id": "hrs_34153413", "horse": "Below The Radar", "chance_pct": 18.0, "reason": "Consistent (2333-2), trainer 6/29, finished strongly last time, contested pace suits midfield runner"},
+    {"horse_id": "hrs_41229748", "horse": "Step Ahead", "chance_pct": 13.0, "reason": "Last two runs 7th and 6th, first run over fences, likely taken on for the lead"},
+    {"horse_id": "hrs_40553611", "horse": "Kilwaughter", "chance_pct": 14.0, "reason": "Best recent figure 127, 10 lb above field average; won at the trip"},
+    {"horse_id": "hrs_52117373", "horse": "Padre Arthur", "chance_pct": 6.0, "reason": "Recent figures 11 lb below mark and first run over fences"},
+    {"horse_id": "hrs_34361565", "horse": "Sunshine Diamond", "chance_pct": 5.0, "reason": "Habitual leader likely to be taken on in a contested pace; figures below field average"}
+  ], "checks": [
+    {"horse_id": "hrs_34789741", "horse": "Diamond Ri", "verdict": "SKIP", "reason": "Inconsistent form per comment and looks high in the weights (figures 7 lb below mark)"}
+  ]},
+  {"race_id": "rac_32306951248", "changes": [
+    {"horse_id": "hrs_57909649", "horse": "Detroit Bay", "chance_pct": 4.5, "reason": "Trainer 0/10 last 14 days and jumping mistakes in last 2 runs"},
+    {"horse_id": "hrs_34571579", "horse": "Tiger Tobin", "chance_pct": 3.0, "reason": "Returns from 185-day break and faded last time (-2.5%)"}
+  ], "checks": []},
+  {"race_id": "rac_32306685879", "changes": [
+    {"horse_id": "hrs_59335787", "horse": "Topsham Tide", "chance_pct": 11.0, "reason": "Trainer 0/10 last 14 days and faded last time (-5.2%), recent 7th and 8th"},
+    {"horse_id": "hrs_52710434", "horse": "Our Rollo", "chance_pct": 9.5, "reason": "Returns from a 566-day break"},
+    {"horse_id": "hrs_59710819", "horse": "Crystal Connemara", "chance_pct": 15.5, "reason": "Last run over hurdles 6/7 with figure 95, down on previous 101"}
+  ], "checks": []},
+  {"race_id": "rac_32306687816", "changes": [
+    {"horse_id": "hrs_41378505", "horse": "Newton Tornado", "chance_pct": 21.0, "reason": "Returns from 270-day break after pulling up last time, with wind surgery"},
+    {"horse_id": "hrs_34073382", "horse": "Sixmilebridge", "chance_pct": 19.0, "reason": "Carries 18 lb more than average, 244-day break, faded last time, likely taken on for lead"},
+    {"horse_id": "hrs_27251574", "horse": "Henri The Second", "chance_pct": 15.0, "reason": "Trainer 6/29 last 14 days, solid form and won at the trip"},
+    {"horse_id": "hrs_33975004", "horse": "Bective Abbey", "chance_pct": 11.0, "reason": "Comment calls 273-day absence a major concern; leader likely taken on"},
+    {"horse_id": "hrs_38667251", "horse": "Blue Las", "chance_pct": 8.0, "reason": "Trainer 1/21 last 14 days and recent figures 11 lb below mark"},
+    {"horse_id": "hrs_28517510", "horse": "Val Dancer", "chance_pct": 5.0, "reason": "259-day absence after pulling up, jumping mistakes in 2 of last 3"},
+    {"horse_id": "hrs_27951511", "horse": "Jubilee Express", "chance_pct": 4.8, "reason": "Returns from a 288-day break"},
+    {"horse_id": "hrs_29622012", "horse": "Kelce", "chance_pct": 2.6, "reason": "271-day break and trainer 1/21 last 14 days"}
+  ], "checks": [
+    {"horse_id": "hrs_41378505", "horse": "Newton Tornado", "verdict": "SKIP", "reason": "270-day layoff after a pulled-up run plus wind surgery; fitness doubt"}
+  ]},
+  {"race_id": "rac_32306689753", "changes": [
+    {"horse_id": "hrs_34652590", "horse": "Thank You Ma'am", "chance_pct": 21.5, "reason": "Trainer 2/7 last 14 days and best recent figures in field (123, 120)"},
+    {"horse_id": "hrs_29422442", "horse": "Imperial Merlin", "chance_pct": 13.0, "reason": "Trainer 0/11 last 14 days"},
+    {"horse_id": "hrs_29226099", "horse": "Idefix de Ciergues", "chance_pct": 11.0, "reason": "Best figure 115, 4 lb below field average, carries 160 lb after 44 days"},
+    {"horse_id": "hrs_38002643", "horse": "Diamatiste", "chance_pct": 9.0, "reason": "Returns from a 258-day break"},
+    {"horse_id": "hrs_29409562", "horse": "Double Click", "chance_pct": 7.5, "reason": "Trainer 8/23 last 14 days, finished strongly last time, partly offset by 214-day break"}
+  ], "checks": [
+    {"horse_id": "hrs_29313060", "horse": "Love of Neymore", "verdict": "BET", "reason": "Recent 2nd at Ascot (fig 118) on 14-day turnaround; weight concern not strong enough to doubt"}
+  ]},
+  {"race_id": "rac_32306691690", "changes": [
+    {"horse_id": "hrs_47620881", "horse": "Reinado", "chance_pct": 19.0, "reason": "Fifth last time, best figure 100 is 5 lb below field average, yard cold at 1/21"},
+    {"horse_id": "hrs_32808727", "horse": "Just Over Land", "chance_pct": 26.5, "reason": "Best recent figure 119, 14 lb above field average"},
+    {"horse_id": "hrs_35148981", "horse": "Risk de Pluie", "chance_pct": 18.0, "reason": "Lone habitual front-runner may get an uncontested lead; won at the trip"},
+    {"horse_id": "hrs_28824530", "horse": "Willmount", "chance_pct": 10.0, "reason": "295-day absence after pulling up last time"},
+    {"horse_id": "hrs_38884594", "horse": "A Moments Madness", "chance_pct": 4.0, "reason": "Refused last time, jumping mistakes in 2 of last 3"},
+    {"horse_id": "hrs_34759858", "horse": "Jasmin de Cotte", "chance_pct": 3.5, "reason": "Best figure 86, 19 lb below field average; declining form"},
+    {"horse_id": "hrs_27566056", "horse": "The Folkes Tiara", "chance_pct": 2.8, "reason": "Best recent figure 115, 10 lb above field average"}
+  ], "checks": [
+    {"horse_id": "hrs_47620881", "horse": "Reinado", "verdict": "SKIP", "reason": "Only fifth last time, form figure below field average and trainer 1/21"}
+  ]},
+  {"race_id": "rac_32306693627", "changes": [
+    {"horse_id": "hrs_17394953436", "horse": "Uncle Cc", "chance_pct": 34.0, "reason": "Finished strongly last time (+14.4%), trainer 4/25, run over trip"},
+    {"horse_id": "hrs_17396533581", "horse": "Whereweallbelong", "chance_pct": 12.0, "reason": "Returns from a 251-day break"},
+    {"horse_id": "hrs_17394726062", "horse": "Business Class", "chance_pct": 5.5, "reason": "Figure 109 from last run, near top of the field"}
+  ], "checks": []}
+]}
