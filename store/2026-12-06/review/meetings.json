@@ -1,0 +1,23 @@
+{
+ "cork": {
+  "course": "Cork",
+  "in": "/home/claude/racing-pipeline/store/2026-12-06/review/in_cork.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-06/review/out_cork.json",
+  "races": 8,
+  "checks": 1
+ },
+ "kelso": {
+  "course": "Kelso",
+  "in": "/home/claude/racing-pipeline/store/2026-12-06/review/in_kelso.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-06/review/out_kelso.json",
+  "races": 7,
+  "checks": 4
+ },
+ "huntingdon": {
+  "course": "Huntingdon",
+  "in": "/home/claude/racing-pipeline/store/2026-12-06/review/in_huntingdon.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-06/review/out_huntingdon.json",
+  "races": 7,
+  "checks": 2
+ }
+}

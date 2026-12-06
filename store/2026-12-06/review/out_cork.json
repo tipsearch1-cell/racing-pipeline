@@ -1,0 +1,57 @@
+{"meeting": "cork", "races": [
+  {"race_id": "rac_32306773044", "changes": [
+    {"horse_id": "hrs_17395210014", "horse": "Glenageary", "chance_pct": 32.0, "reason": "Only a sixth on her one run and faded (-4.9% finishing speed); model 23.5%, partly offset by Mullins 16/46"},
+    {"horse_id": "hrs_17395213143", "horse": "Silk's Legacy", "chance_pct": 8.0, "reason": "Pulled up on her only run 27 days ago"},
+    {"horse_id": "hrs_17396560699", "horse": "Lupe Lamora", "chance_pct": 7.5, "reason": "Debutant from a yard 0/9 in the last 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32307084901", "changes": [
+    {"horse_id": "hrs_37576525", "horse": "Granite Bay", "chance_pct": 13.0, "reason": "First run over hurdles after Flat runs, faded last time (-7.5%), 70 days off; model 9.1%"},
+    {"horse_id": "hrs_17396566957", "horse": "Coral Sunset", "chance_pct": 7.0, "reason": "Returns from a 567-day break; model 3.8%"},
+    {"horse_id": "hrs_17395469721", "horse": "Elusive Legend", "chance_pct": 4.5, "reason": "Best figure 103 is 6 lb above field average"},
+    {"horse_id": "hrs_17392523246", "horse": "Midnight Reign", "chance_pct": 1.1, "reason": "Best figure 82 is 15 lb below field average; trainer 0/15 in 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32306774981", "changes": [
+    {"horse_id": "hrs_49757687", "horse": "The Wager", "chance_pct": 26.0, "reason": "Returns from a 221-day break on hurdles debut, last two runs 7th; model 9.2% (Mullins 16/46 limits the cut)"},
+    {"horse_id": "hrs_59186085", "horse": "Broadway Ted", "chance_pct": 19.0, "reason": "270-day break, hurdles debut, faded when 17th last time; model 7.9%"},
+    {"horse_id": "hrs_59928729", "horse": "Liberator", "chance_pct": 15.0, "reason": "Finished strongly (+8.8%) when 2nd last time; model 12.1% close to market"},
+    {"horse_id": "hrs_17392537848", "horse": "Anunnaki", "chance_pct": 1.2, "reason": "Respectable 6/20 hurdle run last time; model 7.5%"},
+    {"horse_id": "hrs_60343339", "horse": "Darby Hill", "chance_pct": 0.5, "reason": "Poor recent finishing positions; trainer 0/15 in 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32306776918", "changes": [
+    {"horse_id": "hrs_39699058", "horse": "Captains Speech", "chance_pct": 15.0, "reason": "Returns from a 240-day break with only 2 runs in data"},
+    {"horse_id": "hrs_41190226", "horse": "Minella Emperor", "chance_pct": 14.0, "reason": "Jumping mistakes in 2 of last 5 and pulled up in 2 of last 5 jumps runs"},
+    {"horse_id": "hrs_51341815", "horse": "Zambezi Moon", "chance_pct": 4.5, "reason": "Won last time finishing strongly (+4.4%) at 23f; model 11.5%, though OR 10 lb below field"},
+    {"horse_id": "hrs_51124087", "horse": "Jury Time", "chance_pct": 5.0, "reason": "Best figure 100 is 10 lb below field average"}
+  ], "checks": []},
+  {"race_id": "rac_32306778855", "changes": [
+    {"horse_id": "hrs_39996684", "horse": "La Note Verte", "chance_pct": 28.0, "reason": "Three straight chase wins, trainer 16/46, finished strongly; model 46.3%, tempered by contested lead"},
+    {"horse_id": "hrs_40095615", "horse": "Sixandahalf", "chance_pct": 9.5, "reason": "Habitual leader likely to be taken on for the lead in a strong-pace race"},
+    {"horse_id": "hrs_45445295", "horse": "Amen Kate", "chance_pct": 8.5, "reason": "Best figure 117 is 7 lb below field average; pulled up in 1 of last 3"}
+  ], "checks": []},
+  {"race_id": "rac_32306780792", "changes": [
+    {"horse_id": "hrs_34733055", "horse": "Kargese", "chance_pct": 27.0, "reason": "271-day absence, comment flags fitness as the main risk; model 13.6%"},
+    {"horse_id": "hrs_27794151", "horse": "Found A Fifty", "chance_pct": 24.0, "reason": "Won last time 22 days ago with figure 158, 23 lb above field average; race-fit unlike Mullins rivals"},
+    {"horse_id": "hrs_35150724", "horse": "Salvator Mundi", "chance_pct": 13.0, "reason": "220-day layoff and carries 168 lb off 157 per comment"},
+    {"horse_id": "hrs_34557796", "horse": "Touch Me Not", "chance_pct": 6.0, "reason": "Recent figure 151 is 16 lb above field average, second 22 days ago; model 8.4%"},
+    {"horse_id": "hrs_28191121", "horse": "Dinoblue", "chance_pct": 26.0, "reason": "219-day layoff flagged in comment"}
+  ], "checks": []},
+  {"race_id": "rac_32306782729", "changes": [
+    {"horse_id": "hrs_50667218", "horse": "Harty Cup", "chance_pct": 9.5, "reason": "Pulled up last time, comment calls him hard to fancy off 155 lb after 42 days; model 5.2%"},
+    {"horse_id": "hrs_54304495", "horse": "Galavanting George", "chance_pct": 3.0, "reason": "Fell twice then pulled up in last three runs"},
+    {"horse_id": "hrs_35025522", "horse": "Jerk", "chance_pct": 2.6, "reason": "Pulled up last time and returns from a 288-day break"},
+    {"horse_id": "hrs_27565923", "horse": "Crowsatedappletart", "chance_pct": 4.4, "reason": "Best recent figure 107 is 10 lb above field average; model 5.2%"},
+    {"horse_id": "hrs_51341759", "horse": "Whispering Willow", "chance_pct": 4.3, "reason": "Recent figures 6 lb below current mark; comment says hard to fancy"},
+    {"horse_id": "hrs_40859553", "horse": "Old Saxony", "chance_pct": 1.8, "reason": "Recent figures 14 lb below mark, faded last time, trainer 0/15"},
+    {"horse_id": "hrs_17391270603", "horse": "Man Down", "chance_pct": 1.3, "reason": "Best figure 84 is 13 lb below field average, figures 8 lb below mark"}
+  ], "checks": [
+    {"horse_id": "hrs_50667218", "horse": "Harty Cup", "verdict": "SKIP", "reason": "Pulled up last time (Galway chase), comment says hard to fancy, model only 5.2%"}
+  ]},
+  {"race_id": "rac_32306784666", "changes": [
+    {"horse_id": "hrs_52710462", "horse": "Howyasox", "chance_pct": 8.0, "reason": "Best recent figure 102 is 10 lb above her mark (looks well handicapped), ran 12 days ago"},
+    {"horse_id": "hrs_51341773", "horse": "Lucky Valley", "chance_pct": 6.8, "reason": "Improving figures 84-91-100, second 12 days ago at 21f"},
+    {"horse_id": "hrs_57008322", "horse": "Poet's Gale", "chance_pct": 4.8, "reason": "226-day absence and a hold-up horse in a race expected to be steadily run"},
+    {"horse_id": "hrs_34166587", "horse": "Agent Tequila", "chance_pct": 4.2, "reason": "Figures 8 lb below mark, trainer 0/19, hold-up style in a slow-pace race"},
+    {"horse_id": "hrs_39431756", "horse": "Wakey Wakey Man", "chance_pct": 4.3, "reason": "108 days off after being brought down, trainer 0/15, hold-up style in slow pace"},
+    {"horse_id": "hrs_62645296", "horse": "Deep Warrior", "chance_pct": 1.8, "reason": "Figures 10 lb below mark and poor recent finishing positions"}
+  ], "checks": []}
+]}

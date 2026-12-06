@@ -1,0 +1,39 @@
+{"meeting": "huntingdon", "races": [
+  {"race_id": "rac_32306695564", "changes": [
+    {"horse_id": "hrs_31259193", "horse": "Nobody Told Me", "chance_pct": 36.0, "reason": "Best figure 85 is 9 lb below field average, OR 13 lb below field, jumping mistakes in 3 of last 5; model 13.8%"},
+    {"horse_id": "hrs_57686993", "horse": "Molly's Lad", "chance_pct": 26.0, "reason": "Lone leader likely to get an uncontested lead; best figure 107 is 13 lb above field average"},
+    {"horse_id": "hrs_56338317", "horse": "Asta La Vista", "chance_pct": 11.0, "reason": "Recent figures 6 lb below current mark (looks high in the weights)"}
+  ], "checks": []},
+  {"race_id": "rac_32306697501", "changes": [
+    {"horse_id": "hrs_51831409", "horse": "Coconut Man", "chance_pct": 10.0, "reason": "Lone habitual front-runner may get an easy lead; wind surgery and trainer 30/105 in 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32306699438", "changes": [
+    {"horse_id": "hrs_57471029", "horse": "Feel Gut", "chance_pct": 26.0, "reason": "Returns from a 317-day break with only 1 run in data"}
+  ], "checks": []},
+  {"race_id": "rac_32306701375", "changes": [
+    {"horse_id": "hrs_51434243", "horse": "Grand Teton", "chance_pct": 12.0, "reason": "Form declining 5-6-8, first run over fences, 158 lb off OR 104; model only 7.8%"},
+    {"horse_id": "hrs_21131054", "horse": "Fern Hill", "chance_pct": 13.5, "reason": "Best figure 114 is 9 lb above field average and recent figures 4 lb above mark (well handicapped)"},
+    {"horse_id": "hrs_412694786", "horse": "Mr McWhinny", "chance_pct": 9.0, "reason": "Fell last time, jumping mistakes in 2 of last 5, trainer 0/20 in 14 days"},
+    {"horse_id": "hrs_35430682", "horse": "Dangerous Touch", "chance_pct": 4.8, "reason": "Pulled up last time and jumping mistakes in 3 of last 5"},
+    {"horse_id": "hrs_29479205", "horse": "Mahler Moon", "chance_pct": 8.0, "reason": "Form tailed off since win five back; best figure 100 is 5 lb below field average"}
+  ], "checks": [
+    {"horse_id": "hrs_51434243", "horse": "Grand Teton", "verdict": "SKIP", "reason": "Comment says trend heading the wrong way (5-6-8) and data shows first run over fences"}
+  ]},
+  {"race_id": "rac_32306703312", "changes": [
+    {"horse_id": "hrs_50556247", "horse": "Paddockwood", "chance_pct": 24.0, "reason": "Held-up runner in a race expected to be steadily run; inconsistent with PU two starts back"},
+    {"horse_id": "hrs_57909586", "horse": "La Luna Artista", "chance_pct": 19.0, "reason": "Recent figures 12 lb below current mark and carries top weight 168 lb after 43 days off"},
+    {"horse_id": "hrs_17390790823", "horse": "Dark Tide Rising", "chance_pct": 13.0, "reason": "Prominent racer suits steady pace, carries 12 lb less than average, trainer 6/23 in 14 days"}
+  ], "checks": [
+    {"horse_id": "hrs_50556247", "verdict": "SKIP", "horse": "Paddockwood", "reason": "Data flags held-up style against a likely steady gallop plus PU two starts back"}
+  ]},
+  {"race_id": "rac_32306705249", "changes": [
+    {"horse_id": "hrs_46045482", "horse": "Lulamba", "chance_pct": 45.0, "reason": "Returns from a 241-day break after unseating last time"},
+    {"horse_id": "hrs_27414744", "horse": "JPR One", "chance_pct": 20.0, "reason": "Best figure 163 is 14 lb above field average and tops on OR 161 while getting weight"},
+    {"horse_id": "hrs_27464647", "horse": "Saint Segal", "chance_pct": 4.0, "reason": "Lone habitual front-runner may get an uncontested lead"},
+    {"horse_id": "hrs_32597817", "horse": "Steel Ally", "chance_pct": 7.0, "reason": "Returns from a 271-day break and faded last time"}
+  ], "checks": []},
+  {"race_id": "rac_32306707186", "changes": [
+    {"horse_id": "hrs_17394328679", "horse": "Soleretta", "chance_pct": 26.0, "reason": "Held-up runner in a race expected to be steadily run; only one run, model 5.3%"},
+    {"horse_id": "hrs_62941151", "horse": "Seedling", "chance_pct": 8.5, "reason": "Prominent style suits steady pace; best figure 112 is 5 lb above field average"}
+  ], "checks": []}
+]}

@@ -1,0 +1,8 @@
+OffUK,StartTimeUTC,Course,SelectionName,Code,Source,MorningMedian,MinPrice,BestPrice9am,Matchbook9am,ReviewerChancePct,MarketChancePct,Reason,Status
+13:10,2026-12-06T13:10:00+00:00,Kelso,Hourman,Jumps,CHECK verdict BET,4.0,3.8,6.6,6.6,18.53,16.42,"Fig 112 joint-best in field, consistent recent placings incl. 3rd over C&D; no specific negative beyond weight",BOT FILE
+13:40,2026-12-06T13:40:00+00:00,Kelso,Golden Point,Jumps,CHECK verdict BET,4.0,3.8,4.8,4.8,22.5,20.73,Last-time-out C&D winner with best figures and likely uncontested lead,BOT FILE
+14:10,2026-12-06T14:10:00+00:00,Kelso,Ike Sport,Jumps,reviewer BET flag,17.0,15.38,18.5,18.5,6.5,5.14,"Last-time winner with fig 138, best in field, finished strongly +6.3%",PAPER - value flag (cut from bot from 27 Nov)
+14:10,2026-12-06T14:10:00+00:00,Kelso,Handlethekettle,Jumps,reviewer BET flag,11.0,10.0,12.5,12.5,10.0,7.72,"Figures 4 lb above mark, trainer 7/22, likely uncontested lead",PAPER - value flag (cut from bot from 27 Nov)
+14:45,2026-12-06T14:45:00+00:00,Kelso,Stride On,Jumps,CHECK verdict BET,3.0,2.85,3.5,3.5,32.5,28.92,"Fig 122 among best, prominent in a slow-pace race, consistent placings; jumping noted but not disqualifying",BOT FILE
+15:00,2026-12-06T15:00:00+00:00,Huntingdon,Saint Segal,Jumps,reviewer BET flag,29.0,25.0,32.0,32.0,4.0,3.14,Lone habitual front-runner may get an uncontested lead,PAPER - value flag (cut from bot from 27 Nov)
+15:38,2026-12-06T15:38:00+00:00,Cork,Howyasox,Jumps,reviewer BET flag,10.0,12.5,14.0,14.0,8.0,6.35,"Best recent figure 102 is 10 lb above her mark (looks well handicapped), ran 12 days ago",PAPER - value flag (cut from bot from 27 Nov)

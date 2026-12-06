@@ -1,0 +1,4 @@
+Provider,SelectionName,MarketType,StartTime,BetType,MinPrice,BSP,Course,OffUK,Code,MorningMedian
+Frankie,Hourman,WIN,2026-12-06 13:10:00,BACK,3.8,false,Kelso,13:10,Jumps,4.0
+Frankie,Golden Point,WIN,2026-12-06 13:40:00,BACK,3.8,false,Kelso,13:40,Jumps,4.0
+Frankie,Stride On,WIN,2026-12-06 14:45:00,BACK,2.85,false,Kelso,14:45,Jumps,3.0
