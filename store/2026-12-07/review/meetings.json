@@ -1,0 +1,30 @@
+{
+ "lingfield_aw": {
+  "course": "Lingfield (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-07/review/in_lingfield_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-07/review/out_lingfield_aw.json",
+  "races": 9,
+  "checks": 3
+ },
+ "ffos_las": {
+  "course": "Ffos Las",
+  "in": "/home/claude/racing-pipeline/store/2026-12-07/review/in_ffos_las.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-07/review/out_ffos_las.json",
+  "races": 7,
+  "checks": 3
+ },
+ "musselburgh": {
+  "course": "Musselburgh",
+  "in": "/home/claude/racing-pipeline/store/2026-12-07/review/in_musselburgh.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-07/review/out_musselburgh.json",
+  "races": 6,
+  "checks": 5
+ },
+ "wolverhampton_aw": {
+  "course": "Wolverhampton (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-07/review/in_wolverhampton_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-07/review/out_wolverhampton_aw.json",
+  "races": 8,
+  "checks": 4
+ }
+}

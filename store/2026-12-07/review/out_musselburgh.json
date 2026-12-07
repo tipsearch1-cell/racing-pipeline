@@ -1,0 +1,58 @@
+{"meeting": "musselburgh", "races": [
+  {"race_id": "rac_32306829217", "changes": [
+    {"horse_id": "hrs_17395664762", "horse": "Largy Silver", "chance_pct": 12.0, "reason": "Trainer 0/11 last 14 days and only one run in data; model 5.8%"},
+    {"horse_id": "hrs_45856041", "horse": "Bohemond Antioch", "chance_pct": 15.5, "reason": "OR 112 is 6 lb above field average, figure 106 4 lb above; model 25.4%"},
+    {"horse_id": "hrs_49110453", "horse": "Timefortom", "chance_pct": 21.0, "reason": "Lone habitual front-runner may get an uncontested lead; OR 111 5 lb above field"},
+    {"horse_id": "hrs_56338324", "horse": "Hopeless Dancer", "chance_pct": 1.8, "reason": "Best figure 83 is 18 lb below field average and pulled up last time"}
+  ], "checks": []},
+  {"race_id": "rac_32306831154", "changes": [
+    {"horse_id": "hrs_45855180", "horse": "Junkyard Dog", "chance_pct": 19.0, "reason": "Winless in last five with a seventh last time; recent runs all on the Flat, no hurdle figures"},
+    {"horse_id": "hrs_50906093", "horse": "Cheap Sandwiches", "chance_pct": 15.0, "reason": "Best figure 69 is 16 lb below field average and 12 lb below its mark; model 6.4%"},
+    {"horse_id": "hrs_36454278", "horse": "Curious Mrs Fox", "chance_pct": 12.5, "reason": "Placed in four of last six, finished strongly last time (+4.0%); model 20.1%"},
+    {"horse_id": "hrs_52709293", "horse": "Captain Ted", "chance_pct": 8.5, "reason": "Figure 102 is 17 lb above field and 11 lb above mark, first-time cheekpieces, likely uncontested lead"},
+    {"horse_id": "hrs_17393085423", "horse": "Lecanvey Lady", "chance_pct": 6.5, "reason": "Recent figures 5 lb above her mark and improving (4th then 5th)"},
+    {"horse_id": "hrs_43637041", "horse": "Paragon", "chance_pct": 4.2, "reason": "Recent figures 11 lb below current mark; seventh last time"},
+    {"horse_id": "hrs_36036763", "horse": "Veer", "chance_pct": 2.0, "reason": "541-day absence under 166 lb and trainer 0/11 last 14 days"}
+  ], "checks": [
+    {"horse_id": "hrs_45855180", "horse": "Junkyard Dog", "verdict": "SKIP", "reason": "Winless in last five, seventh last time, and no hurdle form figures in the data to back the price"}
+  ]},
+  {"race_id": "rac_32306833091", "changes": [
+    {"horse_id": "hrs_49111132", "horse": "Triple Crown Ted", "chance_pct": 19.5, "reason": "234-day absence, seventh last time and first run over fences"},
+    {"horse_id": "hrs_51272760", "horse": "Le Coup d'Envoi", "chance_pct": 10.5, "reason": "Best figure 95 is 11 lb below field and 14 lb below its mark; 53 days off"}
+  ], "checks": [
+    {"horse_id": "hrs_51557646", "verdict": "BET", "horse": "Jentobello", "reason": "Good recent form, finished strongly last time, has won at the trip and may get an uncontested lead"}
+  ]},
+  {"race_id": "rac_32306835028", "changes": [
+    {"horse_id": "hrs_41378456", "horse": "Local Derby", "chance_pct": 14.0, "reason": "Returns from 245-day break carrying 14 lb more than average"},
+    {"horse_id": "hrs_27751696", "horse": "Anamanda", "chance_pct": 10.5, "reason": "Best figure 79 below field average and OR 80 8 lb below field; winless in five; model 5.7%"},
+    {"horse_id": "hrs_51618630", "horse": "Out On Her Own", "chance_pct": 7.5, "reason": "Figures 8 lb below field average, OR 11 lb below; winless in six"},
+    {"horse_id": "hrs_29890063", "horse": "Scottish Dancer", "chance_pct": 8.5, "reason": "Best figure 102 is 19 lb above field average in good form (1-2-2), tempered by contested pace and 168 lb"},
+    {"horse_id": "hrs_30454466", "horse": "Benefit Ben", "chance_pct": 7.5, "reason": "Last of 11 last time, figures 8 lb below mark, likely taken on for the lead"},
+    {"horse_id": "hrs_28220409", "horse": "Robert d'Ores", "chance_pct": 3.2, "reason": "Won two starts back over this trip, figures rising (82, 86); model 7.9%"},
+    {"horse_id": "hrs_29622495", "horse": "Lunar Contact", "chance_pct": 2.8, "reason": "Unseated rider in each of last two runs"}
+  ], "checks": [
+    {"horse_id": "hrs_47033070", "horse": "Lester Mail", "verdict": "BET", "reason": "Rising form (4-3-2), best figure 96 is 13 lb above field average, OR 9 lb above"}
+  ]},
+  {"race_id": "rac_32306836965", "changes": [
+    {"horse_id": "hrs_34746593", "horse": "Parish Star", "chance_pct": 14.0, "reason": "Returns from a 164-day break and recent form is all over hurdles"},
+    {"horse_id": "hrs_33644408", "horse": "Halfway House Lad", "chance_pct": 11.5, "reason": "Jumping mistakes in 3 of last 5 and pulled up in 2 of last 5"},
+    {"horse_id": "hrs_41052137", "horse": "Burning It Up", "chance_pct": 11.8, "reason": "Jumping mistakes in 2 of last 5 and an unseat; 157 lb off 89"},
+    {"horse_id": "hrs_49326025", "horse": "Mr Ramoon", "chance_pct": 8.0, "reason": "First run over fences, carrying 15 lb more than average; model 4.6%"},
+    {"horse_id": "hrs_32356982", "horse": "Wearelongterm", "chance_pct": 11.0, "reason": "Lone front-runner may get an easy lead; recent 3-1-2 with figure 90 7 lb above field"},
+    {"horse_id": "hrs_32653775", "horse": "Monochromix", "chance_pct": 8.2, "reason": "Figures 93-94 are 11 lb above field average; trainer 4/38 last 14 days"},
+    {"horse_id": "hrs_21395360", "horse": "Dr Shirocco", "chance_pct": 4.8, "reason": "Best figure 67 is 16 lb below field average; rarely threatens"},
+    {"horse_id": "hrs_34652324", "horse": "Jo Arengeot Bey Aa", "chance_pct": 3.2, "reason": "Jumping mistakes in 5 of last 5 runs, pulled up in 2 of last 5"}
+  ], "checks": [
+    {"horse_id": "hrs_34746593", "horse": "Parish Star", "verdict": "SKIP", "reason": "164-day absence and recent placed form all over hurdles, not fences"}
+  ]},
+  {"race_id": "rac_32306838902", "changes": [
+    {"horse_id": "hrs_57470070", "horse": "Dancing Fruits", "chance_pct": 17.0, "reason": "No better than fifth recently (sixth last two), 164 lb burden; model 14.6%"},
+    {"horse_id": "hrs_21326921", "horse": "Evenwood Sonofagun", "chance_pct": 18.5, "reason": "Figures improving 92-99-101, second over course last time; 168 lb and cold trainer temper it"},
+    {"horse_id": "hrs_49142667", "horse": "Watcha Snoop", "chance_pct": 10.5, "reason": "Recent figures 14 lb below mark and jumping mistakes in 2 of last 3"},
+    {"horse_id": "hrs_23433627", "horse": "Half Track", "chance_pct": 9.5, "reason": "Patchy record with PU and UR, best figure 5 lb below field, aged 10, 46 days off"},
+    {"horse_id": "hrs_58596692", "horse": "Big Jon", "chance_pct": 5.0, "reason": "274-day break, poor recent finishing positions, OR 13 lb below field; model 1.4%"},
+    {"horse_id": "hrs_23537815", "horse": "Hidor de Bersy", "chance_pct": 2.6, "reason": "Winner two starts back, OR 98 8 lb above field, model 18.2%, though 292 days off"}
+  ], "checks": [
+    {"horse_id": "hrs_57470070", "horse": "Dancing Fruits", "verdict": "SKIP", "reason": "Poor recent finishing positions (no better than fifth) and 164 lb burden"}
+  ]}
+]}

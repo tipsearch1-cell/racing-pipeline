@@ -1,0 +1,43 @@
+{"meeting": "ffos_las", "races": [
+  {"race_id": "rac_32307210806", "changes": [
+    {"horse_id": "hrs_49609105", "horse": "Kaiser Ball", "chance_pct": 48.0, "reason": "Returns from a 344-day break with first-time hood and wind surgery; short price leaves little margin"},
+    {"horse_id": "hrs_48112232", "horse": "Headofthevalley", "chance_pct": 8.5, "reason": "Course winner last time with best figure 115, 11 lb above field average"}
+  ], "checks": []},
+  {"race_id": "rac_32306817595", "changes": [
+    {"horse_id": "hrs_35150024", "horse": "Fast Society", "chance_pct": 5.0, "reason": "Returns from a 658-day break with no form in our data"}
+  ], "checks": []},
+  {"race_id": "rac_32306819532", "changes": [
+    {"horse_id": "hrs_41190142", "horse": "Minella Premier", "chance_pct": 39.0, "reason": "Returns from a 265-day break and first run over hurdles"},
+    {"horse_id": "hrs_48953177", "horse": "Ink Black Heart", "chance_pct": 13.5, "reason": "Best figure 106, 10 lb above field average, already hurdled; trainer 28/105 last 14 days"},
+    {"horse_id": "hrs_44975098", "horse": "Kappa des Mottes", "chance_pct": 4.8, "reason": "Figure 104, 8 lb above field average, consistent placings; trainer 2/10"}
+  ], "checks": []},
+  {"race_id": "rac_32306821469", "changes": [
+    {"horse_id": "hrs_46449753", "horse": "Twistthenightaway", "chance_pct": 14.0, "reason": "Pulled up two back, only sixth last time, figures 6 lb below mark, hold-up style in a slow-pace race"},
+    {"horse_id": "hrs_35389186", "horse": "Juracique", "chance_pct": 4.5, "reason": "Returns from a 381-day break off a mark 9 lb below field average, finished 8th last time"}
+  ], "checks": [
+    {"horse_id": "hrs_46449753", "horse": "Twistthenightaway", "verdict": "SKIP", "reason": "PU two back, sixth last time, figures 6 lb below current mark and held-up style in slow pace"}
+  ]},
+  {"race_id": "rac_32306823406", "changes": [
+    {"horse_id": "hrs_42226317", "horse": "Neeps And Tatties", "chance_pct": 12.0, "reason": "Won over course and trip last time and is the lone habitual front-runner"},
+    {"horse_id": "hrs_61456122", "horse": "Gili Island", "chance_pct": 7.5, "reason": "Pulled up last time, 14th of 16 before that; untested at 2m4f in placed runs"},
+    {"horse_id": "hrs_33303879", "horse": "Out of Focus", "chance_pct": 3.3, "reason": "Figures 6 lb below current mark, 159 lb, yard 1/22"},
+    {"horse_id": "hrs_51341647", "horse": "Nancefordshore", "chance_pct": 1.4, "reason": "Figures 10 lb below mark, faded last time, poor recent positions"}
+  ], "checks": []},
+  {"race_id": "rac_32306825343", "changes": [
+    {"horse_id": "hrs_35335790", "horse": "Patriotik", "chance_pct": 12.5, "reason": "Figures 8 lb below current mark; prominent style faces a strongly contested pace"},
+    {"horse_id": "hrs_34789727", "horse": "Solar System", "chance_pct": 18.0, "reason": "Best figure 111, 6 lb above field average; hold-up style suits the expected strong pace"},
+    {"horse_id": "hrs_39699296", "horse": "House of Habsburg", "chance_pct": 11.5, "reason": "Returns from 274-day break, top weight 168 lb, likely taken on for the lead"},
+    {"horse_id": "hrs_23407076", "horse": "Hillcrest", "chance_pct": 4.3, "reason": "Aged 11, 274-day break, 169 lb and likely taken on for the lead"},
+    {"horse_id": "hrs_24468045", "horse": "Nambiti", "chance_pct": 5.5, "reason": "Returns from 285-day break, PU in 1 of last 2, likely taken on for the lead"},
+    {"horse_id": "hrs_34361446", "horse": "Express Surprise", "chance_pct": 4.2, "reason": "Pulled up in each of last two starts"}
+  ], "checks": [
+    {"horse_id": "hrs_35335790", "horse": "Patriotik", "verdict": "SKIP", "reason": "Recent figures 8 lb below his mark and a front-running style in a race with three habitual leaders"}
+  ]},
+  {"race_id": "rac_32306827280", "changes": [
+    {"horse_id": "hrs_17394792814", "horse": "West of The River", "chance_pct": 13.0, "reason": "Won last time with figure 109, 5 lb above field average, finishing strongly"},
+    {"horse_id": "hrs_17394786556", "horse": "Barton Pass", "chance_pct": 6.5, "reason": "Trainer 5/10 last 14 days; finished strongly last time"},
+    {"horse_id": "hrs_17396528366", "horse": "Mustered Chords", "chance_pct": 2.6, "reason": "Debutant from a yard 0/10 in last 14 days"}
+  ], "checks": [
+    {"horse_id": "hrs_17395692923", "horse": "Road To Destiny", "verdict": "BET", "reason": "Second on only start, yard 7/30 in last 14 days; 253-day break is shared by several rivals and no specific form doubt"}
+  ]}
+]}

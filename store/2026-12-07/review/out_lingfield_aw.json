@@ -1,0 +1,70 @@
+{"meeting": "lingfield_aw", "races": [
+  {"race_id": "rac_32306786603", "changes": [
+    {"horse_id": "hrs_49141806", "horse": "Perola", "chance_pct": 40.0, "reason": "Returns from a 189-day break and trainer 0/8 in last 14 days, offsetting the lone-leader pace edge"},
+    {"horse_id": "hrs_17394425678", "horse": "Prosewriter", "chance_pct": 37.5, "reason": "Won over 6f two runs back and posted a fig of 70 last time; only 13 days since last run"},
+    {"horse_id": "hrs_17390823156", "horse": "Au Point", "chance_pct": 2.4, "reason": "Last of 10 on only start, faded (-2.3% finishing speed), returns from 112 days off"}
+  ], "checks": []},
+  {"race_id": "rac_32306788540", "changes": [
+    {"horse_id": "hrs_55091897", "horse": "Fahidi", "chance_pct": 50.0, "reason": "Best fig 90 is 19 lb above field average and 11 lb above mark; finished strongly last time"},
+    {"horse_id": "hrs_29227086", "horse": "Great Bedwyn", "chance_pct": 16.5, "reason": "Top weight (6 lb above average) and returns after 84 days off a fifth"},
+    {"horse_id": "hrs_34775195", "horse": "Charlie's Choice", "chance_pct": 10.3, "reason": "Hold-up horse in a race expected to be steadily run"},
+    {"horse_id": "hrs_47250987", "horse": "Joseph", "chance_pct": 9.8, "reason": "Recent figures 11 lb below current mark; seventh last time"},
+    {"horse_id": "hrs_26036332", "horse": "Educator", "chance_pct": 5.2, "reason": "Ninth and seventh last two, faded last time, trainer 0/9, 63 days off"},
+    {"horse_id": "hrs_32371423", "horse": "Raintown", "chance_pct": 3.8, "reason": "Back-to-back sevenths, held up into a steady pace, trainer 0/12"},
+    {"horse_id": "hrs_47621434", "horse": "Thinthread", "chance_pct": 3.2, "reason": "Figures 9 lb below mark, tenth of 10 last time, trainer 0/8"}
+  ], "checks": []},
+  {"race_id": "rac_32307208869", "changes": [
+    {"horse_id": "hrs_17393459860", "horse": "Mystic Shadow", "chance_pct": 32.0, "reason": "Hold-up style into an expected steady pace (first-time cheekpieces noted)"},
+    {"horse_id": "hrs_17395546903", "horse": "Bet You Can't", "chance_pct": 21.5, "reason": "Debut fig 37 is 5 lb below field average and she is held up into a steady pace"},
+    {"horse_id": "hrs_17395990178", "horse": "Mark's Queen", "chance_pct": 10.0, "reason": "Debutant for a trainer 0/14 in last 14 days"},
+    {"horse_id": "hrs_17393325313", "horse": "Farouche", "chance_pct": 10.5, "reason": "Best fig 52 is 10 lb above field average and prominent style suits the slow pace"},
+    {"horse_id": "hrs_17392424161", "horse": "Zorya", "chance_pct": 7.5, "reason": "Trainer in form, 4/15 in last 14 days"},
+    {"horse_id": "hrs_17393702879", "horse": "Mesolithic", "chance_pct": 5.5, "reason": "Best fig 58 is 16 lb above field average and prominent style suits the slow pace"}
+  ], "checks": []},
+  {"race_id": "rac_32306790477", "changes": [
+    {"horse_id": "hrs_17392372011", "horse": "Jahami", "chance_pct": 51.0, "reason": "Best fig 62 is 9 lb above field, placed in all three starts, trainer 2/7 last 14 days"},
+    {"horse_id": "hrs_17394049155", "horse": "Lady Perdita", "chance_pct": 16.0, "reason": "Trainer 0/14 in last 14 days and held up into an expected steady pace"},
+    {"horse_id": "hrs_17394046026", "horse": "Another Sky", "chance_pct": 17.5, "reason": "Debut fig 58 is 5 lb above field average"},
+    {"horse_id": "hrs_17392419989", "horse": "Garden Maze", "chance_pct": 5.5, "reason": "Debut fig 47 is 6 lb below field average, seventh of 9"}
+  ], "checks": []},
+  {"race_id": "rac_32306792414", "changes": [
+    {"horse_id": "hrs_17391345699", "horse": "Urumita", "chance_pct": 23.0, "reason": "Habitual leader likely to be taken on in a strong, contested pace, and carries 6 lb more than average"},
+    {"horse_id": "hrs_17392055982", "horse": "Go Go Girl", "chance_pct": 20.0, "reason": "Midfield runner suited by the contested pace; trainer 2/6 in last 14 days"},
+    {"horse_id": "hrs_65005199", "horse": "Birkacre Brow", "chance_pct": 9.5, "reason": "Leader likely to be taken on for the lead and returns from 63 days off"},
+    {"horse_id": "hrs_64847307", "horse": "Halliwell Stream", "chance_pct": 7.5, "reason": "Seventh last time and 59 days off, may need the run"},
+    {"horse_id": "hrs_60820375", "horse": "Wopbopaloomop", "chance_pct": 6.5, "reason": "Eighth last time and faded, 81 days off, leader likely to be taken on"}
+  ], "checks": [
+    {"horse_id": "hrs_17391345699", "horse": "Urumita", "verdict": "SKIP", "reason": "Pace against her: three habitual front-runners means the leader is likely to be taken on, plus top weight"}
+  ]},
+  {"race_id": "rac_32306794351", "changes": [
+    {"horse_id": "hrs_58283078", "horse": "Dove Tale", "chance_pct": 31.0, "reason": "Won last time and finished strongly (+3.6%), trainer 4/18, prominent style suits the slow pace"},
+    {"horse_id": "hrs_55882379", "horse": "She Commands", "chance_pct": 23.0, "reason": "Ninth of 11 and sixth on last two runs, 50 days off"},
+    {"horse_id": "hrs_36428035", "horse": "Charmaine", "chance_pct": 14.0, "reason": "Best fig 90 is 8 lb above field average, 5 lb above mark, first-time tongue tie"},
+    {"horse_id": "hrs_50282155", "horse": "Sibling Rivelry", "chance_pct": 6.0, "reason": "Official rating 15 lb below field average and held up into an expected steady pace"}
+  ], "checks": [
+    {"horse_id": "hrs_58283078", "horse": "Dove Tale", "verdict": "BET", "reason": "Last-time-out winner who finished strongly, in-form trainer, prominent in a slowly run race; no specific negative on the card"}
+  ]},
+  {"race_id": "rac_32306796288", "changes": [
+    {"horse_id": "hrs_48447280", "horse": "The Watcher", "chance_pct": 50.0, "reason": "Lone leader may get an uncontested lead; best fig 88 is 13 lb above field average; trainer 2/7"},
+    {"horse_id": "hrs_36499876", "horse": "Broadway Act", "chance_pct": 14.0, "reason": "Returns from a 245-day break"},
+    {"horse_id": "hrs_41814759", "horse": "Dapper Guest", "chance_pct": 8.5, "reason": "Back after just 4 days off a sixth; hold-up horses win 0.7x their share at 7f here"},
+    {"horse_id": "hrs_44570750", "horse": "One More", "chance_pct": 1.6, "reason": "Recent figures 34 lb below current mark, last of 12 last time"}
+  ], "checks": []},
+  {"race_id": "rac_32306798225", "changes": [
+    {"horse_id": "hrs_58843904", "horse": "My Mate Mackley", "chance_pct": 14.0, "reason": "Tenth of 13 last time, faded (-3.3%), back after only 4 days; poor recent finishing positions"},
+    {"horse_id": "hrs_22440453", "horse": "Twilight Madness", "chance_pct": 15.0, "reason": "Back-to-back sevenths and winless in last six"},
+    {"horse_id": "hrs_25156523", "horse": "Walking On Clouds", "chance_pct": 8.5, "reason": "Poor recent finishing positions (7th, 6th, 9th) and 56 days off"},
+    {"horse_id": "hrs_52897138", "horse": "Stock Market", "chance_pct": 10.5, "reason": "Consistent recent placings (2nd, 5th, 4th of 14) with figures close to mark"},
+    {"horse_id": "hrs_29761354", "horse": "Lahina Bay", "chance_pct": 7.5, "reason": "Poor recent finishing positions, tenth of 11 last time"},
+    {"horse_id": "hrs_31069234", "horse": "Roman Spring", "chance_pct": 8.3, "reason": "Best fig 58 is 8 lb above field and figures 4 lb above mark"},
+    {"horse_id": "hrs_24386250", "horse": "Nordic Glory", "chance_pct": 4.0, "reason": "Figures 13 lb below mark, faded last time, unplaced last two"},
+    {"horse_id": "hrs_54494363", "horse": "Wild Act", "chance_pct": 1.0, "reason": "Figures 13 lb below mark, last of 13 last time"}
+  ], "checks": [
+    {"horse_id": "hrs_58843904", "horse": "My Mate Mackley", "verdict": "SKIP", "reason": "Form has tailed off (10th of 13, faded) and he is back after only four days"}
+  ]},
+  {"race_id": "rac_32306800162", "changes": [
+    {"horse_id": "hrs_29889916", "horse": "Brave Nation", "chance_pct": 25.0, "reason": "Well held in last three runs"},
+    {"horse_id": "hrs_22034474", "horse": "Mick's Spirit", "chance_pct": 7.5, "reason": "102-day layoff after three straight finishes outside the top three"},
+    {"horse_id": "hrs_13850760", "horse": "Recon Mission", "chance_pct": 4.0, "reason": "Last of 14 and faded last time, 60 days off, aged 10"}
+  ], "checks": []}
+]}

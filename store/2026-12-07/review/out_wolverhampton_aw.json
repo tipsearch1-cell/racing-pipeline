@@ -1,0 +1,67 @@
+{"meeting": "wolverhampton_aw", "races": [
+  {"race_id": "rac_32306802099", "changes": [
+    {"horse_id": "hrs_17389956423", "horse": "Eagle Storm", "chance_pct": 35.0, "reason": "Only 2 days since last run, top weight 141lb and held-up style into a slow pace; strong form keeps cut small"},
+    {"horse_id": "hrs_65870126", "horse": "Sovereigns High", "chance_pct": 10.0, "reason": "47-day layoff, poor recent finishing positions and held up into a steady pace"},
+    {"horse_id": "hrs_65710869", "horse": "Lopefernza", "chance_pct": 13.5, "reason": "Won last time 12 days ago, finished strongly (+3.4%), trainer 4/13 in 14 days"},
+    {"horse_id": "hrs_17393457774", "horse": "Arkenforce", "chance_pct": 6.0, "reason": "Recent figures 13 lb below current mark, held up into a slow pace"},
+    {"horse_id": "hrs_63422716", "horse": "Passerine", "chance_pct": 5.0, "reason": "Best figure 67 (10 lb above field), 4 lb well handicapped, prominent style suits slow pace"},
+    {"horse_id": "hrs_17390311043", "horse": "Cinq Coins", "chance_pct": 2.0, "reason": "Recent figures 21 lb below mark, declining form 578"},
+    {"horse_id": "hrs_17393849942", "horse": "Wild Mary's Rose", "chance_pct": 8.0, "reason": "Best figure 64, looks 4 lb well handicapped, trainer 3/14"}
+  ], "checks": []},
+  {"race_id": "rac_32306804036", "changes": [
+    {"horse_id": "hrs_54463640", "horse": "Wedding", "chance_pct": 20.0, "reason": "Returns from 204-day break with form 567"},
+    {"horse_id": "hrs_53116427", "horse": "Hasita", "chance_pct": 16.0, "reason": "Returns from a 97-day break"},
+    {"horse_id": "hrs_17395931770", "horse": "Du Val", "chance_pct": 5.0, "reason": "Course figure 61 on debut (4 lb above field), trainer 4/13 in 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32306805973", "changes": [
+    {"horse_id": "hrs_17394742750", "horse": "Astral Mist", "chance_pct": 11.0, "reason": "Only run was 8th of 11 with figure 58, well below the principals"},
+    {"horse_id": "hrs_64556198", "horse": "Girl From Havana", "chance_pct": 11.0, "reason": "Course figure 69, 14 lb above field average"},
+    {"horse_id": "hrs_17392782953", "horse": "Goldsmith Avenue", "chance_pct": 0.6, "reason": "Only figure 8, 47 lb below field average"},
+    {"horse_id": "hrs_17396586774", "horse": "Taaeqaa", "chance_pct": 10.5, "reason": "Trainer 5/13 (38%) in 14 days, first-time tongue tie"}
+  ], "checks": [
+    {"horse_id": "hrs_17395449904", "horse": "Angelcatcher", "verdict": "BET", "reason": "Debut figure 72 is 17 lb above field average and trainer 2/7; no specific negative beyond inexperience"}
+  ]},
+  {"race_id": "rac_32306807910", "changes": [
+    {"horse_id": "hrs_39962615", "horse": "Mythical Composer", "chance_pct": 20.0, "reason": "First-time blinkers, figure 79, finished strongly, trainer 2/6"},
+    {"horse_id": "hrs_42261198", "horse": "Queue Dos", "chance_pct": 10.5, "reason": "Trainer 0 from 12 in last 14 days"},
+    {"horse_id": "hrs_37276246", "horse": "Giorgio M", "chance_pct": 11.0, "reason": "Form 112 with two recent course wins at this trip"},
+    {"horse_id": "hrs_42226324", "horse": "The Childe of Hale", "chance_pct": 5.5, "reason": "Figures 17 lb below mark, faded last time, trainer 0/13"},
+    {"horse_id": "hrs_43508444", "horse": "This Farh", "chance_pct": 9.0, "reason": "Won last time, likely uncontested lead, trainer 4/13"},
+    {"horse_id": "hrs_31919636", "horse": "City Cyclone", "chance_pct": 3.5, "reason": "Recent figures 15 lb below mark, ninth last time"},
+    {"horse_id": "hrs_26975004", "horse": "Francesi", "chance_pct": 4.0, "reason": "Recent figures 9 lb below mark, eighth last time"}
+  ], "checks": [
+    {"horse_id": "hrs_32613483", "horse": "Red Hat Eagle", "verdict": "BET", "reason": "Consistent (235232), figure 80 is 12 lb above mark, trainer 6/26; no specific negative"}
+  ]},
+  {"race_id": "rac_32306809847", "changes": [
+    {"horse_id": "hrs_43287748", "horse": "Solarize", "chance_pct": 17.0, "reason": "Seventh last time and trainer 0 from 14 in 14 days"},
+    {"horse_id": "hrs_57316364", "horse": "Littlecote", "chance_pct": 6.5, "reason": "Figures 14 lb below mark, held up into a slow pace, ninth last time"},
+    {"horse_id": "hrs_36515178", "horse": "Deira Mile", "chance_pct": 4.5, "reason": "Best figure 104 (17 lb above field), 7 lb well handicapped"},
+    {"horse_id": "hrs_33360012", "horse": "Sax Appeal", "chance_pct": 2.0, "reason": "Figures 19 lb below mark, unplaced last two, 47 days off"},
+    {"horse_id": "hrs_27068776", "horse": "Spartan Army", "chance_pct": 4.5, "reason": "Declining form 1357/9 and 58 days off"}
+  ], "checks": []},
+  {"race_id": "rac_32306811784", "changes": [
+    {"horse_id": "hrs_63618772", "horse": "Makerstoun", "chance_pct": 18.0, "reason": "194-day absence after wind surgery and likely contested lead with Desert Falcon"},
+    {"horse_id": "hrs_32210332", "horse": "Desert Falcon", "chance_pct": 17.0, "reason": "Course figure 92 last time (best in field), 3rd at course 13 days ago"},
+    {"horse_id": "hrs_37890748", "horse": "Alfa Kellenic", "chance_pct": 16.0, "reason": "Trainer 0 from 13 in last 14 days"},
+    {"horse_id": "hrs_29227856", "horse": "Knebworth", "chance_pct": 10.0, "reason": "Best figure 94 (11 lb above field), 5 lb well handicapped"},
+    {"horse_id": "hrs_50556233", "horse": "Paris Babe", "chance_pct": 5.0, "reason": "Figures 9 lb below mark and 49 days off"},
+    {"horse_id": "hrs_52709454", "horse": "Jel Pepper", "chance_pct": 3.2, "reason": "Last three unplaced"}
+  ], "checks": [
+    {"horse_id": "hrs_63618772", "horse": "Makerstoun", "verdict": "SKIP", "reason": "194-day absence with wind surgery and a contested early lead"}
+  ]},
+  {"race_id": "rac_32306813721", "changes": [
+    {"horse_id": "hrs_17390409085", "horse": "Metallic", "chance_pct": 11.6, "reason": "Unplaced in last four, figures 6 lb below mark, 53 days off"},
+    {"horse_id": "hrs_49142709", "horse": "Karakula Dancer", "chance_pct": 12.0, "reason": "Won last time with figure 60, finished strongly, has won at trip"},
+    {"horse_id": "hrs_53602017", "horse": "Snaafy", "chance_pct": 10.0, "reason": "Likely uncontested lead, trainer 4/13"},
+    {"horse_id": "hrs_60752734", "horse": "Bennyworth", "chance_pct": 6.5, "reason": "Second last time, recent figures 4 lb above mark"},
+    {"horse_id": "hrs_53420367", "horse": "Sunshine And Roses", "chance_pct": 1.6, "reason": "Faded last time (-6.3%), figures 9 lb below mark, trainer 0/9"}
+  ], "checks": []},
+  {"race_id": "rac_32306815658", "changes": [
+    {"horse_id": "hrs_56811426", "horse": "Arouse", "chance_pct": 17.0, "reason": "Winless in five, 45 days off, held up with a lone leader in the field"},
+    {"horse_id": "hrs_56811433", "horse": "Far Far Out", "chance_pct": 15.5, "reason": "Won last two, figure 63 is 8 lb above field average"},
+    {"horse_id": "hrs_56494725", "horse": "Forever Perfect", "chance_pct": 10.5, "reason": "Back-to-back seconds, 4 lb well handicapped, finished strongly"},
+    {"horse_id": "hrs_63551187", "horse": "Amrum", "chance_pct": 4.5, "reason": "83 days off after three unplaced runs, faded last time"}
+  ], "checks": [
+    {"horse_id": "hrs_56811426", "horse": "Arouse", "verdict": "SKIP", "reason": "Winless in last five, 45-day absence and no supporting DATA positives"}
+  ]}
+]}
