@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-06T09:00:23+00:00",
+ "checked_utc": "2026-12-07T08:41:14+00:00",
  "archive_integrity_failures": 0,
  "archive_integrity_detail": [],
  "frozen_model_sha256_ok": true,
@@ -269,25 +269,43 @@
    "snapshots_M_in_window": 1,
    "snapshots_E": 1,
    "races_in_E": 22,
-   "snapshots_SWEEP": 0,
+   "snapshots_SWEEP": 2,
    "eligible_0900": 22,
-   "confirmatory_settled": 0,
+   "confirmatory_settled": 22,
    "timestamp_violations": 0,
    "mapping_errors": 0,
    "model_hash_discrepancies": 0,
    "duplicate_snapshot_races": 0,
    "reasons": {}
+  },
+  "2026-12-07": {
+   "races": 30,
+   "components": true,
+   "snapshots_M": 0,
+   "snapshots_M_in_window": 0,
+   "snapshots_E": 1,
+   "races_in_E": 30,
+   "snapshots_SWEEP": 0,
+   "eligible_0900": 0,
+   "confirmatory_settled": 0,
+   "timestamp_violations": 0,
+   "mapping_errors": 0,
+   "model_hash_discrepancies": 0,
+   "duplicate_snapshot_races": 0,
+   "reasons": {
+    "no 09:00 prediction file": 30
+   }
   }
  },
  "totals": {
-  "races": 632,
+  "races": 662,
   "eligible_0900": 631,
-  "confirmatory_settled": 594,
+  "confirmatory_settled": 616,
   "timestamp_violations": 0,
   "mapping_errors": 0,
   "model_hash_discrepancies": 0,
   "missing_E": 0,
-  "missing_M": 0,
+  "missing_M": 1,
   "duplicate_snapshots": 0
  },
  "ok": true
