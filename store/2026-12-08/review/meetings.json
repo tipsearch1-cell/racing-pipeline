@@ -1,0 +1,30 @@
+{
+ "punchestown": {
+  "course": "Punchestown",
+  "in": "/home/claude/racing-pipeline/store/2026-12-08/review/in_punchestown.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-08/review/out_punchestown.json",
+  "races": 8,
+  "checks": 2
+ },
+ "fontwell": {
+  "course": "Fontwell",
+  "in": "/home/claude/racing-pipeline/store/2026-12-08/review/in_fontwell.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-08/review/out_fontwell.json",
+  "races": 6,
+  "checks": 4
+ },
+ "southwell_aw": {
+  "course": "Southwell (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-08/review/in_southwell_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-08/review/out_southwell_aw.json",
+  "races": 9,
+  "checks": 3
+ },
+ "wolverhampton_aw": {
+  "course": "Wolverhampton (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-08/review/in_wolverhampton_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-08/review/out_wolverhampton_aw.json",
+  "races": 9,
+  "checks": 7
+ }
+}

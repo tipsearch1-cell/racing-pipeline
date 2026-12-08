@@ -1,0 +1,48 @@
+{"meeting": "fontwell", "races": [
+  {"race_id": "rac_32306891201", "changes": [
+    {"horse_id": "hrs_21994840", "horse": "Koenigsstern", "chance_pct": 20.0, "reason": "Yet to win, hefty 160lb, fell/unseated in 1 of last 5 and aged 9"},
+    {"horse_id": "hrs_47621028", "horse": "Romany King", "chance_pct": 9.0, "reason": "Returns from 291-day break, winless in last four (trainer 5/10 partly offsets)"},
+    {"horse_id": "hrs_24467954", "horse": "It's Easy", "chance_pct": 7.0, "reason": "Lone leader may get an easy lead; fig 105 best recent; model 19.6% (jumping errors temper)"},
+    {"horse_id": "hrs_41814017", "horse": "Maccarellu", "chance_pct": 8.5, "reason": "Three sixths in a row and first run over fences"}
+  ], "checks": [
+    {"horse_id": "hrs_59895675", "horse": "Just Call Me Buzz", "verdict": "BET", "reason": "Consistent recent placings incl. 3rd at Fontwell over fences (fig 101); no specific negative on card"}
+  ]},
+  {"race_id": "rac_32306893138", "changes": [
+    {"horse_id": "hrs_55061972", "horse": "Accelereight", "chance_pct": 13.0, "reason": "Lone leader may get an uncontested lead; model 27.5% (first over hurdles, 190 days off)"},
+    {"horse_id": "hrs_54337423", "horse": "Electrical", "chance_pct": 20.0, "reason": "Faded last run (finishing speed -3.6%), only 6th of 8 on hurdles debut"}
+  ], "checks": [
+    {"horse_id": "hrs_64460340", "horse": "Adix", "verdict": "BET", "reason": "Won last time out and unexposed; 190-day break is shared by most rivals"}
+  ]},
+  {"race_id": "rac_32306895075", "changes": [
+    {"horse_id": "hrs_40553856", "horse": "Rosie Mahler", "chance_pct": 55.0, "reason": "Best recent fig 107, 8lb above field, and finished strongly (+7.2%) last time"},
+    {"horse_id": "hrs_17396524194", "horse": "Bansha Blue", "chance_pct": 12.0, "reason": "Returns from 303-day break with no form in data"},
+    {"horse_id": "hrs_48082692", "horse": "Yeld To Call", "chance_pct": 12.0, "reason": "Best recent fig 92, 7lb below field average; 6th last time"},
+    {"horse_id": "hrs_59710875", "horse": "Storm Cracker", "chance_pct": 9.0, "reason": "Lone leader may get an easy lead; good recent placings"},
+    {"horse_id": "hrs_51558059", "horse": "Gowitdflow", "chance_pct": 4.5, "reason": "Returns from 370-day break"}
+  ], "checks": []},
+  {"race_id": "rac_32306897012", "changes": [
+    {"horse_id": "hrs_40647250", "horse": "Hillwalk", "chance_pct": 36.0, "reason": "241-day absence and top weight 165lb"},
+    {"horse_id": "hrs_39978197", "horse": "County Champs", "chance_pct": 21.0, "reason": "Unseated last time; fell/unseated in 2 of last 5, patchy jumping"},
+    {"horse_id": "hrs_42163247", "horse": "Mutley Crew", "chance_pct": 6.0, "reason": "Trainer 0/10 in 14 days, faded last run (-6.4%), first over hurdles"},
+    {"horse_id": "hrs_20550033", "horse": "Lightonthewing", "chance_pct": 7.5, "reason": "Lone leader, has won at this trip or further (238 days off tempers)"},
+    {"horse_id": "hrs_32653530", "horse": "Brave Jen", "chance_pct": 1.2, "reason": "Recent figures 14lb below current mark, faded last run"}
+  ], "checks": []},
+  {"race_id": "rac_32306898949", "changes": [
+    {"horse_id": "hrs_47620944", "horse": "Hello Fortune", "chance_pct": 19.0, "reason": "Recent figures 13lb below mark, faded last run, model only 11.8%"},
+    {"horse_id": "hrs_49757841", "horse": "My Own Lovely Lee", "chance_pct": 23.0, "reason": "Best recent fig 93, 11lb above field; 3rd over C&D-type trip at Fontwell last time"},
+    {"horse_id": "hrs_34571383", "horse": "Storming Nelson", "chance_pct": 12.0, "reason": "Returns from 266-day break and faded last run (-7.6%)"},
+    {"horse_id": "hrs_39040337", "horse": "Tom Taggle", "chance_pct": 8.0, "reason": "Figures 9lb below mark and yard 1/27"},
+    {"horse_id": "hrs_48052375", "horse": "My Boy Christy", "chance_pct": 9.0, "reason": "Consistent placings, finished strongly last time, model 26.6% (203 days off, fences debut temper)"}
+  ], "checks": [
+    {"horse_id": "hrs_47620944", "horse": "Hello Fortune", "verdict": "SKIP", "reason": "Looks high in the weights: recent figures 13lb below mark and faded last run"}
+  ]},
+  {"race_id": "rac_32306900886", "changes": [
+    {"horse_id": "hrs_30175705", "horse": "Kotari", "chance_pct": 14.0, "reason": "Consistent placings and trainer 7/30 in last 14 days"},
+    {"horse_id": "hrs_53328436", "horse": "I'm Wide Awake", "chance_pct": 10.5, "reason": "Returns from 256-day break carrying 167lb"},
+    {"horse_id": "hrs_47869122", "horse": "Exactly Right", "chance_pct": 13.5, "reason": "Best recent fig 99, 10lb above field; three straight thirds"},
+    {"horse_id": "hrs_39040302", "horse": "Flimsy Nosebag", "chance_pct": 5.5, "reason": "Fitness risk after 576 days off"},
+    {"horse_id": "hrs_53328443", "horse": "This Sway", "chance_pct": 6.0, "reason": "Fell last time and trainer 0/10 in 14 days"}
+  ], "checks": [
+    {"horse_id": "hrs_30016189", "horse": "Chosen Hero", "verdict": "BET", "reason": "Won two starts back (fig 86) and fit after 17 days; pull-ups are older form"}
+  ]}
+]}

@@ -1,0 +1,43 @@
+{"meeting": "punchestown", "races": [
+  {"race_id": "rac_32306968681", "changes": [
+    {"horse_id": "hrs_412693540", "horse": "Generous Risk", "chance_pct": 40.0, "reason": "First run over fences in data and pulled up in 1 of last 4 jumps runs (form 612P-4)"},
+    {"horse_id": "hrs_50433103", "horse": "Tip Of The Wings", "chance_pct": 7.5, "reason": "Fell last time (F/18) with jumping mistakes in 3 of last 4 runs"}
+  ], "checks": []},
+  {"race_id": "rac_32306970618", "changes": [
+    {"horse_id": "hrs_39699107", "horse": "You Proof", "chance_pct": 22.0, "reason": "Slipped to 7th and 5th last two, 221-day break, first run over fences"},
+    {"horse_id": "hrs_47684980", "horse": "Espresso Milan", "chance_pct": 14.0, "reason": "Pulled up last time, jumping mistakes in 3 of 3 runs, 223-day break and fences debut"}
+  ], "checks": []},
+  {"race_id": "rac_32306972555", "changes": [
+    {"horse_id": "hrs_49974225", "horse": "Ash Hobbs", "chance_pct": 52.0, "reason": "Best recent figure 126 is 20 lb above field average, won last two"},
+    {"horse_id": "hrs_59429475", "horse": "Born Believing", "chance_pct": 4.0, "reason": "Best figure 96 is 10 lb below field average; trainer 0/9 last 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32306974492", "changes": [
+    {"horse_id": "hrs_29735363", "horse": "Porthill", "chance_pct": 12.0, "reason": "Returns from a 360-day break, aged 8"},
+    {"horse_id": "hrs_53539654", "horse": "Tamara Jane", "chance_pct": 7.5, "reason": "Consistent placed form 3-4-3 in bumpers, model 15.6%"}
+  ], "checks": []},
+  {"race_id": "rac_32306976429", "changes": [
+    {"horse_id": "hrs_37275427", "horse": "Blake", "chance_pct": 45.0, "reason": "Last-run figure 147 is 25 lb above field average; OR 139 tops the field"},
+    {"horse_id": "hrs_52896767", "horse": "Majolique", "chance_pct": 31.0, "reason": "220-day absence and held-up style in a race expected to be steadily run"},
+    {"horse_id": "hrs_53808846", "horse": "Ebony King", "chance_pct": 15.0, "reason": "Two falls in last five and trainer 0/8 last 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32306978366", "changes": [
+    {"horse_id": "hrs_57071763", "horse": "Dunleer Crystal", "chance_pct": 16.0, "reason": "Jumping mistakes in 2 of last 4, pulled up once, only 7th last time"},
+    {"horse_id": "hrs_63171717", "horse": "Mastertown Miss", "chance_pct": 8.0, "reason": "Pulled up last time with jumping mistakes in 3 of last 4 runs"}
+  ], "checks": []},
+  {"race_id": "rac_32307294097", "changes": [
+    {"horse_id": "hrs_49325955", "horse": "Welcome Aboard", "chance_pct": 12.0, "reason": "316-day break, 7th and 9th last two, 160 lb burden, model only 7.5%"},
+    {"horse_id": "hrs_17393180336", "horse": "Beeverstown Boy", "chance_pct": 10.0, "reason": "Best figure 98 is 15 lb above field average, placed last two"},
+    {"horse_id": "hrs_56961576", "horse": "Trixaboutmaisie", "chance_pct": 7.5, "reason": "Figures 6 lb below mark and jumping mistakes in 4 of last 4"},
+    {"horse_id": "hrs_49389228", "horse": "Gatehouse Boy", "chance_pct": 4.5, "reason": "First-time blinkers and may get an uncontested lead as lone front-runner"}
+  ], "checks": [
+    {"horse_id": "hrs_49325955", "horse": "Welcome Aboard", "verdict": "SKIP", "reason": "Returns from 316 days off, winless in last four with 7th and 9th last two, carries 160 lb"}
+  ]},
+  {"race_id": "rac_32306980303", "changes": [
+    {"horse_id": "hrs_61911556", "horse": "Westin Pimpernel", "chance_pct": 10.0, "reason": "Comment says hard to fancy; best figure 81 is 6 lb below field average"},
+    {"horse_id": "hrs_48853973", "horse": "The Ducks Walk", "chance_pct": 11.5, "reason": "Consistent recent figures 91 and 90, placed last two"},
+    {"horse_id": "hrs_31055444", "horse": "Cosmo Renfro", "chance_pct": 5.0, "reason": "327-day absence and three pulled-up efforts in last five"},
+    {"horse_id": "hrs_17389186689", "horse": "Burning Like Fire", "chance_pct": 5.5, "reason": "Best figure 100 is 13 lb above field average, ran 2nd and 4th recently"}
+  ], "checks": [
+    {"horse_id": "hrs_46483024", "horse": "Stay Hopeful", "verdict": "BET", "reason": "Form 3122, figures 5 lb above mark (well handicapped) and has won at the trip"}
+  ]}
+]}

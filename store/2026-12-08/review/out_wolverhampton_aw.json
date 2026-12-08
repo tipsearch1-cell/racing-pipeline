@@ -1,0 +1,82 @@
+{"meeting": "wolverhampton_aw", "races": [
+  {"race_id": "rac_32307296034", "changes": [
+    {"horse_id": "hrs_56406784", "horse": "A Lott of Kane", "chance_pct": 27.0, "reason": "Three wins in last six, 2nd LTO; best fig 59 and OR 60 top the field; model 29.1%."},
+    {"horse_id": "hrs_35025592", "horse": "The Caribbean", "chance_pct": 20.5, "reason": "Winless in six and hold-up style (course: hold-up horses win 0.7x share at 6f)."},
+    {"horse_id": "hrs_49144067", "horse": "Cosmic Clarets", "chance_pct": 14.5, "reason": "Winless in six, stiff 134lb per comment; model only 10.2%."},
+    {"horse_id": "hrs_36454222", "horse": "Act of Violence", "chance_pct": 9.0, "reason": "First-time cheekpieces/tongue tie and quick return after 14 days; likely leader."},
+    {"horse_id": "hrs_25745853", "horse": "Candy Warhol", "chance_pct": 4.2, "reason": "Best recent fig 40 is 12 lb below field average; figures 9 lb below mark."}
+  ], "checks": [
+    {"horse_id": "hrs_56406784", "horse": "A Lott of Kane", "verdict": "BET", "reason": "Best form and rating in the race; no specific negative beyond weight."}
+  ]},
+  {"race_id": "rac_32306918319", "changes": [
+    {"horse_id": "hrs_36527981", "horse": "Midnight Call", "chance_pct": 15.5, "reason": "Ninth last time out and recent figures 7 lb below current mark."},
+    {"horse_id": "hrs_19138861", "horse": "Punchbowl Flyer", "chance_pct": 11.0, "reason": "Recent figures 20 lb below mark, best fig 12 lb below field; model 8.5%."},
+    {"horse_id": "hrs_51273173", "horse": "Luna Beaux", "chance_pct": 10.5, "reason": "Maiden; best fig 4 lb below field and figures 7 lb below mark."},
+    {"horse_id": "hrs_50433537", "horse": "Mr Tony", "chance_pct": 11.0, "reason": "Best fig 55 is 6 lb above field average; model 18.6%."},
+    {"horse_id": "hrs_30967839", "horse": "Savannah Smiles", "chance_pct": 9.5, "reason": "Best recent fig 62 is 13 lb above field and looks well handicapped; trainer 0/8 tempers it."}
+  ], "checks": [
+    {"horse_id": "hrs_36527981", "horse": "Midnight Call", "verdict": "SKIP", "reason": "Ninth last time out, high in the weights on recent figures."}
+  ]},
+  {"race_id": "rac_32306920256", "changes": [
+    {"horse_id": "hrs_62169751", "horse": "Clueisinthetitle", "chance_pct": 3.6, "reason": "169-day break, faded last run, hold-up horse in a likely steady pace."}
+  ], "checks": []},
+  {"race_id": "rac_32306922193", "changes": [
+    {"horse_id": "hrs_17392412688", "horse": "Cornichon", "chance_pct": 34.0, "reason": "Best fig 70 is 8 lb below field and figures 6 lb below mark; model 30.6%."},
+    {"horse_id": "hrs_64847062", "horse": "Divine Whisper", "chance_pct": 19.5, "reason": "Best fig 84 and OR 87 top field, 2nd LTO; model 23.7%."},
+    {"horse_id": "hrs_62169079", "horse": "Jaijai", "chance_pct": 13.0, "reason": "75-day absence and 8th LTO; lone-leader pace only partial offset; model 7.9%."},
+    {"horse_id": "hrs_63034020", "horse": "Bill The Bull", "chance_pct": 9.0, "reason": "Recent figures 8 lb below current mark; last of 8 last time."},
+    {"horse_id": "hrs_64556184", "horse": "Anchiano", "chance_pct": 8.5, "reason": "Trainer 9/20 in last 14 days; model 14.4% despite 94-day break."}
+  ], "checks": []},
+  {"race_id": "rac_32306924130", "changes": [
+    {"horse_id": "hrs_63810859", "horse": "Printing Money", "chance_pct": 18.0, "reason": "132lb burden per comment; figures (66) below Palms Oasis; model 11.8%."},
+    {"horse_id": "hrs_64555589", "horse": "Artemis Star", "chance_pct": 11.0, "reason": "50-day absence, figures 10 lb below mark, faded last run."},
+    {"horse_id": "hrs_17389962681", "horse": "Javelot", "chance_pct": 10.0, "reason": "Returns after 84 days off following 5th LTO."},
+    {"horse_id": "hrs_64555449", "horse": "Diamond Blue Point", "chance_pct": 9.0, "reason": "Best fig 72 is 7 lb above field average; two placed runs."},
+    {"horse_id": "hrs_62169954", "horse": "First Mate", "chance_pct": 5.2, "reason": "118-day break; model 3.0%."},
+    {"horse_id": "hrs_65710883", "horse": "Laylaty", "chance_pct": 3.0, "reason": "Good recent finishing positions, model 11.6%; trainer 0/8 limits rise."}
+  ], "checks": [
+    {"horse_id": "hrs_17392761050", "horse": "Palms Oasis", "verdict": "BET", "reason": "Consistent figures 69-71, best in field; trainer 3/8; no negatives on card."}
+  ]},
+  {"race_id": "rac_32306926067", "changes": [
+    {"horse_id": "hrs_58033661", "horse": "Distillation", "chance_pct": 13.5, "reason": "Comment says form drifting (7th LTO); lone-leader pace partly offsets; model 7.1%."},
+    {"horse_id": "hrs_52772300", "horse": "Kinnalargy", "chance_pct": 13.5, "reason": "Best fig 76 is 17 lb above field; looks well handicapped by 6 lb."},
+    {"horse_id": "hrs_56843850", "horse": "Mo Anam Chara", "chance_pct": 11.0, "reason": "Best fig 73 is 14 lb above field average; model 12.9%."},
+    {"horse_id": "hrs_57845452", "horse": "Uncle Nader", "chance_pct": 3.3, "reason": "Returns from a 297-day break."}
+  ], "checks": [
+    {"horse_id": "hrs_65549820", "horse": "Ridger", "verdict": "BET", "reason": "Consistent placed form, best fig 66 above field; no specific negative."}
+  ]},
+  {"race_id": "rac_32306928004", "changes": [
+    {"horse_id": "hrs_42103726", "horse": "The Hare Rail", "chance_pct": 14.0, "reason": "Prominent racer suits expected steady pace; model 16.3%."},
+    {"horse_id": "hrs_41130082", "horse": "Studious", "chance_pct": 9.0, "reason": "Hold-up horse in a likely steady pace; model 5.0%."},
+    {"horse_id": "hrs_41325396", "horse": "Mr Nugget", "chance_pct": 10.5, "reason": "Hold-up style against expected steady pace."},
+    {"horse_id": "hrs_32061260", "horse": "Kitaro Kich", "chance_pct": 10.0, "reason": "Best fig 76 is 8 lb above field; model 17.3%; trainer 0/8 limits rise."},
+    {"horse_id": "hrs_35651518", "horse": "Paladin", "chance_pct": 6.5, "reason": "Trainer 0/12 in 14 days and poor recent finishing positions."},
+    {"horse_id": "hrs_35864437", "horse": "Newfangled", "chance_pct": 5.8, "reason": "Best fig 62 is 6 lb below field; poor recent finishes."},
+    {"horse_id": "hrs_35445459", "horse": "Phone Tag", "chance_pct": 9.0, "reason": "Trainer 0/12 in last 14 days."},
+    {"horse_id": "hrs_23962127", "horse": "Cosmos Raj", "chance_pct": 4.5, "reason": "Finished strongly last run (+2.4%), two recent seconds; model 10.1%."}
+  ], "checks": [
+    {"horse_id": "hrs_24065391", "horse": "Ernie's Valentine", "verdict": "BET", "reason": "Won last time with fig 66, looks well handicapped by 4 lb; pace concern only minor."}
+  ]},
+  {"race_id": "rac_32306929941", "changes": [
+    {"horse_id": "hrs_37659006", "horse": "Sports Coach", "chance_pct": 14.0, "reason": "53-day absence, 7th LTO, best fig 6 lb below field, trainer 0/16; model 5.4%."},
+    {"horse_id": "hrs_40745957", "horse": "Sir Yoshi", "chance_pct": 19.5, "reason": "Won LTO; best fig 88 is 13 lb above field; model 20.9%."},
+    {"horse_id": "hrs_39060497", "horse": "Ruby's Profit", "chance_pct": 10.0, "reason": "Figures 15 lb below mark, faded last run, 54 days off."},
+    {"horse_id": "hrs_17762514", "horse": "Alligator Alley", "chance_pct": 10.5, "reason": "Winless in six with poor recent finishing positions; aged 9."},
+    {"horse_id": "hrs_412693386", "horse": "Forager", "chance_pct": 10.5, "reason": "Best fig 84 is 9 lb above field average; model 15.8%."},
+    {"horse_id": "hrs_39192048", "horse": "Rosenpur", "chance_pct": 7.5, "reason": "Trainer 9/20 in last 14 days; best fig 80 above field."},
+    {"horse_id": "hrs_35796614", "horse": "Moe's Legacy", "chance_pct": 7.5, "reason": "Won LTO here with fig 81, well handicapped by 4 lb; model 12.5%."}
+  ], "checks": [
+    {"horse_id": "hrs_37659006", "horse": "Sports Coach", "verdict": "SKIP", "reason": "53 days off, 7th LTO, figures below field, trainer 0/16."}
+  ]},
+  {"race_id": "rac_32306931878", "changes": [
+    {"horse_id": "hrs_23264549", "horse": "It's A Love Thing", "chance_pct": 19.0, "reason": "Won two back, 2nd LTO finishing strongly; trainer 5/16; prominent suits pace."},
+    {"horse_id": "hrs_55454140", "horse": "Pulsar Star", "chance_pct": 10.0, "reason": "Form 668568 with no placings; model 7.5%."},
+    {"horse_id": "hrs_42615769", "horse": "The Dark Baron", "chance_pct": 9.0, "reason": "Hold-up horse in steady pace; inconsistency per comment."},
+    {"horse_id": "hrs_22327886", "horse": "Sea of Charm", "chance_pct": 8.0, "reason": "Won LTO 12 days ago; trainer 2/10 in 14 days."},
+    {"horse_id": "hrs_30344559", "horse": "Fiddlers Green", "chance_pct": 3.8, "reason": "Returns from a 244-day break."},
+    {"horse_id": "hrs_56746256", "horse": "Circle of Secrets", "chance_pct": 2.3, "reason": "OR 15 lb below field, faded badly last run, 64 days off; model 0.4%."},
+    {"horse_id": "hrs_53633118", "horse": "Late Claim", "chance_pct": 2.4, "reason": "Trainer 0/10, 71 days off, hold-up horse in steady pace."}
+  ], "checks": [
+    {"horse_id": "hrs_23264549", "horse": "It's A Love Thing", "verdict": "BET", "reason": "In-form course/trip winner with hot trainer; no specific negative."}
+  ]}
+]}
