@@ -1,0 +1,72 @@
+{"meeting": "kempton_aw", "races": [
+  {"race_id": "rac_32306993862", "changes": [
+    {"horse_id": "hrs_37932363", "horse": "Harlington", "chance_pct": 14.0, "reason": "Recent figures 12 lb below mark, 12/13 last time, held up in a likely slow pace"},
+    {"horse_id": "hrs_56094878", "horse": "Thisonesforyou", "chance_pct": 12.5, "reason": "Last-time winner and trainer 11/52 (21%) in the last 14 days"},
+    {"horse_id": "hrs_52236177", "horse": "Champion Lawman", "chance_pct": 10.5, "reason": "First-time cheekpieces, top-rated OR 69, prominent style suits slow pace"},
+    {"horse_id": "hrs_44721705", "horse": "Maywedance", "chance_pct": 4.3, "reason": "OR 9 lb below field average, held up in slow pace, 56 days off"},
+    {"horse_id": "hrs_43796655", "horse": "Masterofperfection", "chance_pct": 2.5, "reason": "Recent figures 17 lb below mark, held up in slow pace"},
+    {"horse_id": "hrs_36023456", "horse": "Letmebetheboss", "chance_pct": 2.8, "reason": "Poor recent positions, figures 6 lb below mark"},
+    {"horse_id": "hrs_45824492", "horse": "Boogie Inthejungle", "chance_pct": 2.6, "reason": "Best figure 11 lb below field average, figures 9 lb below mark"}
+  ], "checks": []},
+  {"race_id": "rac_32306995799", "changes": [
+    {"horse_id": "hrs_17394055413", "horse": "Future Role", "chance_pct": 23.0, "reason": "Only run a 5/7 with figure 44, 14 lb below field average"},
+    {"horse_id": "hrs_17392052853", "horse": "Henrik Ibsen", "chance_pct": 19.0, "reason": "First-time cheekpieces, prominent style suits slow pace, figure 6 lb above average"},
+    {"horse_id": "hrs_17393792577", "horse": "Manitoba", "chance_pct": 20.5, "reason": "Best figure 83, 25 lb above field average"},
+    {"horse_id": "hrs_17392995725", "horse": "Political Resident", "chance_pct": 17.5, "reason": "Held up; steady gallop expected makes it hard to close"},
+    {"horse_id": "hrs_17394058542", "horse": "Killhope Law", "chance_pct": 2.0, "reason": "Last of 7 on debut, figure 18 lb below field average"}
+  ], "checks": [
+    {"horse_id": "hrs_17394055413", "horse": "Future Role", "verdict": "SKIP", "reason": "Only form figure 44 is 14 lb below field average; price rests on trainer form alone"}
+  ]},
+  {"race_id": "rac_32306997736", "changes": [
+    {"horse_id": "hrs_52451777", "horse": "Superstorm", "chance_pct": 23.0, "reason": "Won last time with figure 67, 16 lb above current mark; trainer 2/2 in 14 days"},
+    {"horse_id": "hrs_35596540", "horse": "Mbappe", "chance_pct": 14.5, "reason": "Winless in six, recent figures 7 lb below mark"},
+    {"horse_id": "hrs_29906261", "horse": "Double Time", "chance_pct": 9.0, "reason": "Two eighths most recently, aged 8, trainer 0/6"},
+    {"horse_id": "hrs_37367946", "horse": "Mooretown Lad", "chance_pct": 10.0, "reason": "Recent figures 7 lb above mark, placed in last two"},
+    {"horse_id": "hrs_35729799", "horse": "Whiteley Way", "chance_pct": 7.5, "reason": "Best figure 55, 5 lb above field, good recent positions"},
+    {"horse_id": "hrs_61943378", "horse": "Haltonwood", "chance_pct": 4.5, "reason": "Faded last time (-3.1% finishing speed), poor recent positions"},
+    {"horse_id": "hrs_43604295", "horse": "Launceston", "chance_pct": 2.8, "reason": "Recent figures 19 lb below mark, unplaced last time"},
+    {"horse_id": "hrs_46634784", "horse": "Amber Honey", "chance_pct": 2.2, "reason": "Ninth in last two, figures 8 lb below mark"}
+  ], "checks": [
+    {"horse_id": "hrs_52451777", "horse": "Superstorm", "verdict": "BET", "reason": "Last-time winner, figure 16 lb above mark, trainer 2/2; no specific doubt on card"}
+  ]},
+  {"race_id": "rac_32307348333", "changes": [
+    {"horse_id": "hrs_17392812157", "horse": "Quorum", "chance_pct": 26.0, "reason": "Figure 49 is 9 lb above field average, trainer 4/16 in 14 days"},
+    {"horse_id": "hrs_17393240830", "horse": "Noble Archer", "chance_pct": 9.5, "reason": "Best figure 61, 21 lb above field average"},
+    {"horse_id": "hrs_17394625934", "horse": "Dancing Gold", "chance_pct": 5.3, "reason": "Debut figure 52, 12 lb above field average"}
+  ], "checks": []},
+  {"race_id": "rac_32306999673", "changes": [
+    {"horse_id": "hrs_17390587438", "horse": "Saturn Star", "chance_pct": 3.8, "reason": "Returns from 97-day break, faded on only run"}
+  ], "checks": []},
+  {"race_id": "rac_32307001610", "changes": [
+    {"horse_id": "hrs_35714455", "horse": "Ebt's Guard", "chance_pct": 7.5, "reason": "Best figure 107, 10 lb above field average, consistent"},
+    {"horse_id": "hrs_44785902", "horse": "Seacruiser", "chance_pct": 3.8, "reason": "Held up; steady gallop expected makes it hard to close"},
+    {"horse_id": "hrs_17393496365", "horse": "Beaujon", "chance_pct": 2.6, "reason": "Best figure 30 lb below field average, held up in slow pace"}
+  ], "checks": []},
+  {"race_id": "rac_32307003547", "changes": [
+    {"horse_id": "hrs_59186232", "horse": "Level Look", "chance_pct": 13.0, "reason": "Lone habitual leader, may get uncontested lead; figures 6 lb above mark"},
+    {"horse_id": "hrs_36664992", "horse": "Align The Stars", "chance_pct": 5.0, "reason": "Two unplaced runs, 60 days off, 134 lb"},
+    {"horse_id": "hrs_35729785", "horse": "Hot Fuss", "chance_pct": 7.5, "reason": "Best figure 101, 6 lb above mark, third in course trial"},
+    {"horse_id": "hrs_29721937", "horse": "Real Dream", "chance_pct": 4.3, "reason": "Latest figure 97, 6 lb above mark"},
+    {"horse_id": "hrs_28013265", "horse": "Roaring Legend", "chance_pct": 1.3, "reason": "Recent figures 25 lb below mark, 138 lb"},
+    {"horse_id": "hrs_40132820", "horse": "Environment Amigo", "chance_pct": 1.8, "reason": "Figures 6 lb below mark, OR 12 lb below field average"}
+  ], "checks": [
+    {"horse_id": "hrs_59742158", "horse": "Guildmaster", "verdict": "BET", "reason": "Best figure 107, 18 lb above field and 7 lb above mark, trainer in form"}
+  ]},
+  {"race_id": "rac_32307005484", "changes": [
+    {"horse_id": "hrs_23566452", "horse": "Brazen Idol", "chance_pct": 7.2, "reason": "Recent figures 7 lb below mark, 50 days off"},
+    {"horse_id": "hrs_39962748", "horse": "Thecoffeepoddotco", "chance_pct": 4.8, "reason": "Returns from 224-day break"},
+    {"horse_id": "hrs_48886313", "horse": "Marianne Mozart", "chance_pct": 4.5, "reason": "C&D win two back with figure 68, trainer 1/5"},
+    {"horse_id": "hrs_49143696", "horse": "Nzuri", "chance_pct": 2.0, "reason": "Last of 11 last time, figures 35 lb below mark"},
+    {"horse_id": "hrs_55666009", "horse": "Jackabi", "chance_pct": 1.8, "reason": "Poor recent positions, figures 11 lb below mark, trainer 0/11"}
+  ], "checks": []},
+  {"race_id": "rac_32307007421", "changes": [
+    {"horse_id": "hrs_45568460", "horse": "My Boy Harry", "chance_pct": 17.0, "reason": "Held up in a likely slow pace, winless in six"},
+    {"horse_id": "hrs_39960977", "horse": "Middleton View", "chance_pct": 18.0, "reason": "Best figure 70, 13 lb above mark; prominent style suits slow pace"},
+    {"horse_id": "hrs_36207563", "horse": "Midnight's Dream", "chance_pct": 13.5, "reason": "Figures 8 lb above mark, best figure 12 lb above field"},
+    {"horse_id": "hrs_39961782", "horse": "Up The Anti", "chance_pct": 3.6, "reason": "Three straight seconds, figures 7 lb above mark"},
+    {"horse_id": "hrs_53777150", "horse": "Hello Humphrey", "chance_pct": 2.8, "reason": "Last of 13 last time, figures 22 lb below mark, trainer 0/10"},
+    {"horse_id": "hrs_31966298", "horse": "Ararat", "chance_pct": 2.3, "reason": "Winless in six, figures 9 lb below mark"}
+  ], "checks": [
+    {"horse_id": "hrs_45568460", "horse": "My Boy Harry", "verdict": "SKIP", "reason": "Hold-up horse in a slow-pace race, winless in six; model only 4.6%"}
+  ]}
+]}

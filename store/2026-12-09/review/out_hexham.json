@@ -1,0 +1,65 @@
+{"meeting": "hexham", "races": [
+  {"race_id": "rac_32306982240", "changes": [
+    {"horse_id": "hrs_59025540", "horse": "Popton Point", "chance_pct": 39.0, "reason": "Trainer 9/24 last 14 days, best recent figure 100 (5 lb above field), prominent style suits slow pace"},
+    {"horse_id": "hrs_62170885", "horse": "Lady Walk On Bye", "chance_pct": 22.0, "reason": "Returns from 281-day break and held up in a race expected to be steadily run"},
+    {"horse_id": "hrs_40352508", "horse": "Myfriendcooper", "chance_pct": 13.0, "reason": "259-day break, first run over hurdles and held-up style against slow pace"},
+    {"horse_id": "hrs_60343325", "horse": "Doubleosue", "chance_pct": 5.5, "reason": "Prominent racer in slow-pace race, finished strongly last time, model 16.7%"}
+  ], "checks": []},
+  {"race_id": "rac_32306984177", "changes": [
+    {"horse_id": "hrs_17395264250", "horse": "Supreme Force", "chance_pct": 28.5, "reason": "Best figure 108 (6 lb above field) and trainer 5/10 last 14 days"},
+    {"horse_id": "hrs_39148137", "horse": "Lost Frequencies", "chance_pct": 18.5, "reason": "Returns from 242-day break and faded (-3.0%) last time"},
+    {"horse_id": "hrs_34665288", "horse": "Aughafatten", "chance_pct": 8.0, "reason": "Returns from a 514-day break, aged 8"},
+    {"horse_id": "hrs_60090191", "horse": "Get On Son", "chance_pct": 6.5, "reason": "Best recent figure 107, 5 lb above field average"}
+  ], "checks": [
+    {"horse_id": "hrs_17395264250", "horse": "Supreme Force", "verdict": "BET", "reason": "Top figure in field (108) and in-form yard 5/10; no specific negative on the card"}
+  ]},
+  {"race_id": "rac_32306986114", "changes": [
+    {"horse_id": "hrs_53147948", "horse": "De Deli Counter", "chance_pct": 21.0, "reason": "Rising figures 90-98-102, won last two, best figure 9 lb above field"},
+    {"horse_id": "hrs_58596699", "horse": "Takeyoutotheisland", "chance_pct": 18.0, "reason": "Best figure 84 is 9 lb below field average"},
+    {"horse_id": "hrs_39431574", "horse": "Pike Road", "chance_pct": 11.0, "reason": "Form 277850, well beaten in last three and faded last time"},
+    {"horse_id": "hrs_34759935", "horse": "Poetry Man", "chance_pct": 6.0, "reason": "Comment: hard to fancy, winless in five; figure 6 lb below field"}
+  ], "checks": [
+    {"horse_id": "hrs_50402429", "horse": "Ratemenow", "verdict": "BET", "reason": "Won last time over C&D, best figure 100 (7 lb above field), model 28.5% supports"}
+  ]},
+  {"race_id": "rac_32306988051", "changes": [
+    {"horse_id": "hrs_52495709", "horse": "Party In The Park", "chance_pct": 20.0, "reason": "Comment notes well held in runs before last; model only 8.0%"},
+    {"horse_id": "hrs_24616606", "horse": "Halpha Soleil", "chance_pct": 13.5, "reason": "Won last time with figure 105 (7 lb above field), finished strongly"},
+    {"horse_id": "hrs_28824551", "horse": "Flash du Pistolet", "chance_pct": 9.0, "reason": "Trainer 0 wins from 8 runs last 14 days"},
+    {"horse_id": "hrs_33359991", "horse": "Heeztheboy", "chance_pct": 6.5, "reason": "262-day break, faded last time, trainer 0/9, PU in last three"},
+    {"horse_id": "hrs_28916811", "horse": "Celestial Fashion", "chance_pct": 7.0, "reason": "Best figure 113 (15 lb above field), looks well handicapped"},
+    {"horse_id": "hrs_28797293", "horse": "Chapel Green", "chance_pct": 3.0, "reason": "199-day break, faded -6.1%, jumping mistakes noted"},
+    {"horse_id": "hrs_27578929", "horse": "Cowboy Cooper", "chance_pct": 2.6, "reason": "Best figure 78 is 20 lb below field; 9 lb below own mark"}
+  ], "checks": [
+    {"horse_id": "hrs_50188397", "horse": "Drop Kick", "verdict": "BET", "reason": "Second on chase debut (fig 98), finished strongly, 10 lb better off with C&D winner Halpha Soleil; no specific negative"}
+  ]},
+  {"race_id": "rac_32306989988", "changes": [
+    {"horse_id": "hrs_38433437", "horse": "King of Cong", "chance_pct": 19.0, "reason": "Pulled up in 3 of last 4; best figure 80 is 7 lb below field average"},
+    {"horse_id": "hrs_58099321", "horse": "Diaduit Buachaill", "chance_pct": 12.0, "reason": "First run over fences, 6 lb high in weights, held up into slow pace"},
+    {"horse_id": "hrs_29409814", "horse": "Disco Annie", "chance_pct": 12.0, "reason": "Comment: form has tailed off, 7th and 6th in last two"},
+    {"horse_id": "hrs_25867289", "horse": "Got Grey", "chance_pct": 4.0, "reason": "Recent figures 11 lb below mark, poor recent positions"},
+    {"horse_id": "hrs_38580598", "horse": "Leech", "chance_pct": 4.5, "reason": "Comment: winless, yard 1/29; best figure 9 lb below field"},
+    {"horse_id": "hrs_21100422", "horse": "Chumlee", "chance_pct": 1.6, "reason": "204-day break, aged 11, held up into slow pace"}
+  ], "checks": [
+    {"horse_id": "hrs_38433437", "horse": "King of Cong", "verdict": "SKIP", "reason": "Pulled up in 3 of last 4 jumps runs and best figure 7 lb below field average"}
+  ]},
+  {"race_id": "rac_32307346396", "changes": [
+    {"horse_id": "hrs_44295426", "horse": "King Berry", "chance_pct": 22.0, "reason": "Trainer 0/11 last 14 days and recent figures 6 lb below current mark"},
+    {"horse_id": "hrs_40225178", "horse": "The Brave Guy", "chance_pct": 26.0, "reason": "Best figure 95 (10 lb above field), trainer 9/24 last 14 days"},
+    {"horse_id": "hrs_32568389", "horse": "Yorkshire Man Sam", "chance_pct": 8.0, "reason": "279-day break, held up into slow pace, model 4.7%"},
+    {"horse_id": "hrs_18504409", "horse": "Secret Secret", "chance_pct": 5.0, "reason": "Recent figures 6 lb below mark, winless in six"},
+    {"horse_id": "hrs_34166573", "horse": "Raceview Road", "chance_pct": 3.5, "reason": "Pulled up in last two runs"},
+    {"horse_id": "hrs_28838222", "horse": "Pure Sirloin", "chance_pct": 3.2, "reason": "Recent figures 13 lb below mark, faded last time"},
+    {"horse_id": "hrs_23274181", "horse": "Shoeshine Boy", "chance_pct": 3.0, "reason": "Form 35-P0P, pulled up in 2 of last 5"}
+  ], "checks": [
+    {"horse_id": "hrs_44295426", "verdict": "SKIP", "horse": "King Berry", "reason": "Yard 0/11 last 14 days and figures 6 lb below his mark; The Brave Guy has the better figure"}
+  ]},
+  {"race_id": "rac_32306991925", "changes": [
+    {"horse_id": "hrs_50433208", "horse": "Je Mr Dawson", "chance_pct": 29.5, "reason": "Best hurdle figure 94 (14 lb above field), trainer 3/11, finished strongly"},
+    {"horse_id": "hrs_25427598", "horse": "Masterminding", "chance_pct": 16.0, "reason": "Figures 81-83 well below top-rated; inconsistent per comment"},
+    {"horse_id": "hrs_23558521", "horse": "Lewa House", "chance_pct": 4.5, "reason": "Best figure 65 is 16 lb below field average"},
+    {"horse_id": "hrs_24277225", "horse": "Maura Jeanne", "chance_pct": 4.5, "reason": "Ninth last time out, 39 days off"},
+    {"horse_id": "hrs_52641449", "horse": "Strathcatcha", "chance_pct": 1.6, "reason": "Best figure 62 is 18 lb below field, faded last time"}
+  ], "checks": [
+    {"horse_id": "hrs_50433208", "horse": "Je Mr Dawson", "verdict": "BET", "reason": "Top hurdle figure in field, in-form yard, finished strongly last time; no specific negative"}
+  ]}
+]}

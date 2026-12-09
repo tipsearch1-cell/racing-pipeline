@@ -1,0 +1,9 @@
+day,off_uk,course,race_id,horse,horse_id,best_price,median,bookmaker,price,also_ok_at,bet_id,bet_type,n_lines,stake_per_line,total_stake
+2026-12-09,5:30,Kempton (AW),rac_32306997736,Superstorm,hrs_52451777,4.0,4.0,Bet Victor,4.0,Betfred 4,2026-12-09-Bet Victor-single,Single only (no partner leg),1,0.5,0.5
+2026-12-09,1:54,Lingfield (AW),rac_32307028728,Barry The Worm,hrs_53081427,4.0,3.75,William Hill,4.0,Betfred 4,2026-12-09-William Hill-1,Lucky 15,15,0.5,7.5
+2026-12-09,2:24,Lingfield (AW),rac_32307030665,Nuevo Slovo,hrs_51273187,3.25,3.25,William Hill,3.25,Betfred 3.25,2026-12-09-William Hill-1,Lucky 15,15,0.5,7.5
+2026-12-09,2:54,Lingfield (AW),rac_32307032602,Hucklesbrook,hrs_41503966,4.5,4.5,William Hill,4.5,,2026-12-09-William Hill-1,Lucky 15,15,0.5,7.5
+2026-12-09,3:35,Dundalk (AW),rac_32307344459,Montevetro,hrs_54494314,3.75,3.75,William Hill,3.75,Betfred 3.75,2026-12-09-William Hill-1,Lucky 15,15,0.5,7.5
+2026-12-09,4:10,Dundalk (AW),rac_32306957059,Robot Rock,hrs_53269181,3.25,3.0,William Hill,3.25,"Bet Victor 3, Betfred 3",2026-12-09-William Hill-2,Trixie (3 doubles + treble),4,0.5,2.0
+2026-12-09,5:45,Dundalk (AW),rac_32306962870,Professor Finnegan,hrs_17392595213,3.5,3.5,William Hill,3.5,Betfred 3.5,2026-12-09-William Hill-2,Trixie (3 doubles + treble),4,0.5,2.0
+2026-12-09,7:30,Kempton (AW),rac_32307003547,Guildmaster,hrs_59742158,3.75,3.5,William Hill,3.75,"Bet Victor 3.5, Betfred 3.5",2026-12-09-William Hill-2,Trixie (3 doubles + treble),4,0.5,2.0

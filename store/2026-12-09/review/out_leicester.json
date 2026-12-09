@@ -1,0 +1,54 @@
+{"meeting": "leicester", "races": [
+  {"race_id": "rac_32307009358",
+   "changes": [
+     {"horse_id": "hrs_22626219", "horse": "Berry Edge", "chance_pct": 23.0, "reason": "Fourth last time, best recent fig 93 is 8 lb below field average, and 156 lb off OR 97 per comment."},
+     {"horse_id": "hrs_36696331", "horse": "Caelan", "chance_pct": 25.5, "reason": "Recent figs 109/105/101 are above OR 105 (well handicapped); jumping errors stop a bigger raise."}
+   ],
+   "checks": [
+     {"horse_id": "hrs_32443579", "horse": "Gordon Grey", "verdict": "BET", "reason": "Lone habitual leader likely to get an easy lead; last hurdle run 2nd with fig 100 matching OR. Cold yard (4/39) noted but not enough to doubt."}
+   ]},
+  {"race_id": "rac_32307011295",
+   "changes": [
+     {"horse_id": "hrs_41263663", "horse": "Theory of Tides", "chance_pct": 11.0, "reason": "Hurdles debut, held-up type in a slow tactical race, last two Flat runs 9/9 and 11/11."},
+     {"horse_id": "hrs_17394132595", "horse": "Milord d'Anjou", "chance_pct": 11.0, "reason": "Held up in a steady-pace race; only form is 7/10 in a bumper with fig 98, well below the favourite's 112."}
+   ],
+   "checks": [
+     {"horse_id": "hrs_34665232", "horse": "Teeshan", "verdict": "BET", "reason": "Fig 112 is best in field, hot yard (24/96); only lightly raced, no specific negative."}
+   ]},
+  {"race_id": "rac_32307013232",
+   "changes": [
+     {"horse_id": "hrs_53147920", "horse": "Taranis Dubh", "chance_pct": 44.0, "reason": "Won last two incl. over 20f, fig 109 above field average, trainer 11/52; model 51.2%."},
+     {"horse_id": "hrs_64388688", "horse": "Nate of Spades", "chance_pct": 31.0, "reason": "Unbeaten, fig 117 is 14 lb above field average, finished strongly last time, trainer 5/10 in 14 days."},
+     {"horse_id": "hrs_52709083", "horse": "Fortis Et Liber", "chance_pct": 23.0, "reason": "Recent figs 104/102 trail the top two, back after only 6 days and up from 2m trips; fell/unseated in last five."}
+   ],
+   "checks": [
+     {"horse_id": "hrs_53147920", "horse": "Taranis Dubh", "verdict": "BET", "reason": "Consistent winner with trip proven and in-form yard; no specific reason to doubt."}
+   ]},
+  {"race_id": "rac_32307015169",
+   "changes": [
+     {"horse_id": "hrs_31259193", "horse": "Nobody Told Me", "chance_pct": 58.0, "reason": "Comment flags quick return after 3 days under 165 lb; jumping mistakes in 3 of last 5; model only 23.3%."},
+     {"horse_id": "hrs_59186288", "horse": "Elusive Pb", "chance_pct": 15.0, "reason": "Comment: 107 rating vs OR 97 sets him apart; best fig 100 is 10 lb above field average."},
+     {"horse_id": "hrs_41410593", "horse": "Walk The Plank", "chance_pct": 7.0, "reason": "First run over hurdles, jumping mistakes in 3 of last 5, OR 72 is 14 lb below field average."},
+     {"horse_id": "hrs_34678490", "horse": "Bossofthebus", "chance_pct": 3.5, "reason": "292-day absence, cold yard 1/29, faded last run."}
+   ],
+   "checks": [
+     {"horse_id": "hrs_31259193", "verdict": "SKIP", "horse": "Nobody Told Me", "reason": "Card flags a 3-day turnaround with 165 lb plus repeated jumping errors; chance lowered."}
+   ]},
+  {"race_id": "rac_32307017106",
+   "changes": [
+     {"horse_id": "hrs_58993228", "horse": "Lady Boujee", "chance_pct": 28.0, "reason": "Form 65-686 (poor recent finishes), held-up type in a slow-pace race, carries 13 lb more than average."},
+     {"horse_id": "hrs_52418037", "horse": "Ritaan", "chance_pct": 12.5, "reason": "Held up in a steady-pace race; best recent fig 72 below field average, OR 7 lb below."},
+     {"horse_id": "hrs_37096262", "horse": "Polkaface", "chance_pct": 13.5, "reason": "Prominent racer in a slow tactical race; fig 83 is 6 lb above field average."},
+     {"horse_id": "hrs_57504349", "horse": "Footage Detectives", "chance_pct": 7.5, "reason": "Pulled up last time out and winless in last five, per comment."}
+   ],
+   "checks": [
+     {"horse_id": "hrs_58993228", "horse": "Lady Boujee", "verdict": "SKIP", "reason": "Poor recent finishing positions and hold-up style against a likely slow pace; chance lowered."}
+   ]},
+  {"race_id": "rac_32307019043",
+   "changes": [
+     {"horse_id": "hrs_61910639", "horse": "Mojito Lido", "chance_pct": 27.0, "reason": "Comment: 283-day absence raises fitness doubts, and he carries 163 lb, 7 lb more than the rest."}
+   ],
+   "checks": [
+     {"horse_id": "hrs_17393009284", "horse": "Mon Missel", "verdict": "BET", "reason": "Second last time with fig 110 and finished strongly, trainer 5/21; no specific negative."}
+   ]}
+]}

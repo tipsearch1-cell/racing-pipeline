@@ -1,0 +1,37 @@
+{
+ "lingfield_aw": {
+  "course": "Lingfield (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-09/review/in_lingfield_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-09/review/out_lingfield_aw.json",
+  "races": 8,
+  "checks": 6
+ },
+ "hexham": {
+  "course": "Hexham",
+  "in": "/home/claude/racing-pipeline/store/2026-12-09/review/in_hexham.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-09/review/out_hexham.json",
+  "races": 7,
+  "checks": 6
+ },
+ "leicester": {
+  "course": "Leicester",
+  "in": "/home/claude/racing-pipeline/store/2026-12-09/review/in_leicester.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-09/review/out_leicester.json",
+  "races": 6,
+  "checks": 0
+ },
+ "dundalk_aw": {
+  "course": "Dundalk (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-09/review/in_dundalk_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-09/review/out_dundalk_aw.json",
+  "races": 8,
+  "checks": 5
+ },
+ "kempton_aw": {
+  "course": "Kempton (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-09/review/in_kempton_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-09/review/out_kempton_aw.json",
+  "races": 9,
+  "checks": 4
+ }
+}

@@ -1,0 +1,59 @@
+{"meeting": "lingfield_aw", "races": [
+  {"race_id": "rac_32307020980", "changes": [
+    {"horse_id": "hrs_17393789448", "horse": "Force Field", "chance_pct": 9.5, "reason": "Best recent fig 56 (9 lb above field) and prominent style suits the slow, tactical pace"},
+    {"horse_id": "hrs_17393586063", "horse": "Deshaies", "chance_pct": 3.5, "reason": "Best recent fig 60, 13 lb above field average"},
+    {"horse_id": "hrs_17389269086", "horse": "Nia Miss", "chance_pct": 1.1, "reason": "Fig 34 is 13 lb below field; held up into a steady pace, hold-up horses 0.7x at 7f here"},
+    {"horse_id": "hrs_65916816", "horse": "My Boy Ronnie", "chance_pct": 2.2, "reason": "Held up into a steady gallop; hold-up horses win 0.7x their share at 7f here"}
+  ], "checks": []},
+  {"race_id": "rac_32307022917", "changes": [
+    {"horse_id": "hrs_63810866", "horse": "Public Affection", "chance_pct": 28.0, "reason": "Fig 68 (22 lb above field) when 2nd last time, finished strongly, first-time blinkers, prominent in slow pace"},
+    {"horse_id": "hrs_17392615030", "horse": "Persian Coast", "chance_pct": 23.0, "reason": "Best recent fig 74, 28 lb above field average; prominent style suits pace"},
+    {"horse_id": "hrs_17395027489", "horse": "The Dark Prince", "chance_pct": 4.0, "reason": "Held up into a steady gallop; fig 47 only"}
+  ], "checks": [
+    {"horse_id": "hrs_63810866", "horse": "Public Affection", "verdict": "BET", "reason": "Improving form (642), fig 68 well clear of field, finished strongly, first-time blinkers; no specific negative"}
+  ]},
+  {"race_id": "rac_32307024854", "changes": [
+    {"horse_id": "hrs_25825541", "horse": "Eighty Eight", "chance_pct": 33.0, "reason": "Recent figs 6 lb above mark, best fig 63 (13 lb above field), consistent form 339213, prominent in slow pace"},
+    {"horse_id": "hrs_58844023", "horse": "Perzaaneh", "chance_pct": 3.8, "reason": "Form 6876 with no win, held up into a steady pace"},
+    {"horse_id": "hrs_40859595", "horse": "Opal Rose", "chance_pct": 2.8, "reason": "Figs 9 lb below mark, best fig 13 lb below field, held up; comment says hard to fancy"},
+    {"horse_id": "hrs_45855257", "horse": "Beachborough Girl", "chance_pct": 2.3, "reason": "Figs 10 lb below mark, top weight 135lb, held up into slow pace"},
+    {"horse_id": "hrs_54027176", "horse": "Katalyst", "chance_pct": 1.1, "reason": "Figs declining to 19 last time, 7 lb below mark, faded last run"}
+  ], "checks": []},
+  {"race_id": "rac_32307026791", "changes": [
+    {"horse_id": "hrs_37446850", "horse": "Calshot Spit", "chance_pct": 27.0, "reason": "Best fig 62 (11 lb above field), top OR, prominent racers win 1.3x at 16f here"},
+    {"horse_id": "hrs_20471976", "horse": "Beggarman", "chance_pct": 10.5, "reason": "Poor recent finishes (877), aged 9, held up into a steady pace"},
+    {"horse_id": "hrs_41845643", "horse": "Everest", "chance_pct": 12.0, "reason": "Trainer 7/34 (21%) last 14 days; 2nd last time"}
+  ], "checks": [
+    {"horse_id": "hrs_52709706", "horse": "Notable Charm", "verdict": "BET", "reason": "Won last time over 16f at Lingfield AW, finished strongly, proven at the trip; no specific negative"}
+  ]},
+  {"race_id": "rac_32307028728", "changes": [
+    {"horse_id": "hrs_54712280", "horse": "Tie Fighter", "chance_pct": 17.0, "reason": "Fig 68 last time, 20 lb above field and 10 lb above current mark"},
+    {"horse_id": "hrs_54059635", "horse": "Davorge Nation", "chance_pct": 3.5, "reason": "Figs 20 lb below mark, faded when 9th last time"},
+    {"horse_id": "hrs_55794977", "horse": "Pimentel", "chance_pct": 7.5, "reason": "Held up into a steady pace; hold-up horses 0.7x at 7f here"}
+  ], "checks": [
+    {"horse_id": "hrs_53081427", "horse": "Barry The Worm", "verdict": "BET", "reason": "Consistent figs of 57 (9 lb above field), placed in last three, finished strongly; no specific negative"}
+  ]},
+  {"race_id": "rac_32307030665", "changes": [
+    {"horse_id": "hrs_32210241", "horse": "Diamond Dreamer", "chance_pct": 19.0, "reason": "Recent figs 10 lb above current mark (well handicapped)"},
+    {"horse_id": "hrs_41152937", "horse": "Jm Jhingree", "chance_pct": 5.5, "reason": "Returns from 114 days after a 9th, faded last run"},
+    {"horse_id": "hrs_53960284", "horse": "Everydaysasaturday", "chance_pct": 5.0, "reason": "Best fig 10 lb below field, 44 days off; comment says hard to fancy"}
+  ], "checks": [
+    {"horse_id": "hrs_51273187", "horse": "Nuevo Slovo", "verdict": "BET", "reason": "Won C&D last time (fig 67), finished strongly, still 5 lb well handicapped; only negative is patchy earlier form"}
+  ]},
+  {"race_id": "rac_32307032602", "changes": [
+    {"horse_id": "hrs_20260646", "horse": "Intervention", "chance_pct": 18.5, "reason": "Won last time, figs 8 lb above mark, trainer 7/28 last 14 days, 11 lb less than average"},
+    {"horse_id": "hrs_49144088", "horse": "Kolkata Knight", "chance_pct": 10.5, "reason": "105-day absence and winless in last six"},
+    {"horse_id": "hrs_40225717", "horse": "Brosay", "chance_pct": 8.5, "reason": "Figs 6 lb below mark, trainer 0/8 last 14 days"},
+    {"horse_id": "hrs_47313693", "horse": "Tenbob Tommy", "chance_pct": 9.5, "reason": "77-day break and declining form (7th, 6th)"}
+  ], "checks": [
+    {"horse_id": "hrs_41503966", "horse": "Hucklesbrook", "verdict": "BET", "reason": "Fig 83 (best in field) when 3rd over C&D last time, top OR, first-time cheekpieces; no specific negative"}
+  ]},
+  {"race_id": "rac_32307034539", "changes": [
+    {"horse_id": "hrs_57315874", "horse": "Druids Glen", "chance_pct": 14.0, "reason": "230-day absence, only one run in data, comment says hard to fancy"},
+    {"horse_id": "hrs_34471017", "horse": "Metallo", "chance_pct": 14.0, "reason": "Placed last two at 10f AW with figs of 74, 9 lb above field"},
+    {"horse_id": "hrs_57103438", "horse": "Moonlight Warrior", "chance_pct": 2.5, "reason": "Figs 16 lb below mark, faded last run, form 00"},
+    {"horse_id": "hrs_24854599", "horse": "Marsh Benham", "chance_pct": 1.3, "reason": "Ninth in each of last three, trainer 0/9, figs 7 lb below mark"}
+  ], "checks": [
+    {"horse_id": "hrs_57315874", "horse": "Druids Glen", "verdict": "SKIP", "reason": "Returns from 230 days with one run in data; comment says hard to fancy"}
+  ]}
+]}
