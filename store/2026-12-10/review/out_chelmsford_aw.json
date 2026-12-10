@@ -1,0 +1,75 @@
+{"meeting": "chelmsford_aw", "races": [
+  {"race_id": "rac_32307086838", "changes": [
+    {"horse_id": "hrs_46233852", "horse": "Golden Garden", "chance_pct": 15.5, "reason": "Returns from 58 days off, winless in last five and carries 6 lb more than average, partly offset by lone-lead pace"},
+    {"horse_id": "hrs_24311434", "horse": "Ocean Heights", "chance_pct": 19.0, "reason": "Best recent Flat figure 55 is 5 lb below field average, aged 9"},
+    {"horse_id": "hrs_41813933", "horse": "Glitter Code", "chance_pct": 14.0, "reason": "Last-run figure 60 is above Ocean Heights/Flamingo Rose levels; form model 18.9% well above market"},
+    {"horse_id": "hrs_22634024", "horse": "Flamingo Rose", "chance_pct": 18.0, "reason": "First-time tongue strap/cheekpieces and finished strongly last time (+2.1%); has run over trip and going"}
+  ], "checks": [
+    {"horse_id": "hrs_17392137336", "horse": "Raider", "verdict": "BET", "reason": "Best recent figure 64 (4 lb above field) when third over C&D-type 10f last time, finished strongly, first-time cheekpieces"}
+  ]},
+  {"race_id": "rac_32307088775", "changes": [
+    {"horse_id": "hrs_60819514", "horse": "Seathegulls", "chance_pct": 20.0, "reason": "Beaten by Lilywhite Hart (2nd, fig 70 vs 65) at Lingfield 24 Nov and meets her on near-identical terms; carries 9 lb more than average"},
+    {"horse_id": "hrs_65938600", "horse": "Lilywhite Hart", "chance_pct": 19.0, "reason": "Beat Seathegulls last time with field-best-but-one figure 70, 5 lb above her mark"},
+    {"horse_id": "hrs_64968029", "horse": "Pride's Queen", "chance_pct": 11.0, "reason": "Trainer 6/13 in 14 days, first-time cheekpieces, figures 8 lb above mark"},
+    {"horse_id": "hrs_17391532396", "horse": "Get On That Baby", "chance_pct": 8.5, "reason": "Hold-up style should suit strong contested pace; figures 5 lb above mark"},
+    {"horse_id": "hrs_66198888", "horse": "Hemustbeanangel", "chance_pct": 8.0, "reason": "Poor recent finishing positions, seventh last time with fig 56"},
+    {"horse_id": "hrs_60819346", "horse": "Dancingonthestars", "chance_pct": 2.3, "reason": "Best recent figure 30 is 23 lb below field average"},
+    {"horse_id": "hrs_17391091207", "horse": "Adelaides Turn", "chance_pct": 1.6, "reason": "Best figure 24, 29 lb below field average; trainer 0/8"},
+    {"horse_id": "hrs_64555547", "horse": "Steamy Wonder", "chance_pct": 1.0, "reason": "93-day break, faded last time, will be taken on for the lead"}
+  ], "checks": [
+    {"horse_id": "hrs_60819514", "horse": "Seathegulls", "verdict": "SKIP", "reason": "Finished behind Lilywhite Hart last time on similar terms and carries 9 lb more than average"}
+  ]},
+  {"race_id": "rac_32307090712", "changes": [
+    {"horse_id": "hrs_64877274", "horse": "Alfey Moon", "chance_pct": 45.0, "reason": "Hold-up horse in a race expected to be steadily run; winless in five and eighth last time"},
+    {"horse_id": "hrs_64167950", "horse": "Hoosier", "chance_pct": 19.0, "reason": "Best figure 59 (10 lb above field), prominent racer suits slow pace, trainer 6/13 in 14 days"},
+    {"horse_id": "hrs_17394119036", "horse": "One Nine Seven", "chance_pct": 16.0, "reason": "Best recent figure 39 is 10 lb below field average and top weight 133 lb"},
+    {"horse_id": "hrs_65642437", "horse": "Turbo Shandy", "chance_pct": 10.5, "reason": "Below-average figures and rating; hold-up style against a steady pace"}
+  ], "checks": [
+    {"horse_id": "hrs_64877274", "horse": "Alfey Moon", "verdict": "SKIP", "reason": "Held-up style versus a likely steady gallop, winless in five and eighth last time"}
+  ]},
+  {"race_id": "rac_32307092649", "changes": [
+    {"horse_id": "hrs_17394173272", "horse": "Idealise", "chance_pct": 12.0, "reason": "First-time cheekpieces from a stable 6/36 in 14 days"},
+    {"horse_id": "hrs_17396646225", "horse": "Storm Bolt", "chance_pct": 2.0, "reason": "Trainer 0 from 8 in last 14 days, debutant"}
+  ], "checks": [
+    {"horse_id": "hrs_17394182659", "horse": "Vallejo", "verdict": "BET", "reason": "Won at the trip last time with figure 66 (18 lb above field) and may get an uncontested lead"}
+  ]},
+  {"race_id": "rac_32307094586", "changes": [
+    {"horse_id": "hrs_64555659", "horse": "Queens Bandit", "chance_pct": 28.0, "reason": "Figure 70 when second over C&D 10f, 24 lb above field average; first-time blinkers"},
+    {"horse_id": "hrs_17396727579", "horse": "Dubaian Knight", "chance_pct": 12.0, "reason": "Trainer 0 from 11 in last 14 days, debutant"},
+    {"horse_id": "hrs_17395557333", "horse": "Perfect Pairs", "chance_pct": 9.5, "reason": "Only run fig 35, 11 lb below field average"},
+    {"horse_id": "hrs_17394623848", "horse": "Civilon", "chance_pct": 12.0, "reason": "Debut figure 62 is 16 lb above field average"}
+  ], "checks": [
+    {"horse_id": "hrs_64555659", "horse": "Queens Bandit", "verdict": "BET", "reason": "Clear best figure (70) when second over course and trip, first-time blinkers"}
+  ]},
+  {"race_id": "rac_32307096523", "changes": [
+    {"horse_id": "hrs_17392002789", "horse": "Train In Vain", "chance_pct": 9.0, "reason": "Figures 9 lb below his mark, faded last time, winless in four"},
+    {"horse_id": "hrs_25412338", "horse": "Solanna", "chance_pct": 11.0, "reason": "Best figure 76 (12 lb above field), 6 lb above his mark, finished strongly when second last time"},
+    {"horse_id": "hrs_52329578", "horse": "R P McMurphy", "chance_pct": 10.0, "reason": "Trainer 6/23 in 14 days and winning figure 69 two runs back"},
+    {"horse_id": "hrs_56961548", "horse": "Hexagonal", "chance_pct": 3.5, "reason": "Ninth, seventh, ninth in last three and 43 days off"},
+    {"horse_id": "hrs_29918063", "horse": "Forca Timao", "chance_pct": 3.5, "reason": "Only habitual front-runner, may get an uncontested lead, 6 lb less than average"},
+    {"horse_id": "hrs_59246852", "horse": "La Mariposa", "chance_pct": 0.6, "reason": "Figures 11 lb below her mark, tenth last time"}
+  ], "checks": [
+    {"horse_id": "hrs_56219436", "horse": "Exotic Baby", "verdict": "BET", "reason": "Won last time with career-best figure 67 and has won at this trip or further"}
+  ]},
+  {"race_id": "rac_32307098460", "changes": [
+    {"horse_id": "hrs_59025379", "horse": "Big Money", "chance_pct": 32.0, "reason": "Three straight seconds with improving figures (65 last time), trainer 6/23 in 14 days"},
+    {"horse_id": "hrs_55947633", "horse": "Nada Two", "chance_pct": 16.5, "reason": "Only figure in data 59 when fifth last time, well below the market leaders"}
+  ], "checks": []},
+  {"race_id": "rac_32307100397", "changes": [
+    {"horse_id": "hrs_42912506", "horse": "Asuka", "chance_pct": 32.0, "reason": "Won last two with figures 98 and 102, field-best 11 lb above average"},
+    {"horse_id": "hrs_51866360", "horse": "Hard Endeavor", "chance_pct": 16.0, "reason": "Eighth last time and winless in six; trainer 0/3"},
+    {"horse_id": "hrs_47868632", "horse": "Cosi Bello", "chance_pct": 19.0, "reason": "Figure 100 when second last time, 9 lb above field average"},
+    {"horse_id": "hrs_28098266", "horse": "Two Tempting", "chance_pct": 11.0, "reason": "Winless in last six"},
+    {"horse_id": "hrs_35039599", "horse": "Tarkhan", "chance_pct": 0.8, "reason": "Figures 17 lb below his mark, four unplaced runs"}
+  ], "checks": [
+    {"horse_id": "hrs_42912506", "horse": "Asuka", "verdict": "BET", "reason": "Four wins in six, last two with figures 98 and 102, best in the field"}
+  ]},
+  {"race_id": "rac_32307102334", "changes": [
+    {"horse_id": "hrs_32613483", "horse": "Red Hat Eagle", "chance_pct": 28.0, "reason": "Turned out only three days after winning under 141 lb, flagged as a concern by the comment"},
+    {"horse_id": "hrs_54494447", "horse": "Because We Can", "chance_pct": 13.0, "reason": "Figure 71 matches the favourite's best, 4 lb above his mark, consistent placings"},
+    {"horse_id": "hrs_57102829", "horse": "Cixi", "chance_pct": 5.5, "reason": "Figures 6 lb below her mark, seventh last time"},
+    {"horse_id": "hrs_53269237", "horse": "Musical Soldier", "chance_pct": 2.8, "reason": "Figures 10 lb below his mark and likely to be taken on for the lead"},
+    {"horse_id": "hrs_42815010", "horse": "Token Gesture", "chance_pct": 1.8, "reason": "Figures 8 lb below mark, faded last time, trainer 0/14, contested lead"},
+    {"horse_id": "hrs_50965026", "horse": "Spy Kingdom", "chance_pct": 1.0, "reason": "Unplaced last three, figures 10 lb below his mark"}
+  ], "checks": []}
+]}

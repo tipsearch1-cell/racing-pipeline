@@ -1,0 +1,35 @@
+{"meeting": "newcastle", "races": [
+  {"race_id": "rac_32307104271", "changes": [
+    {"horse_id": "hrs_40919445", "horse": "Imperial Trooper", "chance_pct": 18.5, "reason": "Placed in last three, best recent figure 103 (15 lb above field) and trainer 9/29 in last 14 days."},
+    {"horse_id": "hrs_50936081", "horse": "Born Like Me", "chance_pct": 7.0, "reason": "Recent figures 12 lb below current mark and faded at the finish last time."},
+    {"horse_id": "hrs_29523151", "horse": "Jeepydoff Meel", "chance_pct": 4.0, "reason": "Best recent figure 68 is 20 lb below field average; refusal in recent form."},
+    {"horse_id": "hrs_41190149", "horse": "Betteryouthanme", "chance_pct": 6.5, "reason": "Won three starts back, finished strongly last time (+3.1%) and form model rates him 17.2%."}
+  ], "checks": []},
+  {"race_id": "rac_32307106208", "changes": [
+    {"horse_id": "hrs_50556499", "horse": "Kaldoun des Rocs", "chance_pct": 26.0, "reason": "Highest OR 115, fig 107 runner-up last time, Skelton yard 24/94 in 14 days; model 28.4%."},
+    {"horse_id": "hrs_17395001414", "horse": "Beluga Lagoon", "chance_pct": 0.6, "reason": "Best recent figure 88 is 15 lb below field average."},
+    {"horse_id": "hrs_65642563", "horse": "Who's The Goat", "chance_pct": 0.6, "reason": "Unseated and pulled up in his two hurdle runs."}
+  ], "checks": []},
+  {"race_id": "rac_32307110082", "changes": [
+    {"horse_id": "hrs_47807109", "horse": "Carlenrig", "chance_pct": 62.0, "reason": "Jumping mistakes in both recent runs plus a fall, and hold-up style faces a steady pace over 3m fences."},
+    {"horse_id": "hrs_40786627", "horse": "Joltin N Jiving", "chance_pct": 8.0, "reason": "Prominent racer in a slow/tactical race with chase experience; model 24.4%."}
+  ], "checks": []},
+  {"race_id": "rac_32307108145", "changes": [
+    {"horse_id": "hrs_55061580", "horse": "Largy Meadow", "chance_pct": 6.0, "reason": "Best figure 15 lb below field and hold-up style unsuited by expected steady pace."}
+  ], "checks": []},
+  {"race_id": "rac_32307112019", "changes": [
+    {"horse_id": "hrs_39996481", "horse": "Irish Champ", "chance_pct": 17.5, "reason": "Returns from 237-day break, first run over fences, trainer 0/9 in last 14 days."},
+    {"horse_id": "hrs_34252841", "horse": "Diamond Dealer", "chance_pct": 16.0, "reason": "Recent figures 9 lb below mark, jumping mistakes, and likely taken on for the lead in a strong pace."},
+    {"horse_id": "hrs_33644842", "horse": "Hombre de Guerra", "chance_pct": 11.0, "reason": "Back-to-back chase figures of 117 match his mark and midfield style suits the contested lead."},
+    {"horse_id": "hrs_34253688", "horse": "Tommys Law", "chance_pct": 2.0, "reason": "Unseated and pulled up in last two runs with jumping mistakes in both."}
+  ], "checks": [
+    {"horse_id": "hrs_39996481", "horse": "Irish Champ", "verdict": "SKIP", "reason": "237-day absence, chasing debut in our data and yard 0/9 in last 14 days."}
+  ]},
+  {"race_id": "rac_32307113956", "changes": [
+    {"horse_id": "hrs_17396192520", "horse": "York Hall", "chance_pct": 11.5, "reason": "Trainer 0 wins from 9 runs in last 14 days on a debut."},
+    {"horse_id": "hrs_57504363", "horse": "Milano Lady", "chance_pct": 2.8, "reason": "Best figure 83 is 14 lb below field average."},
+    {"horse_id": "hrs_52710399", "horse": "Fleet Street Flyer", "chance_pct": 1.2, "reason": "Returns from a 576-day absence."}
+  ], "checks": [
+    {"horse_id": "hrs_17396223810", "horse": "Timberwacker", "verdict": "BET", "reason": "Unraced; the card gives no specific negative and the trainer has had winners in the last 14 days (2/14)."}
+  ]}
+]}

@@ -1,0 +1,52 @@
+{"meeting": "taunton", "races": [
+  {"race_id": "rac_32307115893", "changes": [
+    {"horse_id": "hrs_17396716106", "horse": "Mighty Mouse", "chance_pct": 17.5, "reason": "Trainer 0 wins from 10 runs in last 14 days; unraced debutant"}
+  ], "checks": []},
+  {"race_id": "rac_32307117830", "changes": [
+    {"horse_id": "hrs_60310761", "horse": "Mighty Mass", "chance_pct": 14.0, "reason": "Returns from 293-day break; trainer 0/30 in last 14 days"},
+    {"horse_id": "hrs_61750164", "horse": "Thunderous Sea", "chance_pct": 1.2, "reason": "Form 86-8, trainer 0/8, first run over hurdles"},
+    {"horse_id": "hrs_61110924", "horse": "West Hill Rosie", "chance_pct": 1.0, "reason": "Jumping mistakes in last 2 runs; hold-up style in a slow-pace race; form 0-P0"},
+    {"horse_id": "hrs_17393890619", "horse": "Finisk Wings", "chance_pct": 0.9, "reason": "Form FPF/0, 10th of 14 last time"}
+  ], "checks": []},
+  {"race_id": "rac_32307119767", "changes": [
+    {"horse_id": "hrs_42554225", "horse": "Louie The Legend", "chance_pct": 9.5, "reason": "Winless in last five, ninth last time out, poor recent positions"},
+    {"horse_id": "hrs_39768624", "horse": "Devon Dude", "chance_pct": 7.5, "reason": "Trainer 0/30, 259-day break, pulled up in 2 of last 3 with jumping errors"},
+    {"horse_id": "hrs_59895766", "horse": "Jerseygeordie", "chance_pct": 11.0, "reason": "Lone habitual front-runner may get an easy lead; consistent 323 form; first-time headgear"},
+    {"horse_id": "hrs_61046657", "horse": "Thepassingcyclone", "chance_pct": 6.0, "reason": "Recent figures 11 lb below current mark; seventh last time"},
+    {"horse_id": "hrs_36137234", "horse": "Happy Chandler", "chance_pct": 3.8, "reason": "Recent figures 13 lb below mark; faded last time"},
+    {"horse_id": "hrs_30765154", "horse": "Future Times", "chance_pct": 3.5, "reason": "Comment: hard to fancy; best figure 24 lb below field average"},
+    {"horse_id": "hrs_29212582", "horse": "Freddie Fleetfoot", "chance_pct": 1.4, "reason": "Pulled up last time out; comment hard to fancy"}
+  ], "checks": []},
+  {"race_id": "rac_32307121704", "changes": [
+    {"horse_id": "hrs_37686894", "horse": "Lightning Flash", "chance_pct": 25.0, "reason": "Strong contested pace with 3 front-runners, likely taken on for lead; 158 lb; jumping mistakes in 2 of last 5"},
+    {"horse_id": "hrs_57909600", "horse": "Dakota Star", "chance_pct": 22.0, "reason": "Hold-up style suited by a contested lead"},
+    {"horse_id": "hrs_40942118", "horse": "Fidendum", "chance_pct": 14.5, "reason": "Habitual leader likely taken on; trainer 0/10; top weight 168 lb"},
+    {"horse_id": "hrs_34788572", "horse": "Ellerton", "chance_pct": 12.5, "reason": "Comment hard to fancy; figures below field; front-runner likely taken on"},
+    {"horse_id": "hrs_58195515", "horse": "Bandjo", "chance_pct": 8.0, "reason": "Trainer 0/8; comment notes 160 lb and winless in last five"},
+    {"horse_id": "hrs_56961765", "horse": "Arms Park", "chance_pct": 6.0, "reason": "Trainer 0/30; jumping mistakes in 2 of last 3"},
+    {"horse_id": "hrs_54678442", "horse": "Martin's Denuo", "chance_pct": 1.2, "reason": "Unseated and pulled up last two; first run over hurdles"}
+  ], "checks": [
+    {"horse_id": "hrs_37686894", "horse": "Lightning Flash", "verdict": "SKIP", "reason": "Front-runner in a race with 3 habitual leaders, likely taken on, plus 158 lb and jumping errors"}
+  ]},
+  {"race_id": "rac_32307123641", "changes": [
+    {"horse_id": "hrs_46449795", "horse": "Diamond Days", "chance_pct": 14.0, "reason": "Fell two runs ago, jumping mistakes in 2 of last 5, winless recently"},
+    {"horse_id": "hrs_52772209", "horse": "Anothermanicmonday", "chance_pct": 14.0, "reason": "Best figure 8 lb below field average; OR 7 lb below field"},
+    {"horse_id": "hrs_49578200", "horse": "Dalcassian Girl", "chance_pct": 10.5, "reason": "Best figure 8 lb below field; pulled up two starts back"},
+    {"horse_id": "hrs_18582249", "horse": "Jack's A Legend", "chance_pct": 3.5, "reason": "Pulled up last two, jumping mistakes, first run over hurdles, aged 11"},
+    {"horse_id": "hrs_40553604", "horse": "Katana", "chance_pct": 2.5, "reason": "Poor recent Flat runs, faded last time"},
+    {"horse_id": "hrs_19709403", "horse": "Talap", "chance_pct": 1.0, "reason": "Returns from 287-day break; faded last run"},
+    {"horse_id": "hrs_16929052", "horse": "Poet's Reflection", "chance_pct": 0.7, "reason": "247-day break, OR 18 lb below field, aged 11"}
+  ], "checks": [
+    {"horse_id": "hrs_57654415", "horse": "Black Dakota", "verdict": "BET", "reason": "Last-time winner 7 days ago, best figure 12 lb above field, finished strongly, won at trip; weight is the only concern"}
+  ]},
+  {"race_id": "rac_32307125578", "changes": [
+    {"horse_id": "hrs_48112183", "horse": "Freddiemissmolli", "chance_pct": 13.0, "reason": "Trainer 0/30; best figure 8 lb below field"},
+    {"horse_id": "hrs_53359033", "horse": "Yanka Blue", "chance_pct": 17.0, "reason": "Recent figures 7 lb above mark; second last time 8 days ago; 12 lb less than average"},
+    {"horse_id": "hrs_412694800", "horse": "Reel Orange", "chance_pct": 14.0, "reason": "Faded last time (-6.6% finishing speed); 167 lb"},
+    {"horse_id": "hrs_30738134", "horse": "Leave Her To Me", "chance_pct": 12.5, "reason": "Lone front-runner may get easy lead; last-time winner; best figure 13 lb above field"},
+    {"horse_id": "hrs_50402401", "horse": "Rhythm of Life", "chance_pct": 9.0, "reason": "Trainer 0/8; jumping mistakes in 2 of last 4"},
+    {"horse_id": "hrs_59710798", "horse": "Ashpriors", "chance_pct": 5.8, "reason": "Comment hard to fancy; ninth last time; best figure 10 lb below field"}
+  ], "checks": [
+    {"horse_id": "hrs_37275357", "horse": "Barafundle Bay", "verdict": "BET", "reason": "Won last two, won at this trip on similar ground; no specific reason to doubt beyond weight"}
+  ]}
+]}

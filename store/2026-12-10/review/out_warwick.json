@@ -1,0 +1,53 @@
+{"meeting": "warwick", "races": [
+  {"race_id": "rac_32307509104", "changes": [
+    {"horse_id": "hrs_51558150", "horse": "Millstatt Abbey", "chance_pct": 31.0, "reason": "Returns from 278-day break and trainer 0 from 11 in last 14 days."},
+    {"horse_id": "hrs_51897559", "horse": "Sheezer Dancer", "chance_pct": 24.0, "reason": "Trainer 24/94 (26%) last 14 days and finished strongly when second last time."},
+    {"horse_id": "hrs_50841945", "horse": "Seven Stars", "chance_pct": 13.5, "reason": "Trainer 0 from 14 in last 14 days."}
+  ], "checks": []},
+  {"race_id": "rac_32307127515", "changes": [
+    {"horse_id": "hrs_50667274", "horse": "Burds of A Feather", "chance_pct": 25.0, "reason": "245-day break, first run over hurdles, trainer 0/12 and likely to be taken on for the lead."},
+    {"horse_id": "hrs_64967896", "horse": "Lady Coco", "chance_pct": 8.0, "reason": "Best recent figure 113, 20 lb above field average."}
+  ], "checks": []},
+  {"race_id": "rac_32307129452", "changes": [
+    {"horse_id": "hrs_17394674955", "horse": "Little Patience", "chance_pct": 42.0, "reason": "Hold-up style in a slow/tactical race with no established pace."},
+    {"horse_id": "hrs_17395669977", "horse": "Musical Chairs", "chance_pct": 10.5, "reason": "Returns from 256-day break with no form in data."},
+    {"horse_id": "hrs_62361229", "horse": "Navy Boy", "chance_pct": 5.0, "reason": "Best recent figure 115, 5 lb above field average, and finished strongly last time."}
+  ], "checks": []},
+  {"race_id": "rac_32307131389", "changes": [
+    {"horse_id": "hrs_41052235", "horse": "Tap Tap Shamie", "chance_pct": 20.0, "reason": "Best recent figure 120, 10 lb above field average, finished strongly, in frame 4 of last 5."},
+    {"horse_id": "hrs_51558199", "horse": "Ionian", "chance_pct": 18.5, "reason": "Lone habitual front-runner, may get an uncontested lead."},
+    {"horse_id": "hrs_47098821", "horse": "Legal Weapon", "chance_pct": 9.0, "reason": "Jumping mistakes in 2 of last 5 and a recent fall over fences."},
+    {"horse_id": "hrs_54178488", "horse": "Word For Word", "chance_pct": 2.8, "reason": "Best recent figure 15 lb below field average and 12 lb below its mark."}
+  ], "checks": [
+    {"horse_id": "hrs_41052235", "horse": "Tap Tap Shamie", "verdict": "BET", "reason": "Top recent figure and rating in the field, consistent form; only doubt is first run over fences."}
+  ]},
+  {"race_id": "rac_32307133326", "changes": [
+    {"horse_id": "hrs_41324717", "horse": "Miss Wood", "chance_pct": 20.0, "reason": "Returns from 198-day break with no runs in data to confirm form."},
+    {"horse_id": "hrs_40493908", "horse": "Onefournine", "chance_pct": 21.5, "reason": "Best recent figure 132, 6 lb above field average, finished strongly, won at trip."},
+    {"horse_id": "hrs_40959219", "horse": "Mighty Fleur", "chance_pct": 11.5, "reason": "Four chase wins in last five, figure 130 above field average, won at this trip."},
+    {"horse_id": "hrs_37659034", "horse": "Sunset Marquesa", "chance_pct": 8.5, "reason": "Best figure 6 lb below field average, jumping mistakes and a fall in recent runs."}
+  ], "checks": [
+    {"horse_id": "hrs_41324717", "horse": "Miss Wood", "verdict": "SKIP", "reason": "198-day absence and no form in our data to back the top rating."}
+  ]},
+  {"race_id": "rac_32307135263", "changes": [
+    {"horse_id": "hrs_51800091", "horse": "Leo Wood", "chance_pct": 18.5, "reason": "Returns from 277-day break and winless in recent runs."},
+    {"horse_id": "hrs_59116792", "horse": "Blue Run", "chance_pct": 13.0, "reason": "295-day absence and top-weight 167 lb; comment calls him hard to fancy."},
+    {"horse_id": "hrs_49389193", "horse": "Sir Hobnob", "chance_pct": 10.0, "reason": "Lone front-runner, may get an uncontested lead."},
+    {"horse_id": "hrs_47621056", "horse": "At Mangan Bridge", "chance_pct": 5.0, "reason": "Recent figures 8 lb below current mark."},
+    {"horse_id": "hrs_41052431", "horse": "Sign Again", "chance_pct": 2.0, "reason": "Recent figures 14 lb below mark, recent pulled up and unseated."}
+  ], "checks": [
+    {"horse_id": "hrs_51800091", "horse": "Leo Wood", "verdict": "SKIP", "reason": "277-day break and winless in recent runs; model only 8%."}
+  ]},
+  {"race_id": "rac_32307137200", "changes": [
+    {"horse_id": "hrs_35388990", "horse": "Gustoso", "chance_pct": 11.5, "reason": "Jumping mistakes in both recent runs, winless in last four, 156 lb burden."},
+    {"horse_id": "hrs_59150651", "horse": "Chemoulin", "chance_pct": 14.5, "reason": "Trainer 6/12 (50%) last 14 days and best figure above field average."},
+    {"horse_id": "hrs_47868989", "horse": "The Magus", "chance_pct": 3.6, "reason": "Trainer 0 from 30 in last 14 days, jumping mistakes in 3 of last 5."}
+  ], "checks": [
+    {"horse_id": "hrs_35388990", "horse": "Gustoso", "verdict": "SKIP", "reason": "Jumping mistakes in both recent runs and winless in last four."}
+  ]},
+  {"race_id": "rac_32307139137", "changes": [
+    {"horse_id": "hrs_17394947178", "horse": "Magimax", "chance_pct": 13.5, "reason": "Best recent figure 100, 7 lb below field average."}
+  ], "checks": [
+    {"horse_id": "hrs_17394653052", "horse": "Iceman Harry", "verdict": "BET", "reason": "Best recent figure 120, 13 lb above field average, and finished strongly; trainer's cold run is the only doubt."}
+  ]}
+]}

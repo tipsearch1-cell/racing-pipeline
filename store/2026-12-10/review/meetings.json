@@ -1,0 +1,30 @@
+{
+ "warwick": {
+  "course": "Warwick",
+  "in": "/home/claude/racing-pipeline/store/2026-12-10/review/in_warwick.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-10/review/out_warwick.json",
+  "races": 8,
+  "checks": 5
+ },
+ "taunton": {
+  "course": "Taunton",
+  "in": "/home/claude/racing-pipeline/store/2026-12-10/review/in_taunton.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-10/review/out_taunton.json",
+  "races": 6,
+  "checks": 3
+ },
+ "newcastle": {
+  "course": "Newcastle",
+  "in": "/home/claude/racing-pipeline/store/2026-12-10/review/in_newcastle.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-10/review/out_newcastle.json",
+  "races": 6,
+  "checks": 2
+ },
+ "chelmsford_aw": {
+  "course": "Chelmsford (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-10/review/in_chelmsford_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-10/review/out_chelmsford_aw.json",
+  "races": 9,
+  "checks": 5
+ }
+}

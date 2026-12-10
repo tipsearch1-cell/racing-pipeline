@@ -1,0 +1,4 @@
+day,off_uk,course,race_id,horse,horse_id,best_price,median,bookmaker,price,also_ok_at,bet_id,bet_type,n_lines,stake_per_line,total_stake
+2026-12-10,4:30,Chelmsford (AW),rac_32307086838,Raider,hrs_17392137336,3.5,3.5,Betfred,3.5,William Hill 3.5,2026-12-10-Betfred-1,Trixie (3 doubles + treble),4,0.5,2.0
+2026-12-10,7:00,Chelmsford (AW),rac_32307096523,Exotic Baby,hrs_56219436,3.5,3.5,Betfred,3.5,William Hill 3.5,2026-12-10-Betfred-1,Trixie (3 doubles + treble),4,0.5,2.0
+2026-12-10,8:00,Chelmsford (AW),rac_32307100397,Asuka,hrs_42912506,3.0,3.0,Betfred,3.0,William Hill 3,2026-12-10-Betfred-1,Trixie (3 doubles + treble),4,0.5,2.0
