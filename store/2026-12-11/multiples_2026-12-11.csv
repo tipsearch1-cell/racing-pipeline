@@ -1,0 +1,3 @@
+day,off_uk,course,race_id,horse,horse_id,best_price,median,bookmaker,price,also_ok_at,bet_id,bet_type,n_lines,stake_per_line,total_stake
+2026-12-11,7:45,Dundalk (AW),rac_32307359955,Spiritofthedawn,hrs_53602234,3.75,3.75,Betfred,3.75,,2026-12-11-Betfred-single,Single only (no partner leg),1,0.5,0.5
+2026-12-11,5:45,Dundalk (AW),rac_32307352207,Firewalker,hrs_57315881,3.25,3.0,William Hill,3.25,Betfred 3,2026-12-11-William Hill-single,Single only (no partner leg),1,0.5,0.5

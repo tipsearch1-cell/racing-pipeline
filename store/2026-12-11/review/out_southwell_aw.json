@@ -1,0 +1,52 @@
+{"meeting": "southwell_aw", "races": [
+  {"race_id": "rac_32307235987", "changes": [
+    {"horse_id": "hrs_53181527", "horse": "Harry Mole", "chance_pct": 12.0, "reason": "Best recent fig 48 is 9 lb below field average, model 9.7%, trainer 0/4 in 14d after 57 days off"},
+    {"horse_id": "hrs_25938808", "horse": "Starsong", "chance_pct": 10.5, "reason": "Won LTO with fig 68 (11 lb above field), 12 lb well handicapped, trainer 6/27 in 14d"},
+    {"horse_id": "hrs_43002491", "horse": "One For Harvey", "chance_pct": 11.5, "reason": "Best fig 62 and OR 59 both 5 lb above field, course-and-distance winner, model 17.1%"},
+    {"horse_id": "hrs_39962335", "horse": "Teardrops", "chance_pct": 12.5, "reason": "Won LTO with rising figs 50-54-59, 6 lb well handicapped, back quickly after 9 days"},
+    {"horse_id": "hrs_40786172", "horse": "Solid Bond", "chance_pct": 9.0, "reason": "Hold-up horses win 0.6x fair share at 5f here; best fig 53 below field average"},
+    {"horse_id": "hrs_30151303", "horse": "Winter Crown", "chance_pct": 8.0, "reason": "Trainer 0 from 9 in 14 days, winless in six, model 5.7%"}
+  ], "checks": [
+    {"horse_id": "hrs_53181527", "horse": "Harry Mole", "verdict": "SKIP", "reason": "Figures 9 lb below field average and model 9.7% well under market; first-time cheekpieces not enough"}
+  ]},
+  {"race_id": "rac_32307237924", "changes": [
+    {"horse_id": "hrs_27535627", "horse": "Nolton Cross", "chance_pct": 35.0, "reason": "Won LTO with fig 90 (15 lb above field), 8 lb well handicapped, finished strongly"},
+    {"horse_id": "hrs_46944660", "horse": "One Horse Town", "chance_pct": 15.5, "reason": "Pace data: lone leader likely to get an uncontested lead"},
+    {"horse_id": "hrs_63422758", "horse": "Outback Legend", "chance_pct": 11.0, "reason": "Recent figs 15 lb below current mark, best fig 62 is 13 lb below field, 44 days off"}
+  ], "checks": []},
+  {"race_id": "rac_32307239861", "changes": [
+    {"horse_id": "hrs_58316293", "horse": "Super Crown", "chance_pct": 38.0, "reason": "Hold-up style in a race expected to be steadily run; only two runs (4th, 5th), 83 days off"},
+    {"horse_id": "hrs_56219394", "horse": "Sergei Breeze", "chance_pct": 45.0, "reason": "Prominent racer suited by steady pace, consistent placings, model 36.2%"},
+    {"horse_id": "hrs_17390826285", "horse": "Marchmont", "chance_pct": 2.0, "reason": "Faded last run (-3.0%), held up into a steady pace, 116 days off"}
+  ], "checks": []},
+  {"race_id": "rac_32307241798", "changes": [
+    {"horse_id": "hrs_43508556", "horse": "Keats House", "chance_pct": 15.0, "reason": "Won LTO with fig 65 (8 lb above field), 7 lb well handicapped, finished strongly"},
+    {"horse_id": "hrs_45095134", "horse": "Mythical Isle", "chance_pct": 14.0, "reason": "Trainer 5/15 in 14d, 6 lb well handicapped, consistent 2-1-2 recent form"},
+    {"horse_id": "hrs_48818924", "horse": "Sovereign Class", "chance_pct": 3.5, "reason": "Recent figs 15 lb above current mark, best fig 62 above field average"},
+    {"horse_id": "hrs_37208045", "horse": "Age of Baroque", "chance_pct": 5.0, "reason": "Best fig 65 (8 lb above field), 6 lb well handicapped, placed last two"},
+    {"horse_id": "hrs_46697784", "horse": "Big Alex Walmsley", "chance_pct": 2.6, "reason": "Faded last run (-4.7%), unplaced and 64 days off"},
+    {"horse_id": "hrs_40919739", "horse": "We've Got This", "chance_pct": 2.6, "reason": "Recent figs 9 lb below mark, 53 days off"}
+  ], "checks": []},
+  {"race_id": "rac_32307243735", "changes": [
+    {"horse_id": "hrs_62169233", "horse": "Ruby Sands", "chance_pct": 39.0, "reason": "Only runner with solid exposed form: best fig 74, 14 lb above field average"}
+  ], "checks": []},
+  {"race_id": "rac_32307245672", "changes": [
+    {"horse_id": "hrs_53240824", "horse": "On The Inlet", "chance_pct": 17.0, "reason": "Winless in six, unplaced LTO, 67 days off, model only 5.1%"},
+    {"horse_id": "hrs_55484499", "horse": "Royal County Glory", "chance_pct": 11.0, "reason": "Four wins in last six including LTO, finished strongly, model 20.8% (tempered by hold-up style in steady pace)"},
+    {"horse_id": "hrs_30941645", "horse": "Feel The Need", "chance_pct": 11.0, "reason": "Best fig 86 (10 lb above field), 9 lb well handicapped"},
+    {"horse_id": "hrs_52862537", "horse": "Seoul Force", "chance_pct": 15.0, "reason": "Won LTO over course and distance 13 days ago, prominent racer suits steady pace"},
+    {"horse_id": "hrs_25908813", "horse": "Down To The Kid", "chance_pct": 8.0, "reason": "Recent figs 13 lb below mark, faded last run, unplaced last two"}
+  ], "checks": [
+    {"horse_id": "hrs_53240824", "horse": "On The Inlet", "verdict": "SKIP", "reason": "Comment and data flag winless run, unplaced LTO, 67-day absence; model 5.1% vs 25% market"}
+  ]},
+  {"race_id": "rac_32307247609", "changes": [
+    {"horse_id": "hrs_53294451", "horse": "Come On Over", "chance_pct": 31.0, "reason": "Best fig 78 (9 lb above field), first-time blinkers, prominent racer suits slow pace"},
+    {"horse_id": "hrs_50434160", "horse": "Tactical Blitz", "chance_pct": 9.5, "reason": "Trainer 0 from 9 in 14 days, fifth and sixth in last two"}
+  ], "checks": []},
+  {"race_id": "rac_32307249546", "changes": [
+    {"horse_id": "hrs_35864402", "horse": "North View", "chance_pct": 12.0, "reason": "Comment flags yard out of form (3/55 in 14d); model 5.4%"},
+    {"horse_id": "hrs_41305166", "horse": "Glorious Kitty", "chance_pct": 9.0, "reason": "Recent figs 10 lb below mark, poor recent positions, seventh LTO"},
+    {"horse_id": "hrs_55700939", "horse": "Girls Allowed", "chance_pct": 13.0, "reason": "Best fig 71 (16 lb above field), 9 lb well handicapped, two wins in last three"},
+    {"horse_id": "hrs_33165104", "horse": "Shaw Park", "chance_pct": 12.5, "reason": "Form tailing off: 9th LTO with fig 53, 8th before"}
+  ], "checks": []}
+]}

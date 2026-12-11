@@ -1,0 +1,53 @@
+{"meeting": "cheltenham", "races": [
+  {"race_id": "rac_32307212743", "changes": [
+    {"horse_id": "hrs_62582072", "horse": "Roccontier", "chance_pct": 40.0, "reason": "Returns from a 271-day break with only 1 run in data; lone-lead pace edge only partly offsets"},
+    {"horse_id": "hrs_50188859", "horse": "Cooltobecareless", "chance_pct": 28.0, "reason": "Form 1-3-1, trainer 22/92 in 14 days, finished strongly last time (+6.0%)"},
+    {"horse_id": "hrs_57942038", "horse": "Saint Jeannais", "chance_pct": 11.0, "reason": "Best recent figure 130, 8 lb above field average"},
+    {"horse_id": "hrs_49577997", "horse": "Lion Rose Sivola", "chance_pct": 5.5, "reason": "Fell last time out at Cheltenham"}
+  ], "checks": []},
+  {"race_id": "rac_32307214680", "changes": [
+    {"horse_id": "hrs_44975007", "horse": "Bossman Jack", "chance_pct": 52.0, "reason": "Jumping mistakes mentioned in 5 of last 5 runs, only one chase run"},
+    {"horse_id": "hrs_34961836", "horse": "Potters Charm", "chance_pct": 30.0, "reason": "Best recent figure 142, 16 lb above field average; prominent style suits slow pace"},
+    {"horse_id": "hrs_412693491", "horse": "Kaka's Cousin", "chance_pct": 3.8, "reason": "OR 127, 14 lb below field average; best figure 15 lb below"}
+  ], "checks": []},
+  {"race_id": "rac_32307216617", "changes": [
+    {"horse_id": "hrs_51766309", "horse": "Lexington Wood", "chance_pct": 20.5, "reason": "Hold-up horse in a steady-pace race; comment flags 158 lb off 122"},
+    {"horse_id": "hrs_36515808", "horse": "Continuance", "chance_pct": 16.5, "reason": "Trainer 0/9 in last 14 days and 49 days off"},
+    {"horse_id": "hrs_35499457", "horse": "Gibbs Island", "chance_pct": 7.5, "reason": "Recent figures 14 lb below mark, poor form, top weight 166 lb, hold-up into steady pace"},
+    {"horse_id": "hrs_40819548", "horse": "King's Scholar", "chance_pct": 5.0, "reason": "Comment notes form slide 2-4-6"}
+  ], "checks": []},
+  {"race_id": "rac_32307615639", "changes": [
+    {"horse_id": "hrs_50401876", "horse": "Emid'io Pepe", "chance_pct": 34.0, "reason": "Best figure and OR 140, 13 lb above field average; trainer 22/92 in 14 days"},
+    {"horse_id": "hrs_41052298", "horse": "De Temps En Temps", "chance_pct": 17.5, "reason": "Trainer 0/9 in 14 days, hold-up into steady pace, best figure 4 lb below average"},
+    {"horse_id": "hrs_45855740", "horse": "Larzac", "chance_pct": 16.0, "reason": "Trainer 0/8 in last 14 days"},
+    {"horse_id": "hrs_47837363", "horse": "Doctors Hill", "chance_pct": 16.0, "reason": "Won last time, finished strongly (+4.4%), 13-day turnaround, carries 6 lb less than average"},
+    {"horse_id": "hrs_29012753", "horse": "Helnwein", "chance_pct": 7.0, "reason": "Trainer 0/14 in 14 days, first run over fences, 8th last time"},
+    {"horse_id": "hrs_35137081", "horse": "Kingston James", "chance_pct": 3.5, "reason": "Returns from a 609-day absence"}
+  ], "checks": []},
+  {"race_id": "rac_32306288794", "changes": [
+    {"horse_id": "hrs_29379490", "horse": "In d'Or", "chance_pct": 18.0, "reason": "230-day absence, jumping mistakes in 2 of last 2 runs, OR 10 lb below field average"},
+    {"horse_id": "hrs_23033395", "horse": "The Changing Man", "chance_pct": 18.5, "reason": "Returns from a 377-day absence"},
+    {"horse_id": "hrs_27206879", "horse": "King Turgeon", "chance_pct": 21.5, "reason": "Runner-up in last two (figs 133, 137), fit after 13 days, finished strongly"},
+    {"horse_id": "hrs_22567573", "horse": "Monbeg Genius", "chance_pct": 7.5, "reason": "Fell last time out, no win in last five"},
+    {"horse_id": "hrs_21327712", "horse": "Gerri Colombe", "chance_pct": 7.0, "reason": "Faded last time (-3.5% finishing speed) when 6th of 7, carries 13 lb more than average"}
+  ], "checks": [
+    {"horse_id": "hrs_29379490", "horse": "In d'Or", "verdict": "SKIP", "reason": "230-day break plus jumping mistakes in both recent runs and rated 10 lb below field"}
+  ]},
+  {"race_id": "rac_32307218554", "changes": [
+    {"horse_id": "hrs_21453943", "horse": "Thunder Rock", "chance_pct": 31.0, "reason": "Four wins in last five, best figure 137 (5 lb above field), won course and distance last time finishing strongly"},
+    {"horse_id": "hrs_21955059", "horse": "Gemirande", "chance_pct": 11.0, "reason": "Returns from a 616-day absence"},
+    {"horse_id": "hrs_21290003", "horse": "Hitman", "chance_pct": 8.0, "reason": "Top weight 168 lb, fell and pulled up in recent runs"},
+    {"horse_id": "hrs_22738744", "horse": "Glengouly", "chance_pct": 7.5, "reason": "Fell last time, poor recent form, trainer 0/8 in 14 days; lone lead only partial offset"},
+    {"horse_id": "hrs_21378623", "horse": "Guard Your Dreams", "chance_pct": 7.0, "reason": "Pulled up last time, 58 days off"}
+  ], "checks": [
+    {"horse_id": "hrs_21453943", "horse": "Thunder Rock", "verdict": "BET", "reason": "Strong recent form and figures top the field; weight is the only noted concern"}
+  ]},
+  {"race_id": "rac_32307220491", "changes": [
+    {"horse_id": "hrs_48240094", "horse": "Glancing Jack", "chance_pct": 28.5, "reason": "Unproven at the trip: furthest run in data 21f vs nearly 3m today, no 'won at this trip' line"},
+    {"horse_id": "hrs_37207975", "horse": "Sir Galahad", "chance_pct": 12.0, "reason": "Blinkers first time, best figure 132 (6 lb above field), finished strongly (+8.8%)"},
+    {"horse_id": "hrs_32751355", "horse": "Horaces Pearl", "chance_pct": 7.0, "reason": "Returns from a 384-day absence"},
+    {"horse_id": "hrs_39959745", "horse": "Moon Rocket", "chance_pct": 3.5, "reason": "Pulled up in 2 of last 4, jumping mistakes, figures 7 lb below mark"},
+    {"horse_id": "hrs_39507853", "horse": "French Ship", "chance_pct": 4.2, "reason": "Top weight 168 lb, 14 lb more than average, poor recent placings"},
+    {"horse_id": "hrs_29523193", "horse": "Lucky Lyreen", "chance_pct": 3.0, "reason": "Trainer 0/9 in 14 days, jumping mistakes and a recent pull-up"}
+  ], "checks": []}
+]}

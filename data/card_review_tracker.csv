@@ -9871,289 +9871,643 @@ day,race_id,off,off_dt,course,code,aw,hcap,runners,horse_id,horse,mkt,rev,median
 2026-12-09,rac_32307007421,8:30,2026-12-09T20:30:00+00:00,Kempton (AW),Flat,True,True,14,hrs_36354052,Toralou,1.62,1.7,41.0,75.0,False,,False,,False,,,,,75.0
 2026-12-09,rac_32307007421,8:30,2026-12-09T20:30:00+00:00,Kempton (AW),Flat,True,True,14,hrs_31966298,Ararat,2.82,2.3,26.0,38.0,False,,False,"Winless in six, figures 9 lb below mark",False,9,0.0,29.0,48.0,38.0
 2026-12-09,rac_32307007421,8:30,2026-12-09T20:30:00+00:00,Kempton (AW),Flat,True,True,14,hrs_35055993,Sioux Warrior,2.97,3.12,26.0,34.0,False,,False,,False,,,,,34.0
-2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_61842081,Blue's Secret Gem,1.54,2.02,51.0,85.0,False,,False,,True,8,0,81.0,,85.0
-2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_63875413,Bonnie Lazarevic,0.23,0.3,201.0,1000.0,False,,False,,True,15,0,501.0,,1000.0
-2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_38203179,Boombox Baby,0.58,0.76,101.0,290.0,False,,False,,True,13,0,301.0,,290.0
-2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_63357336,Crescendo Lady,0.3,0.39,201.0,610.0,False,,False,,True,10,0,301.0,,610.0
-2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_60722529,Crystalate,6.04,7.92,12.0,17.0,False,,False,,True,5,0,15.0,,17.0
-2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_50402611,Gaelic Heather,0.65,0.85,101.0,290.0,False,,False,,True,6,0,301.0,,290.0
-2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_62393905,Island Jetaway,0.85,1.11,95.5,180.0,False,,False,,True,7,0,126.0,,180.0
+2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_61842081,Blue's Secret Gem,1.54,2.02,51.0,85.0,False,,False,,True,8,0.0,81.0,,85.0
+2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_63875413,Bonnie Lazarevic,0.23,0.3,201.0,1000.0,False,,False,,True,15,0.0,501.0,,1000.0
+2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_38203179,Boombox Baby,0.58,0.76,101.0,290.0,False,,False,,True,13,0.0,301.0,,290.0
+2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_63357336,Crescendo Lady,0.3,0.39,201.0,610.0,False,,False,,True,10,0.0,301.0,,610.0
+2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_60722529,Crystalate,6.04,7.92,12.0,17.0,False,,False,,True,5,0.0,15.0,,17.0
+2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_50402611,Gaelic Heather,0.65,0.85,101.0,290.0,False,,False,,True,6,0.0,301.0,,290.0
+2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_62393905,Island Jetaway,0.85,1.11,95.5,180.0,False,,False,,True,7,0.0,126.0,,180.0
 2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_61110917,Jota's Gold,1.04,1.36,67.0,150.0,False,,False,,True,,,,,150.0
-2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_43197721,Lady Kameko,0.62,0.81,101.0,310.0,False,,False,,True,PU,0,301.0,,310.0
-2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_65190643,La Fille Friday,0.57,0.75,101.0,340.0,False,,False,,True,12,0,301.0,,340.0
-2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_51558150,Millstatt Abbey,38.79,31.0,2.1,2.3,False,,False,Returns from 278-day break and trainer 0 from 11 in last 14 days.,True,1,1,1.67,,2.3
-2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_63171619,Numero Ventotto,8.4,11.02,8.75,11.5,False,,False,,True,3,0,8.5,,11.5
-2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_62876331,Roxy Rocks,0.61,0.8,101.0,400.0,False,,False,,True,9,0,301.0,,400.0
-2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_50841945,Seven Stars,16.25,13.5,4.5,6.0,False,,False,Trainer 0 from 14 in last 14 days.,True,4,0,5.0,,6.0
-2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_51897559,Sheezer Dancer,20.94,24.0,3.75,4.4,False,,False,Trainer 24/94 (26%) last 14 days and finished strongly when second last time.,True,2,0,4.0,,4.4
-2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_17395221487,Sightforsoreeyes,0.7,0.92,81.0,270.0,False,,False,,True,14,0,251.0,,270.0
+2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_43197721,Lady Kameko,0.62,0.81,101.0,310.0,False,,False,,True,PU,0.0,301.0,,310.0
+2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_65190643,La Fille Friday,0.57,0.75,101.0,340.0,False,,False,,True,12,0.0,301.0,,340.0
+2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_51558150,Millstatt Abbey,38.79,31.0,2.1,2.3,False,,False,Returns from 278-day break and trainer 0 from 11 in last 14 days.,True,1,1.0,1.67,,2.3
+2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_63171619,Numero Ventotto,8.4,11.02,8.75,11.5,False,,False,,True,3,0.0,8.5,,11.5
+2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_62876331,Roxy Rocks,0.61,0.8,101.0,400.0,False,,False,,True,9,0.0,301.0,,400.0
+2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_50841945,Seven Stars,16.25,13.5,4.5,6.0,False,,False,Trainer 0 from 14 in last 14 days.,True,4,0.0,5.0,,6.0
+2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_51897559,Sheezer Dancer,20.94,24.0,3.75,4.4,False,,False,Trainer 24/94 (26%) last 14 days and finished strongly when second last time.,True,2,0.0,4.0,,4.4
+2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_17395221487,Sightforsoreeyes,0.7,0.92,81.0,270.0,False,,False,,True,14,0.0,251.0,,270.0
 2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_59710854,Wait For This,0.94,1.23,81.0,170.0,False,,False,,True,,,,,170.0
-2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_7000000203,Hey Stella,0.95,1.25,67.0,210.0,False,,False,,True,11,0,201.0,,210.0
-2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_50667274,Burds of A Feather,32.67,25.0,2.44,2.74,False,,False,"245-day break, first run over hurdles, trainer 0/12 and likely to be taken on for the lead.",False,2,0,2.0,,2.74
-2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_62202112,Donwell Abbey,0.77,0.84,81.0,320.0,False,,False,,False,8,0,201.0,,320.0
-2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_17395624085,Fiercestone,5.11,5.59,12.0,23.0,False,,False,,False,3,0,10.0,,23.0
-2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_60722543,Golden Sanjida,2.18,2.38,26.0,65.0,False,,False,,False,6,0,34.0,,65.0
-2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_39431469,Handfulofpromises,0.69,0.75,81.0,400.0,False,,False,,False,15,0,301.0,,400.0
-2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_17393554773,Iconic Elsa,0.77,0.84,81.0,330.0,False,,False,,False,4,0,67.0,,330.0
-2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_48886278,Jem's Lilly,42.79,46.81,1.83,2.12,False,,False,,False,1,1,2.5,,2.12
-2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_64967896,Lady Coco,6.08,8.0,12.0,16.0,False,,True,"Best recent figure 113, 20 lb above field average.",False,PU,0,7.5,,16.0
-2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_17395300755,Made For Mary,1.95,2.13,34.0,60.0,False,,False,,False,9,0,41.0,,60.0
-2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_61110903,Martini Majesty,1.34,1.47,51.0,80.0,False,,False,,False,5,0,51.0,,80.0
-2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_58315985,Pixie Dust,0.83,0.91,81.0,260.0,False,,False,,False,11,0,251.0,,260.0
-2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_65549960,Queens Glance,0.97,1.06,67.0,220.0,False,,False,,False,12,0,251.0,,220.0
-2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_52897040,Rose of Knocknamoe,0.6,0.66,101.0,280.0,False,,False,,False,13,0,251.0,,280.0
-2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_62326383,She's A Driver,0.69,0.75,101.0,310.0,False,,False,,False,14,0,301.0,,310.0
-2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_47531582,Soizick,0.73,0.8,81.0,230.0,False,,False,,False,PU,0,301.0,,230.0
-2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_51124234,Sparkling Water,0.84,0.92,67.0,220.0,False,,False,,False,7,0,126.0,,220.0
-2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_53743515,Pepper Fizz,0.99,1.08,67.0,200.0,False,,False,,False,10,0,201.0,,200.0
-2026-12-10,rac_32307115893,12:35,2026-12-10T12:35:00+00:00,Taunton,Jumps,False,False,4,hrs_17395612612,Hera d'Inor,57.9,59.91,1.57,1.63,False,,False,,True,1,1,1.4,,1.63
-2026-12-10,rac_32307115893,12:35,2026-12-10T12:35:00+00:00,Taunton,Jumps,False,False,4,hrs_17396171660,Catch Your Dreams,20.83,21.55,3.75,5.2,False,,False,,True,F,0,6.5,,5.2
-2026-12-10,rac_32307115893,12:35,2026-12-10T12:35:00+00:00,Taunton,Jumps,False,False,4,hrs_17396716106,Mighty Mouse,20.28,17.5,4.5,4.7,False,,False,Trainer 0 wins from 10 runs in last 14 days; unraced debutant,True,UR,0,5.0,,4.7
-2026-12-10,rac_32307115893,12:35,2026-12-10T12:35:00+00:00,Taunton,Jumps,False,False,4,hrs_17394610289,Poppy's Mist,1.0,1.03,101.0,90.0,False,,False,,True,2,0,81.0,,90.0
-2026-12-10,rac_32307104271,12:45,2026-12-10T12:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_41346277,Travis Wheatley,32.67,32.23,2.63,2.86,False,,False,,False,6,0,3.0,,2.86
-2026-12-10,rac_32307104271,12:45,2026-12-10T12:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_40919445,Imperial Trooper,16.32,18.5,5.0,6.0,False,,False,"Placed in last three, best recent figure 103 (15 lb above field) and trainer 9/29 in last 14 days.",False,1,1,4.5,,6.0
-2026-12-10,rac_32307104271,12:45,2026-12-10T12:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_43002680,Donegal,14.08,13.89,5.5,7.2,False,,False,,False,PU,0,9.0,,7.2
-2026-12-10,rac_32307104271,12:45,2026-12-10T12:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_41190149,Betteryouthanme,5.08,6.5,17.0,19.0,False,,True,"Won three starts back, finished strongly last time (+3.1%) and form model rates him 17.2%.",False,8,0,21.0,,19.0
-2026-12-10,rac_32307104271,12:45,2026-12-10T12:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_38188808,Jolyjump,2.45,2.42,34.0,46.0,False,,False,,False,2,0,29.0,,46.0
-2026-12-10,rac_32307104271,12:45,2026-12-10T12:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_50936081,Born Like Me,8.75,7.0,9.5,11.0,False,,False,Recent figures 12 lb below current mark and faded at the finish last time.,False,7,0,6.5,,11.0
-2026-12-10,rac_32307104271,12:45,2026-12-10T12:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_50339793,Jedhi Knight,3.72,3.67,23.0,26.0,False,,False,,False,9,0,29.0,,26.0
-2026-12-10,rac_32307104271,12:45,2026-12-10T12:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_29509676,National Question,5.78,5.7,13.0,19.0,False,,False,,False,5,0,13.0,,19.0
-2026-12-10,rac_32307104271,12:45,2026-12-10T12:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_412652912,Snapaudaciaheros,6.17,6.09,13.0,16.5,False,,False,,False,4,0,10.0,,16.5
-2026-12-10,rac_32307104271,12:45,2026-12-10T12:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_29523151,Jeepydoff Meel,4.97,4.0,17.0,20.0,False,,False,Best recent figure 68 is 20 lb below field average; refusal in recent form.,False,3,0,21.0,,20.0
-2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_58963352,Barascaria Ten,0.38,0.43,201.0,460.0,False,,False,,False,PU,0,251.0,,460.0
-2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_58745533,Baron du Brizais,22.43,25.37,3.5,4.2,False,,False,,False,2,0,3.25,,4.2
-2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_17394673912,Georgie Simmons,0.38,0.43,201.0,500.0,False,,False,,False,PU,0,301.0,,240.0
-2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_17395104671,Itsyourcall,0.69,0.78,101.0,270.0,False,,False,,False,PU,0,151.0,,270.0
-2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_63323575,Jack The Master,2.39,2.7,29.0,48.0,False,,False,,False,6,0,21.0,,48.0
-2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_17394674955,Little Patience,45.85,42.0,1.8,1.98,False,,False,Hold-up style in a slow/tactical race with no established pace.,False,1,1,1.83,,1.98
-2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_63809501,Longlands,6.51,7.36,11.0,16.5,False,,False,,False,5,0,12.0,,16.5
-2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_17395669977,Musical Chairs,12.64,10.5,6.0,7.8,False,,False,Returns from 256-day break with no form in data.,False,3,0,6.0,,7.8
-2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_62361229,Navy Boy,3.93,5.0,19.0,26.0,False,,True,"Best recent figure 115, 5 lb above field average, and finished strongly last time.",False,9,0,15.0,,26.0
-2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_17393046832,Orchard County,1.62,1.83,41.0,80.0,False,,False,,False,4,0,41.0,,80.0
-2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_61078654,Soldier In Defence,0.54,0.61,101.0,500.0,False,,False,,False,11,0,301.0,,220.0
-2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_17395265293,Talktotherocks,0.76,0.86,81.0,300.0,False,,False,,False,7,0,201.0,,300.0
-2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_17395342475,The Bardman,0.6,0.68,101.0,300.0,False,,False,,False,8,0,301.0,,300.0
-2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_52021389,Clemcos Revenge,0.67,0.76,101.0,300.0,False,,False,,False,PU,0,301.0,,300.0
-2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_35416710,Gone Away Madam,0.61,0.69,101.0,300.0,False,,False,,False,10,0,251.0,,300.0
-2026-12-10,rac_32307117830,1:05,2026-12-10T13:05:00+00:00,Taunton,Jumps,False,False,7,hrs_17393890619,Finisk Wings,1.12,0.9,67.0,200.0,False,,False,"Form FPF/0, 10th of 14 last time",True,4,0,126.0,,200.0
-2026-12-10,rac_32307117830,1:05,2026-12-10T13:05:00+00:00,Taunton,Jumps,False,False,7,hrs_17396030855,Gaelic Storm,2.81,2.98,34.0,48.0,False,,False,,True,PU,0,51.0,,48.0
-2026-12-10,rac_32307117830,1:05,2026-12-10T13:05:00+00:00,Taunton,Jumps,False,False,7,hrs_60310761,Mighty Mass,17.61,14.0,4.5,5.9,False,,False,Returns from 293-day break; trainer 0/30 in last 14 days,True,2,0,5.5,,5.9
-2026-12-10,rac_32307117830,1:05,2026-12-10T13:05:00+00:00,Taunton,Jumps,False,False,7,hrs_44199162,Orchard,7.03,7.45,12.0,14.5,False,,False,,True,3,0,13.0,,14.5
-2026-12-10,rac_32307117830,1:05,2026-12-10T13:05:00+00:00,Taunton,Jumps,False,False,7,hrs_61750164,Thunderous Sea,1.6,1.2,51.0,90.0,False,,False,"Form 86-8, trainer 0/8, first run over hurdles",True,6,0,81.0,,90.0
-2026-12-10,rac_32307117830,1:05,2026-12-10T13:05:00+00:00,Taunton,Jumps,False,False,7,hrs_57845473,Great Dance,68.41,72.48,1.33,1.35,False,,False,,True,1,1,1.14,,1.35
-2026-12-10,rac_32307117830,1:05,2026-12-10T13:05:00+00:00,Taunton,Jumps,False,False,7,hrs_61110924,West Hill Rosie,1.43,1.0,41.0,200.0,False,,False,Jumping mistakes in last 2 runs; hold-up style in a slow-pace race; form 0-P0,True,5,0,101.0,,200.0
-2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_47531491,Avide,4.34,4.23,19.0,23.0,False,,False,,True,4,0,12.0,,23.0
-2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17395001414,Beluga Lagoon,0.8,0.6,67.0,320.0,False,,False,Best recent figure 88 is 15 lb below field average.,True,7,0,67.0,,320.0
-2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_49757722,Chisum,36.97,35.99,2.25,2.5,False,,False,,True,5,0,2.2,,2.5
-2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17395067123,Forbidden Cargo,0.97,0.94,201.0,110.0,False,,False,,True,8,0,301.0,,110.0
-2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_57758428,Icy Glen,0.9,0.88,126.0,170.0,False,,False,,True,10,0,151.0,,170.0
-2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_50556499,Kaldoun des Rocs,23.59,26.0,3.5,3.9,False,,False,"Highest OR 115, fig 107 runner-up last time, Skelton yard 24/94 in 14 days; model 28.4%.",True,2,0,3.25,,3.9
-2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_58347534,Pedro The Poet,1.59,1.55,32.5,220.0,False,,False,,True,PU,0,67.0,,220.0
-2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17395517699,Twentysixsoldiers,21.55,20.98,3.75,4.4,False,,False,,True,1,1,4.0,,4.4
-2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_22568434,Vino Victrix,6.46,6.29,12.0,16.5,False,,False,,True,3,0,17.0,,16.5
-2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_65642563,Who's The Goat,0.84,0.6,126.0,200.0,False,,False,Unseated and pulled up in his two hurdle runs.,True,9,0,251.0,,200.0
-2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17396664999,Red Savannah,2.0,1.95,67.0,50.0,False,,False,,True,6,0,201.0,,50.0
-2026-12-10,rac_32307131389,1:25,2026-12-10T13:25:00+00:00,Warwick,Jumps,False,True,8,hrs_41052235,Tap Tap Shamie,17.96,20.0,5.0,5.3,True,BET,False,"Top recent figure and rating in the field, consistent form; only doubt is first run over fences.",False,PU,0,5.0,,5.3
-2026-12-10,rac_32307131389,1:25,2026-12-10T13:25:00+00:00,Warwick,Jumps,False,True,8,hrs_51341388,Minella Marathon,17.87,17.65,4.5,5.8,False,,False,,False,3,0,5.5,,5.8
-2026-12-10,rac_32307131389,1:25,2026-12-10T13:25:00+00:00,Warwick,Jumps,False,True,8,hrs_37446871,Across Earth,6.97,6.88,13.0,14.0,False,,False,,False,4,0,13.0,,14.0
-2026-12-10,rac_32307131389,1:25,2026-12-10T13:25:00+00:00,Warwick,Jumps,False,True,8,hrs_51558199,Ionian,16.88,18.5,5.0,5.9,False,,False,"Lone habitual front-runner, may get an uncontested lead.",False,5,0,5.5,,5.9
-2026-12-10,rac_32307131389,1:25,2026-12-10T13:25:00+00:00,Warwick,Jumps,False,True,8,hrs_47098821,Legal Weapon,11.26,9.0,7.5,9.0,False,,False,Jumping mistakes in 2 of last 5 and a recent fall over fences.,False,PU,0,9.5,,9.0
-2026-12-10,rac_32307131389,1:25,2026-12-10T13:25:00+00:00,Warwick,Jumps,False,True,8,hrs_41346634,Soldier's Leap,15.34,15.15,6.0,6.2,False,,False,,False,2,0,5.0,,6.2
-2026-12-10,rac_32307131389,1:25,2026-12-10T13:25:00+00:00,Warwick,Jumps,False,True,8,hrs_17389106378,Modus Operendi,10.15,10.02,8.5,9.8,False,,False,,False,1,1,5.5,,9.8
-2026-12-10,rac_32307131389,1:25,2026-12-10T13:25:00+00:00,Warwick,Jumps,False,True,8,hrs_54178488,Word For Word,3.57,2.8,23.0,30.0,False,,False,Best recent figure 15 lb below field average and 12 lb below its mark.,False,6,0,34.0,,30.0
-2026-12-10,rac_32307119767,1:35,2026-12-10T13:35:00+00:00,Taunton,Jumps,False,True,8,hrs_56559447,Crest of Arms,50.5,57.3,1.8,1.85,False,,False,,False,1,1,1.83,,1.85
-2026-12-10,rac_32307119767,1:35,2026-12-10T13:35:00+00:00,Taunton,Jumps,False,True,8,hrs_61046657,Thepassingcyclone,7.01,6.0,11.0,15.5,False,,False,Recent figures 11 lb below current mark; seventh last time,False,2,0,11.0,,15.5
-2026-12-10,rac_32307119767,1:35,2026-12-10T13:35:00+00:00,Taunton,Jumps,False,True,8,hrs_39768624,Devon Dude,11.36,7.5,7.5,8.8,False,,False,"Trainer 0/30, 259-day break, pulled up in 2 of last 3 with jumping errors",False,PU,0,6.5,,8.8
-2026-12-10,rac_32307119767,1:35,2026-12-10T13:35:00+00:00,Taunton,Jumps,False,True,8,hrs_36137234,Happy Chandler,4.56,3.8,19.0,23.0,False,,False,Recent figures 13 lb below mark; faded last time,False,5,0,15.0,,23.0
-2026-12-10,rac_32307119767,1:35,2026-12-10T13:35:00+00:00,Taunton,Jumps,False,True,8,hrs_42554225,Louie The Legend,11.52,9.5,7.0,9.0,False,,False,"Winless in last five, ninth last time out, poor recent positions",False,3,0,6.5,,9.0
-2026-12-10,rac_32307119767,1:35,2026-12-10T13:35:00+00:00,Taunton,Jumps,False,True,8,hrs_59895766,Jerseygeordie,9.09,11.0,8.5,12.0,False,,False,Lone habitual front-runner may get an easy lead; consistent 323 form; first-time headgear,False,7,0,10.0,,12.0
-2026-12-10,rac_32307119767,1:35,2026-12-10T13:35:00+00:00,Taunton,Jumps,False,True,8,hrs_30765154,Future Times,4.25,3.5,19.0,26.0,False,,False,Comment: hard to fancy; best figure 24 lb below field average,False,4,0,23.0,,26.0
-2026-12-10,rac_32307119767,1:35,2026-12-10T13:35:00+00:00,Taunton,Jumps,False,True,8,hrs_29212582,Freddie Fleetfoot,1.71,1.4,41.0,75.0,False,,False,Pulled up last time out; comment hard to fancy,False,6,0,41.0,,75.0
-2026-12-10,rac_32307110082,1:45,2026-12-10T13:45:00+00:00,Newcastle,Jumps,False,False,4,hrs_47807109,Carlenrig,68.39,62.0,1.36,1.42,False,,False,"Jumping mistakes in both recent runs plus a fall, and hold-up style faces a steady pace over 3m fences.",False,1,1,1.57,,1.42
-2026-12-10,rac_32307110082,1:45,2026-12-10T13:45:00+00:00,Newcastle,Jumps,False,False,4,hrs_51185890,Green Angel,11.17,13.45,8.0,9.2,False,,False,,False,F,0,4.5,,9.2
-2026-12-10,rac_32307110082,1:45,2026-12-10T13:45:00+00:00,Newcastle,Jumps,False,False,4,hrs_40786627,Joltin N Jiving,6.7,8.0,12.5,16.5,False,,False,Prominent racer in a slow/tactical race with chase experience; model 24.4%.,False,2,0,13.0,,16.5
-2026-12-10,rac_32307110082,1:45,2026-12-10T13:45:00+00:00,Newcastle,Jumps,False,False,4,hrs_38073987,Lawrenny,13.75,16.55,6.0,7.8,False,,False,,False,PU,0,6.0,,7.8
+2026-12-10,rac_32307509104,11:55,2026-12-10T11:55:00+00:00,Warwick,Jumps,False,False,18,hrs_7000000203,Hey Stella,0.95,1.25,67.0,210.0,False,,False,,True,11,0.0,201.0,,210.0
+2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_50667274,Burds of A Feather,32.67,25.0,2.44,2.74,False,,False,"245-day break, first run over hurdles, trainer 0/12 and likely to be taken on for the lead.",False,2,0.0,2.0,,2.74
+2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_62202112,Donwell Abbey,0.77,0.84,81.0,320.0,False,,False,,False,8,0.0,201.0,,320.0
+2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_17395624085,Fiercestone,5.11,5.59,12.0,23.0,False,,False,,False,3,0.0,10.0,,23.0
+2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_60722543,Golden Sanjida,2.18,2.38,26.0,65.0,False,,False,,False,6,0.0,34.0,,65.0
+2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_39431469,Handfulofpromises,0.69,0.75,81.0,400.0,False,,False,,False,15,0.0,301.0,,400.0
+2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_17393554773,Iconic Elsa,0.77,0.84,81.0,330.0,False,,False,,False,4,0.0,67.0,,330.0
+2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_48886278,Jem's Lilly,42.79,46.81,1.83,2.12,False,,False,,False,1,1.0,2.5,,2.12
+2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_64967896,Lady Coco,6.08,8.0,12.0,16.0,False,,True,"Best recent figure 113, 20 lb above field average.",False,PU,0.0,7.5,,16.0
+2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_17395300755,Made For Mary,1.95,2.13,34.0,60.0,False,,False,,False,9,0.0,41.0,,60.0
+2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_61110903,Martini Majesty,1.34,1.47,51.0,80.0,False,,False,,False,5,0.0,51.0,,80.0
+2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_58315985,Pixie Dust,0.83,0.91,81.0,260.0,False,,False,,False,11,0.0,251.0,,260.0
+2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_65549960,Queens Glance,0.97,1.06,67.0,220.0,False,,False,,False,12,0.0,251.0,,220.0
+2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_52897040,Rose of Knocknamoe,0.6,0.66,101.0,280.0,False,,False,,False,13,0.0,251.0,,280.0
+2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_62326383,She's A Driver,0.69,0.75,101.0,310.0,False,,False,,False,14,0.0,301.0,,310.0
+2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_47531582,Soizick,0.73,0.8,81.0,230.0,False,,False,,False,PU,0.0,301.0,,230.0
+2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_51124234,Sparkling Water,0.84,0.92,67.0,220.0,False,,False,,False,7,0.0,126.0,,220.0
+2026-12-10,rac_32307127515,12:25,2026-12-10T12:25:00+00:00,Warwick,Jumps,False,False,17,hrs_53743515,Pepper Fizz,0.99,1.08,67.0,200.0,False,,False,,False,10,0.0,201.0,,200.0
+2026-12-10,rac_32307115893,12:35,2026-12-10T12:35:00+00:00,Taunton,Jumps,False,False,4,hrs_17395612612,Hera d'Inor,57.9,59.91,1.57,1.63,False,,False,,True,1,1.0,1.4,,1.63
+2026-12-10,rac_32307115893,12:35,2026-12-10T12:35:00+00:00,Taunton,Jumps,False,False,4,hrs_17396171660,Catch Your Dreams,20.83,21.55,3.75,5.2,False,,False,,True,F,0.0,6.5,,5.2
+2026-12-10,rac_32307115893,12:35,2026-12-10T12:35:00+00:00,Taunton,Jumps,False,False,4,hrs_17396716106,Mighty Mouse,20.28,17.5,4.5,4.7,False,,False,Trainer 0 wins from 10 runs in last 14 days; unraced debutant,True,UR,0.0,5.0,,4.7
+2026-12-10,rac_32307115893,12:35,2026-12-10T12:35:00+00:00,Taunton,Jumps,False,False,4,hrs_17394610289,Poppy's Mist,1.0,1.03,101.0,90.0,False,,False,,True,2,0.0,81.0,,90.0
+2026-12-10,rac_32307104271,12:45,2026-12-10T12:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_41346277,Travis Wheatley,32.67,32.23,2.63,2.86,False,,False,,False,6,0.0,3.0,,2.86
+2026-12-10,rac_32307104271,12:45,2026-12-10T12:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_40919445,Imperial Trooper,16.32,18.5,5.0,6.0,False,,False,"Placed in last three, best recent figure 103 (15 lb above field) and trainer 9/29 in last 14 days.",False,1,1.0,4.5,,6.0
+2026-12-10,rac_32307104271,12:45,2026-12-10T12:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_43002680,Donegal,14.08,13.89,5.5,7.2,False,,False,,False,PU,0.0,9.0,,7.2
+2026-12-10,rac_32307104271,12:45,2026-12-10T12:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_41190149,Betteryouthanme,5.08,6.5,17.0,19.0,False,,True,"Won three starts back, finished strongly last time (+3.1%) and form model rates him 17.2%.",False,8,0.0,21.0,,19.0
+2026-12-10,rac_32307104271,12:45,2026-12-10T12:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_38188808,Jolyjump,2.45,2.42,34.0,46.0,False,,False,,False,2,0.0,29.0,,46.0
+2026-12-10,rac_32307104271,12:45,2026-12-10T12:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_50936081,Born Like Me,8.75,7.0,9.5,11.0,False,,False,Recent figures 12 lb below current mark and faded at the finish last time.,False,7,0.0,6.5,,11.0
+2026-12-10,rac_32307104271,12:45,2026-12-10T12:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_50339793,Jedhi Knight,3.72,3.67,23.0,26.0,False,,False,,False,9,0.0,29.0,,26.0
+2026-12-10,rac_32307104271,12:45,2026-12-10T12:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_29509676,National Question,5.78,5.7,13.0,19.0,False,,False,,False,5,0.0,13.0,,19.0
+2026-12-10,rac_32307104271,12:45,2026-12-10T12:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_412652912,Snapaudaciaheros,6.17,6.09,13.0,16.5,False,,False,,False,4,0.0,10.0,,16.5
+2026-12-10,rac_32307104271,12:45,2026-12-10T12:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_29523151,Jeepydoff Meel,4.97,4.0,17.0,20.0,False,,False,Best recent figure 68 is 20 lb below field average; refusal in recent form.,False,3,0.0,21.0,,20.0
+2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_58963352,Barascaria Ten,0.38,0.43,201.0,460.0,False,,False,,False,PU,0.0,251.0,,460.0
+2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_58745533,Baron du Brizais,22.43,25.37,3.5,4.2,False,,False,,False,2,0.0,3.25,,4.2
+2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_17394673912,Georgie Simmons,0.38,0.43,201.0,500.0,False,,False,,False,PU,0.0,301.0,,240.0
+2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_17395104671,Itsyourcall,0.69,0.78,101.0,270.0,False,,False,,False,PU,0.0,151.0,,270.0
+2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_63323575,Jack The Master,2.39,2.7,29.0,48.0,False,,False,,False,6,0.0,21.0,,48.0
+2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_17394674955,Little Patience,45.85,42.0,1.8,1.98,False,,False,Hold-up style in a slow/tactical race with no established pace.,False,1,1.0,1.83,,1.98
+2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_63809501,Longlands,6.51,7.36,11.0,16.5,False,,False,,False,5,0.0,12.0,,16.5
+2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_17395669977,Musical Chairs,12.64,10.5,6.0,7.8,False,,False,Returns from 256-day break with no form in data.,False,3,0.0,6.0,,7.8
+2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_62361229,Navy Boy,3.93,5.0,19.0,26.0,False,,True,"Best recent figure 115, 5 lb above field average, and finished strongly last time.",False,9,0.0,15.0,,26.0
+2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_17393046832,Orchard County,1.62,1.83,41.0,80.0,False,,False,,False,4,0.0,41.0,,80.0
+2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_61078654,Soldier In Defence,0.54,0.61,101.0,500.0,False,,False,,False,11,0.0,301.0,,220.0
+2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_17395265293,Talktotherocks,0.76,0.86,81.0,300.0,False,,False,,False,7,0.0,201.0,,300.0
+2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_17395342475,The Bardman,0.6,0.68,101.0,300.0,False,,False,,False,8,0.0,301.0,,300.0
+2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_52021389,Clemcos Revenge,0.67,0.76,101.0,300.0,False,,False,,False,PU,0.0,301.0,,300.0
+2026-12-10,rac_32307129452,12:55,2026-12-10T12:55:00+00:00,Warwick,Jumps,False,False,15,hrs_35416710,Gone Away Madam,0.61,0.69,101.0,300.0,False,,False,,False,10,0.0,251.0,,300.0
+2026-12-10,rac_32307117830,1:05,2026-12-10T13:05:00+00:00,Taunton,Jumps,False,False,7,hrs_17393890619,Finisk Wings,1.12,0.9,67.0,200.0,False,,False,"Form FPF/0, 10th of 14 last time",True,4,0.0,126.0,,200.0
+2026-12-10,rac_32307117830,1:05,2026-12-10T13:05:00+00:00,Taunton,Jumps,False,False,7,hrs_17396030855,Gaelic Storm,2.81,2.98,34.0,48.0,False,,False,,True,PU,0.0,51.0,,48.0
+2026-12-10,rac_32307117830,1:05,2026-12-10T13:05:00+00:00,Taunton,Jumps,False,False,7,hrs_60310761,Mighty Mass,17.61,14.0,4.5,5.9,False,,False,Returns from 293-day break; trainer 0/30 in last 14 days,True,2,0.0,5.5,,5.9
+2026-12-10,rac_32307117830,1:05,2026-12-10T13:05:00+00:00,Taunton,Jumps,False,False,7,hrs_44199162,Orchard,7.03,7.45,12.0,14.5,False,,False,,True,3,0.0,13.0,,14.5
+2026-12-10,rac_32307117830,1:05,2026-12-10T13:05:00+00:00,Taunton,Jumps,False,False,7,hrs_61750164,Thunderous Sea,1.6,1.2,51.0,90.0,False,,False,"Form 86-8, trainer 0/8, first run over hurdles",True,6,0.0,81.0,,90.0
+2026-12-10,rac_32307117830,1:05,2026-12-10T13:05:00+00:00,Taunton,Jumps,False,False,7,hrs_57845473,Great Dance,68.41,72.48,1.33,1.35,False,,False,,True,1,1.0,1.14,,1.35
+2026-12-10,rac_32307117830,1:05,2026-12-10T13:05:00+00:00,Taunton,Jumps,False,False,7,hrs_61110924,West Hill Rosie,1.43,1.0,41.0,200.0,False,,False,Jumping mistakes in last 2 runs; hold-up style in a slow-pace race; form 0-P0,True,5,0.0,101.0,,200.0
+2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_47531491,Avide,4.34,4.23,19.0,23.0,False,,False,,True,4,0.0,12.0,,23.0
+2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17395001414,Beluga Lagoon,0.8,0.6,67.0,320.0,False,,False,Best recent figure 88 is 15 lb below field average.,True,7,0.0,67.0,,320.0
+2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_49757722,Chisum,36.97,35.99,2.25,2.5,False,,False,,True,5,0.0,2.2,,2.5
+2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17395067123,Forbidden Cargo,0.97,0.94,201.0,110.0,False,,False,,True,8,0.0,301.0,,110.0
+2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_57758428,Icy Glen,0.9,0.88,126.0,170.0,False,,False,,True,10,0.0,151.0,,170.0
+2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_50556499,Kaldoun des Rocs,23.59,26.0,3.5,3.9,False,,False,"Highest OR 115, fig 107 runner-up last time, Skelton yard 24/94 in 14 days; model 28.4%.",True,2,0.0,3.25,,3.9
+2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_58347534,Pedro The Poet,1.59,1.55,32.5,220.0,False,,False,,True,PU,0.0,67.0,,220.0
+2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17395517699,Twentysixsoldiers,21.55,20.98,3.75,4.4,False,,False,,True,1,1.0,4.0,,4.4
+2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_22568434,Vino Victrix,6.46,6.29,12.0,16.5,False,,False,,True,3,0.0,17.0,,16.5
+2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_65642563,Who's The Goat,0.84,0.6,126.0,200.0,False,,False,Unseated and pulled up in his two hurdle runs.,True,9,0.0,251.0,,200.0
+2026-12-10,rac_32307106208,1:15,2026-12-10T13:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17396664999,Red Savannah,2.0,1.95,67.0,50.0,False,,False,,True,6,0.0,201.0,,50.0
+2026-12-10,rac_32307131389,1:25,2026-12-10T13:25:00+00:00,Warwick,Jumps,False,True,8,hrs_41052235,Tap Tap Shamie,17.96,20.0,5.0,5.3,True,BET,False,"Top recent figure and rating in the field, consistent form; only doubt is first run over fences.",False,PU,0.0,5.0,,5.3
+2026-12-10,rac_32307131389,1:25,2026-12-10T13:25:00+00:00,Warwick,Jumps,False,True,8,hrs_51341388,Minella Marathon,17.87,17.65,4.5,5.8,False,,False,,False,3,0.0,5.5,,5.8
+2026-12-10,rac_32307131389,1:25,2026-12-10T13:25:00+00:00,Warwick,Jumps,False,True,8,hrs_37446871,Across Earth,6.97,6.88,13.0,14.0,False,,False,,False,4,0.0,13.0,,14.0
+2026-12-10,rac_32307131389,1:25,2026-12-10T13:25:00+00:00,Warwick,Jumps,False,True,8,hrs_51558199,Ionian,16.88,18.5,5.0,5.9,False,,False,"Lone habitual front-runner, may get an uncontested lead.",False,5,0.0,5.5,,5.9
+2026-12-10,rac_32307131389,1:25,2026-12-10T13:25:00+00:00,Warwick,Jumps,False,True,8,hrs_47098821,Legal Weapon,11.26,9.0,7.5,9.0,False,,False,Jumping mistakes in 2 of last 5 and a recent fall over fences.,False,PU,0.0,9.5,,9.0
+2026-12-10,rac_32307131389,1:25,2026-12-10T13:25:00+00:00,Warwick,Jumps,False,True,8,hrs_41346634,Soldier's Leap,15.34,15.15,6.0,6.2,False,,False,,False,2,0.0,5.0,,6.2
+2026-12-10,rac_32307131389,1:25,2026-12-10T13:25:00+00:00,Warwick,Jumps,False,True,8,hrs_17389106378,Modus Operendi,10.15,10.02,8.5,9.8,False,,False,,False,1,1.0,5.5,,9.8
+2026-12-10,rac_32307131389,1:25,2026-12-10T13:25:00+00:00,Warwick,Jumps,False,True,8,hrs_54178488,Word For Word,3.57,2.8,23.0,30.0,False,,False,Best recent figure 15 lb below field average and 12 lb below its mark.,False,6,0.0,34.0,,30.0
+2026-12-10,rac_32307119767,1:35,2026-12-10T13:35:00+00:00,Taunton,Jumps,False,True,8,hrs_56559447,Crest of Arms,50.5,57.3,1.8,1.85,False,,False,,False,1,1.0,1.83,,1.85
+2026-12-10,rac_32307119767,1:35,2026-12-10T13:35:00+00:00,Taunton,Jumps,False,True,8,hrs_61046657,Thepassingcyclone,7.01,6.0,11.0,15.5,False,,False,Recent figures 11 lb below current mark; seventh last time,False,2,0.0,11.0,,15.5
+2026-12-10,rac_32307119767,1:35,2026-12-10T13:35:00+00:00,Taunton,Jumps,False,True,8,hrs_39768624,Devon Dude,11.36,7.5,7.5,8.8,False,,False,"Trainer 0/30, 259-day break, pulled up in 2 of last 3 with jumping errors",False,PU,0.0,6.5,,8.8
+2026-12-10,rac_32307119767,1:35,2026-12-10T13:35:00+00:00,Taunton,Jumps,False,True,8,hrs_36137234,Happy Chandler,4.56,3.8,19.0,23.0,False,,False,Recent figures 13 lb below mark; faded last time,False,5,0.0,15.0,,23.0
+2026-12-10,rac_32307119767,1:35,2026-12-10T13:35:00+00:00,Taunton,Jumps,False,True,8,hrs_42554225,Louie The Legend,11.52,9.5,7.0,9.0,False,,False,"Winless in last five, ninth last time out, poor recent positions",False,3,0.0,6.5,,9.0
+2026-12-10,rac_32307119767,1:35,2026-12-10T13:35:00+00:00,Taunton,Jumps,False,True,8,hrs_59895766,Jerseygeordie,9.09,11.0,8.5,12.0,False,,False,Lone habitual front-runner may get an easy lead; consistent 323 form; first-time headgear,False,7,0.0,10.0,,12.0
+2026-12-10,rac_32307119767,1:35,2026-12-10T13:35:00+00:00,Taunton,Jumps,False,True,8,hrs_30765154,Future Times,4.25,3.5,19.0,26.0,False,,False,Comment: hard to fancy; best figure 24 lb below field average,False,4,0.0,23.0,,26.0
+2026-12-10,rac_32307119767,1:35,2026-12-10T13:35:00+00:00,Taunton,Jumps,False,True,8,hrs_29212582,Freddie Fleetfoot,1.71,1.4,41.0,75.0,False,,False,Pulled up last time out; comment hard to fancy,False,6,0.0,41.0,,75.0
+2026-12-10,rac_32307110082,1:45,2026-12-10T13:45:00+00:00,Newcastle,Jumps,False,False,4,hrs_47807109,Carlenrig,68.39,62.0,1.36,1.42,False,,False,"Jumping mistakes in both recent runs plus a fall, and hold-up style faces a steady pace over 3m fences.",False,1,1.0,1.57,,1.42
+2026-12-10,rac_32307110082,1:45,2026-12-10T13:45:00+00:00,Newcastle,Jumps,False,False,4,hrs_51185890,Green Angel,11.17,13.45,8.0,9.2,False,,False,,False,F,0.0,4.5,,9.2
+2026-12-10,rac_32307110082,1:45,2026-12-10T13:45:00+00:00,Newcastle,Jumps,False,False,4,hrs_40786627,Joltin N Jiving,6.7,8.0,12.5,16.5,False,,False,Prominent racer in a slow/tactical race with chase experience; model 24.4%.,False,2,0.0,13.0,,16.5
+2026-12-10,rac_32307110082,1:45,2026-12-10T13:45:00+00:00,Newcastle,Jumps,False,False,4,hrs_38073987,Lawrenny,13.75,16.55,6.0,7.8,False,,False,,False,PU,0.0,6.0,,7.8
 2026-12-10,rac_32307133326,1:55,2026-12-10T13:55:00+00:00,Warwick,Jumps,False,False,7,hrs_45887688,Getawhisky,16.14,16.71,5.5,6.0,False,,False,,False,,,,,6.0
-2026-12-10,rac_32307133326,1:55,2026-12-10T13:55:00+00:00,Warwick,Jumps,False,False,7,hrs_35243502,Dream Shadow,18.4,19.05,4.75,5.4,False,,False,,False,1,1,3.75,,5.4
-2026-12-10,rac_32307133326,1:55,2026-12-10T13:55:00+00:00,Warwick,Jumps,False,False,7,hrs_40553835,Lau And Shaz,2.64,2.73,34.0,38.0,False,,False,,False,2,0,13.0,,38.0
+2026-12-10,rac_32307133326,1:55,2026-12-10T13:55:00+00:00,Warwick,Jumps,False,False,7,hrs_35243502,Dream Shadow,18.4,19.05,4.75,5.4,False,,False,,False,1,1.0,3.75,,5.4
+2026-12-10,rac_32307133326,1:55,2026-12-10T13:55:00+00:00,Warwick,Jumps,False,False,7,hrs_40553835,Lau And Shaz,2.64,2.73,34.0,38.0,False,,False,,False,2,0.0,13.0,,38.0
 2026-12-10,rac_32307133326,1:55,2026-12-10T13:55:00+00:00,Warwick,Jumps,False,False,7,hrs_40959219,Mighty Fleur,9.27,11.5,9.0,11.0,False,,False,"Four chase wins in last five, figure 130 above field average, won at this trip.",False,,,,,11.0
-2026-12-10,rac_32307133326,1:55,2026-12-10T13:55:00+00:00,Warwick,Jumps,False,False,7,hrs_41324717,Miss Wood,23.71,20.0,3.75,4.1,True,SKIP,False,198-day absence and no form in our data to back the top rating.,False,3,0,3.75,,4.1
-2026-12-10,rac_32307133326,1:55,2026-12-10T13:55:00+00:00,Warwick,Jumps,False,False,7,hrs_40493908,Onefournine,19.54,21.5,4.5,5.0,False,,False,"Best recent figure 132, 6 lb above field average, finished strongly, won at trip.",False,PU,0,3.25,,5.0
-2026-12-10,rac_32307133326,1:55,2026-12-10T13:55:00+00:00,Warwick,Jumps,False,False,7,hrs_37659034,Sunset Marquesa,10.3,8.5,8.5,9.6,False,,False,"Best figure 6 lb below field average, jumping mistakes and a fall in recent runs.",False,4,0,5.5,,9.6
-2026-12-10,rac_32307121704,2:05,2026-12-10T14:05:00+00:00,Taunton,Jumps,False,True,7,hrs_40942118,Fidendum,16.48,14.5,5.5,5.8,False,,False,Habitual leader likely taken on; trainer 0/10; top weight 168 lb,False,2,0,5.0,,5.8
-2026-12-10,rac_32307121704,2:05,2026-12-10T14:05:00+00:00,Taunton,Jumps,False,True,7,hrs_57909600,Dakota Star,20.52,22.0,4.33,4.8,False,,False,Hold-up style suited by a contested lead,False,4,0,4.5,,4.6
-2026-12-10,rac_32307121704,2:05,2026-12-10T14:05:00+00:00,Taunton,Jumps,False,True,7,hrs_58195515,Bandjo,9.23,8.0,10.0,10.5,False,,False,Trainer 0/8; comment notes 160 lb and winless in last five,False,7,0,9.5,,10.0
-2026-12-10,rac_32307121704,2:05,2026-12-10T14:05:00+00:00,Taunton,Jumps,False,True,7,hrs_37686894,Lightning Flash,28.89,25.0,3.0,3.45,True,SKIP,False,"Front-runner in a race with 3 habitual leaders, likely taken on, plus 158 lb and jumping errors",False,3,0,3.25,,3.45
-2026-12-10,rac_32307121704,2:05,2026-12-10T14:05:00+00:00,Taunton,Jumps,False,True,7,hrs_54678442,Martin's Denuo,1.44,1.2,67.0,80.0,False,,False,Unseated and pulled up last two; first run over hurdles,False,6,0,67.0,,80.0
-2026-12-10,rac_32307121704,2:05,2026-12-10T14:05:00+00:00,Taunton,Jumps,False,True,7,hrs_56961765,Arms Park,7.29,6.0,11.0,15.0,False,,False,Trainer 0/30; jumping mistakes in 2 of last 3,False,5,0,17.0,,15.0
-2026-12-10,rac_32307121704,2:05,2026-12-10T14:05:00+00:00,Taunton,Jumps,False,True,7,hrs_34788572,Ellerton,16.16,12.5,5.5,6.0,False,,False,Comment hard to fancy; figures below field; front-runner likely taken on,False,1,1,4.33,,6.0
-2026-12-10,rac_32307108145,2:15,2026-12-10T14:15:00+00:00,Newcastle,Jumps,False,True,8,hrs_40394452,Glen Road,3.67,3.74,19.0,34.0,False,,False,,False,3,0,21.0,,34.0
-2026-12-10,rac_32307108145,2:15,2026-12-10T14:15:00+00:00,Newcastle,Jumps,False,True,8,hrs_20662383,Evaluation,39.88,40.67,2.25,2.38,False,,False,,False,1,1,2.0,,2.2
-2026-12-10,rac_32307108145,2:15,2026-12-10T14:15:00+00:00,Newcastle,Jumps,False,True,8,hrs_32682636,Double Digits,15.7,16.01,5.5,6.2,False,,False,,False,5,0,5.5,,6.2
-2026-12-10,rac_32307108145,2:15,2026-12-10T14:15:00+00:00,Newcastle,Jumps,False,True,8,hrs_47773922,El Gavilan,13.64,13.91,6.0,7.4,False,,False,,False,6,0,8.0,,7.4
-2026-12-10,rac_32307108145,2:15,2026-12-10T14:15:00+00:00,Newcastle,Jumps,False,True,8,hrs_37774611,Just Call Me Lucy,6.65,6.78,13.0,14.5,False,,False,,False,4,0,13.0,,14.5
-2026-12-10,rac_32307108145,2:15,2026-12-10T14:15:00+00:00,Newcastle,Jumps,False,True,8,hrs_58196530,Flaming Norman,4.19,4.27,19.0,27.0,False,,False,,False,7,0,19.0,,27.0
-2026-12-10,rac_32307108145,2:15,2026-12-10T14:15:00+00:00,Newcastle,Jumps,False,True,8,hrs_35596610,Vanilla Dancer,8.44,8.61,9.5,12.5,False,,False,,False,8,0,8.0,,12.5
-2026-12-10,rac_32307108145,2:15,2026-12-10T14:15:00+00:00,Newcastle,Jumps,False,True,8,hrs_55061580,Largy Meadow,7.83,6.0,10.0,14.0,False,,False,Best figure 15 lb below field and hold-up style unsuited by expected steady pace.,False,2,0,17.0,,14.0
-2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_35335741,Fresh Speculation,2.67,3.1,26.0,42.0,False,,False,,False,11,0,34.0,,42.0
-2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_59116792,Blue Run,15.57,13.0,5.0,6.0,False,,False,295-day absence and top-weight 167 lb; comment calls him hard to fancy.,False,1,1,5.5,,6.0
-2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_24568803,Firestream,10.05,11.68,8.0,9.2,False,,False,,False,6,0,6.0,,9.2
-2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_49389193,Sir Hobnob,8.51,10.0,9.5,11.0,False,,False,"Lone front-runner, may get an uncontested lead.",False,3,0,9.5,,11.0
-2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_50590127,Lovely Gino,9.33,10.85,8.5,10.0,False,,False,,False,8,0,6.0,,10.0
-2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_30567810,Golden Maverick,2.06,2.39,34.0,55.0,False,,False,,False,PU,0,41.0,,55.0
-2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_51800091,Leo Wood,23.08,18.5,3.5,3.95,True,SKIP,False,277-day break and winless in recent runs; model only 8%.,False,5,0,4.5,,3.95
-2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_29736420,Mostly Sunny,3.0,3.49,23.0,38.0,False,,False,,False,10,0,17.0,,38.0
-2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_41052431,Sign Again,2.46,2.0,26.0,48.0,False,,False,"Recent figures 14 lb below mark, recent pulled up and unseated.",False,4,0,34.0,,48.0
-2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_39431630,Karma Police,10.98,12.76,7.0,8.8,False,,False,,False,2,0,8.5,,8.8
-2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_47621056,At Mangan Bridge,6.09,5.0,12.0,16.5,False,,False,Recent figures 8 lb below current mark.,False,7,0,9.0,,16.5
-2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_39507860,Hot Goddess,2.21,2.57,29.0,55.0,False,,False,,False,9,0,21.0,,55.0
-2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_51434376,Theabsolutegov'nor,1.13,1.31,51.0,190.0,False,,False,,False,UR,0,201.0,,190.0
-2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_34788887,Super Saint,2.87,3.34,23.0,42.0,False,,False,,False,PU,0,34.0,,42.0
-2026-12-10,rac_32307123641,2:35,2026-12-10T14:35:00+00:00,Taunton,Jumps,False,True,10,hrs_57654415,Black Dakota,28.62,35.43,3.0,3.3,True,BET,False,"Last-time winner 7 days ago, best figure 12 lb above field, finished strongly, won at trip; weight is the only concern",False,2,0,4.0,,3.3
-2026-12-10,rac_32307123641,2:35,2026-12-10T14:35:00+00:00,Taunton,Jumps,False,True,10,hrs_35580734,Jefe Triunfo,7.53,9.32,11.0,13.0,False,,False,,False,1,1,10.0,,13.0
-2026-12-10,rac_32307123641,2:35,2026-12-10T14:35:00+00:00,Taunton,Jumps,False,True,10,hrs_40553604,Katana,3.15,2.5,26.0,34.0,False,,False,"Poor recent Flat runs, faded last time",False,PU,0,21.0,,34.0
-2026-12-10,rac_32307123641,2:35,2026-12-10T14:35:00+00:00,Taunton,Jumps,False,True,10,hrs_18582249,Jack's A Legend,4.4,3.5,15.0,29.0,False,,False,"Pulled up last two, jumping mistakes, first run over hurdles, aged 11",False,PU,0,21.0,,29.0
-2026-12-10,rac_32307123641,2:35,2026-12-10T14:35:00+00:00,Taunton,Jumps,False,True,10,hrs_46449795,Diamond Days,17.64,14.0,4.5,5.7,False,,False,"Fell two runs ago, jumping mistakes in 2 of last 5, winless recently",False,5,0,5.0,,5.7
-2026-12-10,rac_32307123641,2:35,2026-12-10T14:35:00+00:00,Taunton,Jumps,False,True,10,hrs_41378393,Makinbecon,7.31,9.05,12.0,13.0,False,,False,,False,6,0,8.0,,13.0
-2026-12-10,rac_32307123641,2:35,2026-12-10T14:35:00+00:00,Taunton,Jumps,False,True,10,hrs_49578200,Dalcassian Girl,12.27,10.5,7.45,7.4,False,,False,Best figure 8 lb below field; pulled up two starts back,False,4,0,5.5,,7.4
-2026-12-10,rac_32307123641,2:35,2026-12-10T14:35:00+00:00,Taunton,Jumps,False,True,10,hrs_52772209,Anothermanicmonday,16.89,14.0,5.0,5.7,False,,False,Best figure 8 lb below field average; OR 7 lb below field,False,3,0,5.0,,5.7
-2026-12-10,rac_32307123641,2:35,2026-12-10T14:35:00+00:00,Taunton,Jumps,False,True,10,hrs_19709403,Talap,1.31,1.0,51.0,95.0,False,,False,Returns from 287-day break; faded last run,False,PU,0,81.0,,90.0
-2026-12-10,rac_32307123641,2:35,2026-12-10T14:35:00+00:00,Taunton,Jumps,False,True,10,hrs_16929052,Poet's Reflection,0.88,0.7,81.0,180.0,False,,False,"247-day break, OR 18 lb below field, aged 11",False,7,0,251.0,,180.0
-2026-12-10,rac_32307112019,2:45,2026-12-10T14:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_34252841,Diamond Dealer,18.97,16.0,4.5,5.0,False,,False,"Recent figures 9 lb below mark, jumping mistakes, and likely taken on for the lead in a strong pace.",False,3,0,3.75,,5.0
-2026-12-10,rac_32307112019,2:45,2026-12-10T14:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_23596622,Twoshotsoftequila,1.61,1.88,41.0,90.0,False,,False,,False,9,0,67.0,,90.0
-2026-12-10,rac_32307112019,2:45,2026-12-10T14:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_33644842,Hombre de Guerra,9.4,11.0,9.0,10.5,False,,False,Back-to-back chase figures of 117 match his mark and midfield style suits the contested lead.,False,4,0,11.0,,10.5
-2026-12-10,rac_32307112019,2:45,2026-12-10T14:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_38979192,Tanking Along,10.78,12.58,8.0,9.0,False,,False,,False,8,0,9.0,,9.0
-2026-12-10,rac_32307112019,2:45,2026-12-10T14:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_34745928,Move With The Beat,5.57,6.5,15.0,18.0,False,,False,,False,PU,0,21.0,,18.0
-2026-12-10,rac_32307112019,2:45,2026-12-10T14:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_32911074,Looking Splendid,14.48,16.89,6.0,6.6,False,,False,,False,2,0,4.5,,6.6
-2026-12-10,rac_32307112019,2:45,2026-12-10T14:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_39996481,Irish Champ,23.08,17.5,3.75,4.1,True,SKIP,False,"237-day absence, chasing debut in our data and yard 0/9 in last 14 days.",False,1,1,4.0,,4.1
-2026-12-10,rac_32307112019,2:45,2026-12-10T14:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_20049841,Geryville,2.69,3.14,26.0,46.0,False,,False,,False,5,0,34.0,,46.0
-2026-12-10,rac_32307112019,2:45,2026-12-10T14:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_34073158,Always A Reason,10.73,12.52,8.0,9.0,False,,False,,False,6,0,8.0,,9.0
-2026-12-10,rac_32307112019,2:45,2026-12-10T14:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_34253688,Tommys Law,2.69,2.0,29.0,44.0,False,,False,Unseated and pulled up in last two runs with jumping mistakes in both.,False,7,0,34.0,,44.0
-2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_37081303,Saint Bath,6.57,6.78,13.0,15.0,False,,False,,False,3,0,11.0,,11.5
-2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_27846560,Thruthelookinglass,7.82,8.07,9.5,13.5,False,,False,,False,4,0,12.0,,13.5
-2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_35416801,Jongleur d'Etoiles,4.21,4.35,17.0,24.0,False,,False,,False,PU,0,19.0,,24.0
-2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_59150651,Chemoulin,13.27,14.5,6.0,7.0,False,,False,Trainer 6/12 (50%) last 14 days and best figure above field average.,False,1,1,8.0,,7.0
-2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_41052144,Vanderflier,8.07,8.33,9.0,13.0,False,,False,,False,2,0,15.0,,13.0
-2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_48112162,Le Soleil Reve,7.01,7.24,11.0,14.5,False,,False,,False,PU,0,11.0,,14.5
-2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_35389004,The Grey Man,3.78,3.9,19.0,28.0,False,,False,,False,5,0,21.0,,28.0
-2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_41814171,Onehundredneighty,13.34,13.77,6.0,7.0,False,,False,,False,PU,0,4.5,,7.0
-2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_35388990,Gustoso,14.09,11.5,5.5,6.8,True,SKIP,False,Jumping mistakes in both recent runs and winless in last four.,False,PU,0,6.0,,6.8
-2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_47868989,The Magus,4.45,3.6,17.0,22.0,False,,False,"Trainer 0 from 30 in last 14 days, jumping mistakes in 3 of last 5.",False,6,0,21.0,,22.0
-2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_34253639,Girls Best Friend,10.16,10.49,8.5,8.8,False,,False,,False,PU,0,4.5,,8.8
-2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_28400260,Yes And Yes,4.74,4.89,16.0,21.0,False,,False,,False,7,0,17.0,,21.0
-2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_24115364,Nine Nine Nine,1.15,1.19,51.0,140.0,False,,False,,False,8,0,67.0,,140.0
-2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_29523158,John W Creasy,1.36,1.4,51.0,95.0,False,,False,,False,PU,0,67.0,,95.0
-2026-12-10,rac_32307125578,3:05,2026-12-10T15:05:00+00:00,Taunton,Jumps,False,True,7,hrs_30738134,Leave Her To Me,10.37,12.5,8.5,9.4,False,,False,Lone front-runner may get easy lead; last-time winner; best figure 13 lb above field,False,7,0,9.5,,9.4
-2026-12-10,rac_32307125578,3:05,2026-12-10T15:05:00+00:00,Taunton,Jumps,False,True,7,hrs_412694800,Reel Orange,14.93,14.0,6.0,6.4,False,,False,Faded last time (-6.6% finishing speed); 167 lb,False,5,0,7.0,,6.4
-2026-12-10,rac_32307125578,3:05,2026-12-10T15:05:00+00:00,Taunton,Jumps,False,True,7,hrs_50402401,Rhythm of Life,10.0,9.0,8.5,9.8,False,,False,Trainer 0/8; jumping mistakes in 2 of last 4,False,6,0,12.0,,9.8
-2026-12-10,rac_32307125578,3:05,2026-12-10T15:05:00+00:00,Taunton,Jumps,False,True,7,hrs_37275357,Barafundle Bay,26.1,28.7,3.25,3.75,True,BET,False,"Won last two, won at this trip on similar ground; no specific reason to doubt beyond weight",False,1,1,2.75,,3.75
-2026-12-10,rac_32307125578,3:05,2026-12-10T15:05:00+00:00,Taunton,Jumps,False,True,7,hrs_59710798,Ashpriors,7.02,5.8,13.0,14.0,False,,False,Comment hard to fancy; ninth last time; best figure 10 lb below field,False,3,0,15.0,,14.0
-2026-12-10,rac_32307125578,3:05,2026-12-10T15:05:00+00:00,Taunton,Jumps,False,True,7,hrs_48112183,Freddiemissmolli,16.09,13.0,5.5,5.9,False,,False,Trainer 0/30; best figure 8 lb below field,False,2,0,7.0,,5.9
-2026-12-10,rac_32307125578,3:05,2026-12-10T15:05:00+00:00,Taunton,Jumps,False,True,7,hrs_53359033,Yanka Blue,15.49,17.0,5.5,6.4,False,,False,Recent figures 7 lb above mark; second last time 8 days ago; 12 lb less than average,False,4,0,4.5,,6.4
-2026-12-10,rac_32307113956,3:15,2026-12-10T15:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17396722364,Cashmere Baby,2.98,3.09,23.0,42.0,False,,False,,True,7,0,15.0,,42.0
-2026-12-10,rac_32307113956,3:15,2026-12-10T15:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17396723407,Delta Lion,1.07,1.11,67.0,200.0,False,,False,,True,8,0,201.0,,200.0
+2026-12-10,rac_32307133326,1:55,2026-12-10T13:55:00+00:00,Warwick,Jumps,False,False,7,hrs_41324717,Miss Wood,23.71,20.0,3.75,4.1,True,SKIP,False,198-day absence and no form in our data to back the top rating.,False,3,0.0,3.75,,4.1
+2026-12-10,rac_32307133326,1:55,2026-12-10T13:55:00+00:00,Warwick,Jumps,False,False,7,hrs_40493908,Onefournine,19.54,21.5,4.5,5.0,False,,False,"Best recent figure 132, 6 lb above field average, finished strongly, won at trip.",False,PU,0.0,3.25,,5.0
+2026-12-10,rac_32307133326,1:55,2026-12-10T13:55:00+00:00,Warwick,Jumps,False,False,7,hrs_37659034,Sunset Marquesa,10.3,8.5,8.5,9.6,False,,False,"Best figure 6 lb below field average, jumping mistakes and a fall in recent runs.",False,4,0.0,5.5,,9.6
+2026-12-10,rac_32307121704,2:05,2026-12-10T14:05:00+00:00,Taunton,Jumps,False,True,7,hrs_40942118,Fidendum,16.48,14.5,5.5,5.8,False,,False,Habitual leader likely taken on; trainer 0/10; top weight 168 lb,False,2,0.0,5.0,,5.8
+2026-12-10,rac_32307121704,2:05,2026-12-10T14:05:00+00:00,Taunton,Jumps,False,True,7,hrs_57909600,Dakota Star,20.52,22.0,4.33,4.8,False,,False,Hold-up style suited by a contested lead,False,4,0.0,4.5,,4.6
+2026-12-10,rac_32307121704,2:05,2026-12-10T14:05:00+00:00,Taunton,Jumps,False,True,7,hrs_58195515,Bandjo,9.23,8.0,10.0,10.5,False,,False,Trainer 0/8; comment notes 160 lb and winless in last five,False,7,0.0,9.5,,10.0
+2026-12-10,rac_32307121704,2:05,2026-12-10T14:05:00+00:00,Taunton,Jumps,False,True,7,hrs_37686894,Lightning Flash,28.89,25.0,3.0,3.45,True,SKIP,False,"Front-runner in a race with 3 habitual leaders, likely taken on, plus 158 lb and jumping errors",False,3,0.0,3.25,,3.45
+2026-12-10,rac_32307121704,2:05,2026-12-10T14:05:00+00:00,Taunton,Jumps,False,True,7,hrs_54678442,Martin's Denuo,1.44,1.2,67.0,80.0,False,,False,Unseated and pulled up last two; first run over hurdles,False,6,0.0,67.0,,80.0
+2026-12-10,rac_32307121704,2:05,2026-12-10T14:05:00+00:00,Taunton,Jumps,False,True,7,hrs_56961765,Arms Park,7.29,6.0,11.0,15.0,False,,False,Trainer 0/30; jumping mistakes in 2 of last 3,False,5,0.0,17.0,,15.0
+2026-12-10,rac_32307121704,2:05,2026-12-10T14:05:00+00:00,Taunton,Jumps,False,True,7,hrs_34788572,Ellerton,16.16,12.5,5.5,6.0,False,,False,Comment hard to fancy; figures below field; front-runner likely taken on,False,1,1.0,4.33,,6.0
+2026-12-10,rac_32307108145,2:15,2026-12-10T14:15:00+00:00,Newcastle,Jumps,False,True,8,hrs_40394452,Glen Road,3.67,3.74,19.0,34.0,False,,False,,False,3,0.0,21.0,,34.0
+2026-12-10,rac_32307108145,2:15,2026-12-10T14:15:00+00:00,Newcastle,Jumps,False,True,8,hrs_20662383,Evaluation,39.88,40.67,2.25,2.38,False,,False,,False,1,1.0,2.0,,2.2
+2026-12-10,rac_32307108145,2:15,2026-12-10T14:15:00+00:00,Newcastle,Jumps,False,True,8,hrs_32682636,Double Digits,15.7,16.01,5.5,6.2,False,,False,,False,5,0.0,5.5,,6.2
+2026-12-10,rac_32307108145,2:15,2026-12-10T14:15:00+00:00,Newcastle,Jumps,False,True,8,hrs_47773922,El Gavilan,13.64,13.91,6.0,7.4,False,,False,,False,6,0.0,8.0,,7.4
+2026-12-10,rac_32307108145,2:15,2026-12-10T14:15:00+00:00,Newcastle,Jumps,False,True,8,hrs_37774611,Just Call Me Lucy,6.65,6.78,13.0,14.5,False,,False,,False,4,0.0,13.0,,14.5
+2026-12-10,rac_32307108145,2:15,2026-12-10T14:15:00+00:00,Newcastle,Jumps,False,True,8,hrs_58196530,Flaming Norman,4.19,4.27,19.0,27.0,False,,False,,False,7,0.0,19.0,,27.0
+2026-12-10,rac_32307108145,2:15,2026-12-10T14:15:00+00:00,Newcastle,Jumps,False,True,8,hrs_35596610,Vanilla Dancer,8.44,8.61,9.5,12.5,False,,False,,False,8,0.0,8.0,,12.5
+2026-12-10,rac_32307108145,2:15,2026-12-10T14:15:00+00:00,Newcastle,Jumps,False,True,8,hrs_55061580,Largy Meadow,7.83,6.0,10.0,14.0,False,,False,Best figure 15 lb below field and hold-up style unsuited by expected steady pace.,False,2,0.0,17.0,,14.0
+2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_35335741,Fresh Speculation,2.67,3.1,26.0,42.0,False,,False,,False,11,0.0,34.0,,42.0
+2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_59116792,Blue Run,15.57,13.0,5.0,6.0,False,,False,295-day absence and top-weight 167 lb; comment calls him hard to fancy.,False,1,1.0,5.5,,6.0
+2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_24568803,Firestream,10.05,11.68,8.0,9.2,False,,False,,False,6,0.0,6.0,,9.2
+2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_49389193,Sir Hobnob,8.51,10.0,9.5,11.0,False,,False,"Lone front-runner, may get an uncontested lead.",False,3,0.0,9.5,,11.0
+2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_50590127,Lovely Gino,9.33,10.85,8.5,10.0,False,,False,,False,8,0.0,6.0,,10.0
+2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_30567810,Golden Maverick,2.06,2.39,34.0,55.0,False,,False,,False,PU,0.0,41.0,,55.0
+2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_51800091,Leo Wood,23.08,18.5,3.5,3.95,True,SKIP,False,277-day break and winless in recent runs; model only 8%.,False,5,0.0,4.5,,3.95
+2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_29736420,Mostly Sunny,3.0,3.49,23.0,38.0,False,,False,,False,10,0.0,17.0,,38.0
+2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_41052431,Sign Again,2.46,2.0,26.0,48.0,False,,False,"Recent figures 14 lb below mark, recent pulled up and unseated.",False,4,0.0,34.0,,48.0
+2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_39431630,Karma Police,10.98,12.76,7.0,8.8,False,,False,,False,2,0.0,8.5,,8.8
+2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_47621056,At Mangan Bridge,6.09,5.0,12.0,16.5,False,,False,Recent figures 8 lb below current mark.,False,7,0.0,9.0,,16.5
+2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_39507860,Hot Goddess,2.21,2.57,29.0,55.0,False,,False,,False,9,0.0,21.0,,55.0
+2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_51434376,Theabsolutegov'nor,1.13,1.31,51.0,190.0,False,,False,,False,UR,0.0,201.0,,190.0
+2026-12-10,rac_32307135263,2:25,2026-12-10T14:25:00+00:00,Warwick,Jumps,False,True,14,hrs_34788887,Super Saint,2.87,3.34,23.0,42.0,False,,False,,False,PU,0.0,34.0,,42.0
+2026-12-10,rac_32307123641,2:35,2026-12-10T14:35:00+00:00,Taunton,Jumps,False,True,10,hrs_57654415,Black Dakota,28.62,35.43,3.0,3.3,True,BET,False,"Last-time winner 7 days ago, best figure 12 lb above field, finished strongly, won at trip; weight is the only concern",False,2,0.0,4.0,,3.3
+2026-12-10,rac_32307123641,2:35,2026-12-10T14:35:00+00:00,Taunton,Jumps,False,True,10,hrs_35580734,Jefe Triunfo,7.53,9.32,11.0,13.0,False,,False,,False,1,1.0,10.0,,13.0
+2026-12-10,rac_32307123641,2:35,2026-12-10T14:35:00+00:00,Taunton,Jumps,False,True,10,hrs_40553604,Katana,3.15,2.5,26.0,34.0,False,,False,"Poor recent Flat runs, faded last time",False,PU,0.0,21.0,,34.0
+2026-12-10,rac_32307123641,2:35,2026-12-10T14:35:00+00:00,Taunton,Jumps,False,True,10,hrs_18582249,Jack's A Legend,4.4,3.5,15.0,29.0,False,,False,"Pulled up last two, jumping mistakes, first run over hurdles, aged 11",False,PU,0.0,21.0,,29.0
+2026-12-10,rac_32307123641,2:35,2026-12-10T14:35:00+00:00,Taunton,Jumps,False,True,10,hrs_46449795,Diamond Days,17.64,14.0,4.5,5.7,False,,False,"Fell two runs ago, jumping mistakes in 2 of last 5, winless recently",False,5,0.0,5.0,,5.7
+2026-12-10,rac_32307123641,2:35,2026-12-10T14:35:00+00:00,Taunton,Jumps,False,True,10,hrs_41378393,Makinbecon,7.31,9.05,12.0,13.0,False,,False,,False,6,0.0,8.0,,13.0
+2026-12-10,rac_32307123641,2:35,2026-12-10T14:35:00+00:00,Taunton,Jumps,False,True,10,hrs_49578200,Dalcassian Girl,12.27,10.5,7.45,7.4,False,,False,Best figure 8 lb below field; pulled up two starts back,False,4,0.0,5.5,,7.4
+2026-12-10,rac_32307123641,2:35,2026-12-10T14:35:00+00:00,Taunton,Jumps,False,True,10,hrs_52772209,Anothermanicmonday,16.89,14.0,5.0,5.7,False,,False,Best figure 8 lb below field average; OR 7 lb below field,False,3,0.0,5.0,,5.7
+2026-12-10,rac_32307123641,2:35,2026-12-10T14:35:00+00:00,Taunton,Jumps,False,True,10,hrs_19709403,Talap,1.31,1.0,51.0,95.0,False,,False,Returns from 287-day break; faded last run,False,PU,0.0,81.0,,90.0
+2026-12-10,rac_32307123641,2:35,2026-12-10T14:35:00+00:00,Taunton,Jumps,False,True,10,hrs_16929052,Poet's Reflection,0.88,0.7,81.0,180.0,False,,False,"247-day break, OR 18 lb below field, aged 11",False,7,0.0,251.0,,180.0
+2026-12-10,rac_32307112019,2:45,2026-12-10T14:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_34252841,Diamond Dealer,18.97,16.0,4.5,5.0,False,,False,"Recent figures 9 lb below mark, jumping mistakes, and likely taken on for the lead in a strong pace.",False,3,0.0,3.75,,5.0
+2026-12-10,rac_32307112019,2:45,2026-12-10T14:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_23596622,Twoshotsoftequila,1.61,1.88,41.0,90.0,False,,False,,False,9,0.0,67.0,,90.0
+2026-12-10,rac_32307112019,2:45,2026-12-10T14:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_33644842,Hombre de Guerra,9.4,11.0,9.0,10.5,False,,False,Back-to-back chase figures of 117 match his mark and midfield style suits the contested lead.,False,4,0.0,11.0,,10.5
+2026-12-10,rac_32307112019,2:45,2026-12-10T14:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_38979192,Tanking Along,10.78,12.58,8.0,9.0,False,,False,,False,8,0.0,9.0,,9.0
+2026-12-10,rac_32307112019,2:45,2026-12-10T14:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_34745928,Move With The Beat,5.57,6.5,15.0,18.0,False,,False,,False,PU,0.0,21.0,,18.0
+2026-12-10,rac_32307112019,2:45,2026-12-10T14:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_32911074,Looking Splendid,14.48,16.89,6.0,6.6,False,,False,,False,2,0.0,4.5,,6.6
+2026-12-10,rac_32307112019,2:45,2026-12-10T14:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_39996481,Irish Champ,23.08,17.5,3.75,4.1,True,SKIP,False,"237-day absence, chasing debut in our data and yard 0/9 in last 14 days.",False,1,1.0,4.0,,4.1
+2026-12-10,rac_32307112019,2:45,2026-12-10T14:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_20049841,Geryville,2.69,3.14,26.0,46.0,False,,False,,False,5,0.0,34.0,,46.0
+2026-12-10,rac_32307112019,2:45,2026-12-10T14:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_34073158,Always A Reason,10.73,12.52,8.0,9.0,False,,False,,False,6,0.0,8.0,,9.0
+2026-12-10,rac_32307112019,2:45,2026-12-10T14:45:00+00:00,Newcastle,Jumps,False,True,10,hrs_34253688,Tommys Law,2.69,2.0,29.0,44.0,False,,False,Unseated and pulled up in last two runs with jumping mistakes in both.,False,7,0.0,34.0,,44.0
+2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_37081303,Saint Bath,6.57,6.78,13.0,15.0,False,,False,,False,3,0.0,11.0,,11.5
+2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_27846560,Thruthelookinglass,7.82,8.07,9.5,13.5,False,,False,,False,4,0.0,12.0,,13.5
+2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_35416801,Jongleur d'Etoiles,4.21,4.35,17.0,24.0,False,,False,,False,PU,0.0,19.0,,24.0
+2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_59150651,Chemoulin,13.27,14.5,6.0,7.0,False,,False,Trainer 6/12 (50%) last 14 days and best figure above field average.,False,1,1.0,8.0,,7.0
+2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_41052144,Vanderflier,8.07,8.33,9.0,13.0,False,,False,,False,2,0.0,15.0,,13.0
+2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_48112162,Le Soleil Reve,7.01,7.24,11.0,14.5,False,,False,,False,PU,0.0,11.0,,14.5
+2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_35389004,The Grey Man,3.78,3.9,19.0,28.0,False,,False,,False,5,0.0,21.0,,28.0
+2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_41814171,Onehundredneighty,13.34,13.77,6.0,7.0,False,,False,,False,PU,0.0,4.5,,7.0
+2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_35388990,Gustoso,14.09,11.5,5.5,6.8,True,SKIP,False,Jumping mistakes in both recent runs and winless in last four.,False,PU,0.0,6.0,,6.8
+2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_47868989,The Magus,4.45,3.6,17.0,22.0,False,,False,"Trainer 0 from 30 in last 14 days, jumping mistakes in 3 of last 5.",False,6,0.0,21.0,,22.0
+2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_34253639,Girls Best Friend,10.16,10.49,8.5,8.8,False,,False,,False,PU,0.0,4.5,,8.8
+2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_28400260,Yes And Yes,4.74,4.89,16.0,21.0,False,,False,,False,7,0.0,17.0,,21.0
+2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_24115364,Nine Nine Nine,1.15,1.19,51.0,140.0,False,,False,,False,8,0.0,67.0,,140.0
+2026-12-10,rac_32307137200,2:55,2026-12-10T14:55:00+00:00,Warwick,Jumps,False,True,14,hrs_29523158,John W Creasy,1.36,1.4,51.0,95.0,False,,False,,False,PU,0.0,67.0,,95.0
+2026-12-10,rac_32307125578,3:05,2026-12-10T15:05:00+00:00,Taunton,Jumps,False,True,7,hrs_30738134,Leave Her To Me,10.37,12.5,8.5,9.4,False,,False,Lone front-runner may get easy lead; last-time winner; best figure 13 lb above field,False,7,0.0,9.5,,9.4
+2026-12-10,rac_32307125578,3:05,2026-12-10T15:05:00+00:00,Taunton,Jumps,False,True,7,hrs_412694800,Reel Orange,14.93,14.0,6.0,6.4,False,,False,Faded last time (-6.6% finishing speed); 167 lb,False,5,0.0,7.0,,6.4
+2026-12-10,rac_32307125578,3:05,2026-12-10T15:05:00+00:00,Taunton,Jumps,False,True,7,hrs_50402401,Rhythm of Life,10.0,9.0,8.5,9.8,False,,False,Trainer 0/8; jumping mistakes in 2 of last 4,False,6,0.0,12.0,,9.8
+2026-12-10,rac_32307125578,3:05,2026-12-10T15:05:00+00:00,Taunton,Jumps,False,True,7,hrs_37275357,Barafundle Bay,26.1,28.7,3.25,3.75,True,BET,False,"Won last two, won at this trip on similar ground; no specific reason to doubt beyond weight",False,1,1.0,2.75,,3.75
+2026-12-10,rac_32307125578,3:05,2026-12-10T15:05:00+00:00,Taunton,Jumps,False,True,7,hrs_59710798,Ashpriors,7.02,5.8,13.0,14.0,False,,False,Comment hard to fancy; ninth last time; best figure 10 lb below field,False,3,0.0,15.0,,14.0
+2026-12-10,rac_32307125578,3:05,2026-12-10T15:05:00+00:00,Taunton,Jumps,False,True,7,hrs_48112183,Freddiemissmolli,16.09,13.0,5.5,5.9,False,,False,Trainer 0/30; best figure 8 lb below field,False,2,0.0,7.0,,5.9
+2026-12-10,rac_32307125578,3:05,2026-12-10T15:05:00+00:00,Taunton,Jumps,False,True,7,hrs_53359033,Yanka Blue,15.49,17.0,5.5,6.4,False,,False,Recent figures 7 lb above mark; second last time 8 days ago; 12 lb less than average,False,4,0.0,4.5,,6.4
+2026-12-10,rac_32307113956,3:15,2026-12-10T15:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17396722364,Cashmere Baby,2.98,3.09,23.0,42.0,False,,False,,True,7,0.0,15.0,,42.0
+2026-12-10,rac_32307113956,3:15,2026-12-10T15:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17396723407,Delta Lion,1.07,1.11,67.0,200.0,False,,False,,True,8,0.0,201.0,,200.0
 2026-12-10,rac_32307113956,3:15,2026-12-10T15:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_52710399,Fleet Street Flyer,1.53,1.2,51.0,95.0,False,,False,Returns from a 576-day absence.,True,,,,,95.0
-2026-12-10,rac_32307113956,3:15,2026-12-10T15:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17395340389,I'll Start Monday,17.32,17.93,4.5,5.6,False,,False,,True,5,0,5.0,,5.6
+2026-12-10,rac_32307113956,3:15,2026-12-10T15:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17395340389,I'll Start Monday,17.32,17.93,4.5,5.6,False,,False,,True,5,0.0,5.0,,5.6
 2026-12-10,rac_32307113956,3:15,2026-12-10T15:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17396724450,Le Sebliarno,2.34,2.42,38.5,42.0,False,,False,,True,,,,,42.0
-2026-12-10,rac_32307113956,3:15,2026-12-10T15:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17394131552,Maliko des Pins,16.26,16.84,5.0,5.8,False,,False,,True,3,0,4.0,,5.8
+2026-12-10,rac_32307113956,3:15,2026-12-10T15:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17394131552,Maliko des Pins,16.26,16.84,5.0,5.8,False,,False,,True,3,0.0,4.0,,5.8
 2026-12-10,rac_32307113956,3:15,2026-12-10T15:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17396221724,Master Jo,12.86,13.32,6.699999999999999,7.2,False,,False,,True,,,,,7.2
-2026-12-10,rac_32307113956,3:15,2026-12-10T15:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17396191477,Sometouch,7.06,7.31,12.0,13.5,False,,False,,True,2,0,6.0,,13.5
-2026-12-10,rac_32307113956,3:15,2026-12-10T15:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17396223810,Timberwacker,21.72,22.49,3.75,4.3,True,BET,False,Unraced; the card gives no specific negative and the trainer has had winners in the last 14 days (2/14).,True,4,0,4.0,,4.2
-2026-12-10,rac_32307113956,3:15,2026-12-10T15:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17396192520,York Hall,13.41,11.5,6.5,7.0,False,,False,Trainer 0 wins from 9 runs in last 14 days on a debut.,True,1,1,4.5,,7.0
-2026-12-10,rac_32307113956,3:15,2026-12-10T15:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_57504363,Milano Lady,3.45,2.8,21.0,32.0,False,,False,Best figure 83 is 14 lb below field average.,True,6,0,41.0,,32.0
-2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17395974533,Dewk,8.63,8.84,9.0,11.0,False,,False,,True,3,0,9.0,,11.0
-2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17396734880,Drumlee Jet,9.88,10.12,7.0,11.0,False,,False,,True,5,0,6.5,,11.0
-2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17396736966,G'Day Yeats,1.06,1.09,51.0,190.0,False,,False,,True,15,0,201.0,,190.0
-2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17395686665,Highstool Jury,14.49,14.84,5.5,6.4,False,,False,,True,1,1,7.5,,6.4
-2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17396738009,Hillsyde Hope,4.55,4.66,17.0,23.0,False,,False,,True,7,0,6.5,,23.0
-2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17394653052,Iceman Harry,20.35,20.84,4.0,4.4,True,BET,False,"Best recent figure 120, 13 lb above field average, and finished strongly; trainer's cold run is the only doubt.",True,2,0,4.33,,4.4
-2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17394947178,Magimax,15.53,13.5,5.0,5.9,False,,False,"Best recent figure 100, 7 lb below field average.",True,8,0,5.0,,5.9
-2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17396740095,Milford Road,9.95,10.19,8.0,9.0,False,,False,,True,4,0,7.0,,9.0
-2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17396741138,Mr Toffee,1.21,1.24,67.0,150.0,False,,False,,True,13,0,81.0,,150.0
-2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17395924469,Tir Chonaill Chief,6.47,6.63,12.0,15.0,False,,False,,True,9,0,17.0,,15.0
-2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17395693966,Whispering Waves,2.47,2.53,30.0,46.0,False,,False,,True,6,0,34.0,,46.0
-2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17396742181,Yorgunnabestella,1.8,1.84,51.0,80.0,False,,False,,True,14,0,51.0,,80.0
-2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17396735923,Frontara,0.59,0.6,101.0,310.0,False,,False,,True,12,0,301.0,,310.0
-2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17394680170,Givemeyourword,2.28,2.33,29.0,50.0,False,,False,,True,10,0,51.0,,50.0
-2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17393581891,It's Luna Sea,0.74,0.76,101.0,300.0,False,,False,,True,11,0,151.0,,300.0
-2026-12-10,rac_32307086838,4:30,2026-12-10T16:30:00+00:00,Chelmsford (AW),Flat,True,True,6,hrs_46233852,Golden Garden,18.59,15.5,4.5,5.5,False,,False,"Returns from 58 days off, winless in last five and carries 6 lb more than average, partly offset by lone-lead pace",False,6,0,4.33,,5.5
-2026-12-10,rac_32307086838,4:30,2026-12-10T16:30:00+00:00,Chelmsford (AW),Flat,True,True,6,hrs_17392137336,Raider,25.38,27.16,3.5,3.85,True,BET,False,"Best recent figure 64 (4 lb above field) when third over C&D-type 10f last time, finished strongly, first-time cheekpieces",False,2,0,5.0,,3.85
-2026-12-10,rac_32307086838,4:30,2026-12-10T16:30:00+00:00,Chelmsford (AW),Flat,True,True,6,hrs_41813933,Glitter Code,11.9,14.0,7.5,8.2,False,,False,Last-run figure 60 is above Ocean Heights/Flamingo Rose levels; form model 18.9% well above market,False,4,0,7.5,,8.2
-2026-12-10,rac_32307086838,4:30,2026-12-10T16:30:00+00:00,Chelmsford (AW),Flat,True,True,6,hrs_22634024,Flamingo Rose,15.99,18.0,5.5,6.0,False,,False,First-time tongue strap/cheekpieces and finished strongly last time (+2.1%); has run over trip and going,False,3,0,5.5,,6.0
-2026-12-10,rac_32307086838,4:30,2026-12-10T16:30:00+00:00,Chelmsford (AW),Flat,True,True,6,hrs_24311434,Ocean Heights,22.21,19.0,4.0,4.4,False,,False,"Best recent Flat figure 55 is 5 lb below field average, aged 9",False,1,1,3.0,,4.4
-2026-12-10,rac_32307086838,4:30,2026-12-10T16:30:00+00:00,Chelmsford (AW),Flat,True,True,6,hrs_45474793,Nelson Gate,5.93,6.34,16.5,16.0,False,,False,,False,5,0,23.0,,16.0
-2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_65938600,Lilywhite Hart,15.66,19.0,5.0,6.2,False,,False,"Beat Seathegulls last time with field-best-but-one figure 70, 5 lb above her mark",False,4,0,4.33,,6.2
-2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_60819514,Seathegulls,23.78,20.0,3.5,3.85,True,SKIP,False,Finished behind Lilywhite Hart last time on similar terms and carries 9 lb more than average,False,1,1,3.5,,3.85
-2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_66198888,Hemustbeanangel,9.92,8.0,8.0,9.8,False,,False,"Poor recent finishing positions, seventh last time with fig 56",False,3,0,7.0,,9.8
-2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_63811454,Black Cuillin,21.81,22.54,3.75,4.3,False,,False,,False,2,0,3.12,,4.2
-2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_64968029,Pride's Queen,8.69,11.0,9.0,11.5,False,,True,"Trainer 6/13 in 14 days, first-time cheekpieces, figures 8 lb above mark",False,5,0,13.0,,11.5
-2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_17391532396,Get On That Baby,7.06,8.5,10.5,14.5,False,,False,Hold-up style should suit strong contested pace; figures 5 lb above mark,False,6,0,15.0,,14.5
-2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_65225293,Sovereign Dawn,3.17,3.28,23.0,34.0,False,,False,,False,7,0,26.0,,34.0
-2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_17391091207,Adelaides Turn,2.37,1.6,29.0,48.0,False,,False,"Best figure 24, 29 lb below field average; trainer 0/8",False,9,0,29.0,,48.0
-2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_64555547,Steamy Wonder,1.44,1.0,41.0,100.0,False,,False,"93-day break, faded last time, will be taken on for the lead",False,11,0,81.0,,100.0
+2026-12-10,rac_32307113956,3:15,2026-12-10T15:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17396191477,Sometouch,7.06,7.31,12.0,13.5,False,,False,,True,2,0.0,6.0,,13.5
+2026-12-10,rac_32307113956,3:15,2026-12-10T15:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17396223810,Timberwacker,21.72,22.49,3.75,4.3,True,BET,False,Unraced; the card gives no specific negative and the trainer has had winners in the last 14 days (2/14).,True,4,0.0,4.0,,4.2
+2026-12-10,rac_32307113956,3:15,2026-12-10T15:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_17396192520,York Hall,13.41,11.5,6.5,7.0,False,,False,Trainer 0 wins from 9 runs in last 14 days on a debut.,True,1,1.0,4.5,,7.0
+2026-12-10,rac_32307113956,3:15,2026-12-10T15:15:00+00:00,Newcastle,Jumps,False,False,11,hrs_57504363,Milano Lady,3.45,2.8,21.0,32.0,False,,False,Best figure 83 is 14 lb below field average.,True,6,0.0,41.0,,32.0
+2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17395974533,Dewk,8.63,8.84,9.0,11.0,False,,False,,True,3,0.0,9.0,,11.0
+2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17396734880,Drumlee Jet,9.88,10.12,7.0,11.0,False,,False,,True,5,0.0,6.5,,11.0
+2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17396736966,G'Day Yeats,1.06,1.09,51.0,190.0,False,,False,,True,15,0.0,201.0,,190.0
+2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17395686665,Highstool Jury,14.49,14.84,5.5,6.4,False,,False,,True,1,1.0,7.5,,6.4
+2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17396738009,Hillsyde Hope,4.55,4.66,17.0,23.0,False,,False,,True,7,0.0,6.5,,23.0
+2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17394653052,Iceman Harry,20.35,20.84,4.0,4.4,True,BET,False,"Best recent figure 120, 13 lb above field average, and finished strongly; trainer's cold run is the only doubt.",True,2,0.0,4.33,,4.4
+2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17394947178,Magimax,15.53,13.5,5.0,5.9,False,,False,"Best recent figure 100, 7 lb below field average.",True,8,0.0,5.0,,5.9
+2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17396740095,Milford Road,9.95,10.19,8.0,9.0,False,,False,,True,4,0.0,7.0,,9.0
+2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17396741138,Mr Toffee,1.21,1.24,67.0,150.0,False,,False,,True,13,0.0,81.0,,150.0
+2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17395924469,Tir Chonaill Chief,6.47,6.63,12.0,15.0,False,,False,,True,9,0.0,17.0,,15.0
+2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17395693966,Whispering Waves,2.47,2.53,30.0,46.0,False,,False,,True,6,0.0,34.0,,46.0
+2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17396742181,Yorgunnabestella,1.8,1.84,51.0,80.0,False,,False,,True,14,0.0,51.0,,80.0
+2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17396735923,Frontara,0.59,0.6,101.0,310.0,False,,False,,True,12,0.0,301.0,,310.0
+2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17394680170,Givemeyourword,2.28,2.33,29.0,50.0,False,,False,,True,10,0.0,51.0,,50.0
+2026-12-10,rac_32307139137,3:25,2026-12-10T15:25:00+00:00,Warwick,Jumps,False,False,15,hrs_17393581891,It's Luna Sea,0.74,0.76,101.0,300.0,False,,False,,True,11,0.0,151.0,,300.0
+2026-12-10,rac_32307086838,4:30,2026-12-10T16:30:00+00:00,Chelmsford (AW),Flat,True,True,6,hrs_46233852,Golden Garden,18.59,15.5,4.5,5.5,False,,False,"Returns from 58 days off, winless in last five and carries 6 lb more than average, partly offset by lone-lead pace",False,6,0.0,4.33,,5.5
+2026-12-10,rac_32307086838,4:30,2026-12-10T16:30:00+00:00,Chelmsford (AW),Flat,True,True,6,hrs_17392137336,Raider,25.38,27.16,3.5,3.85,True,BET,False,"Best recent figure 64 (4 lb above field) when third over C&D-type 10f last time, finished strongly, first-time cheekpieces",False,2,0.0,5.0,,3.85
+2026-12-10,rac_32307086838,4:30,2026-12-10T16:30:00+00:00,Chelmsford (AW),Flat,True,True,6,hrs_41813933,Glitter Code,11.9,14.0,7.5,8.2,False,,False,Last-run figure 60 is above Ocean Heights/Flamingo Rose levels; form model 18.9% well above market,False,4,0.0,7.5,,8.2
+2026-12-10,rac_32307086838,4:30,2026-12-10T16:30:00+00:00,Chelmsford (AW),Flat,True,True,6,hrs_22634024,Flamingo Rose,15.99,18.0,5.5,6.0,False,,False,First-time tongue strap/cheekpieces and finished strongly last time (+2.1%); has run over trip and going,False,3,0.0,5.5,,6.0
+2026-12-10,rac_32307086838,4:30,2026-12-10T16:30:00+00:00,Chelmsford (AW),Flat,True,True,6,hrs_24311434,Ocean Heights,22.21,19.0,4.0,4.4,False,,False,"Best recent Flat figure 55 is 5 lb below field average, aged 9",False,1,1.0,3.0,,4.4
+2026-12-10,rac_32307086838,4:30,2026-12-10T16:30:00+00:00,Chelmsford (AW),Flat,True,True,6,hrs_45474793,Nelson Gate,5.93,6.34,16.5,16.0,False,,False,,False,5,0.0,23.0,,16.0
+2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_65938600,Lilywhite Hart,15.66,19.0,5.0,6.2,False,,False,"Beat Seathegulls last time with field-best-but-one figure 70, 5 lb above her mark",False,4,0.0,4.33,,6.2
+2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_60819514,Seathegulls,23.78,20.0,3.5,3.85,True,SKIP,False,Finished behind Lilywhite Hart last time on similar terms and carries 9 lb more than average,False,1,1.0,3.5,,3.85
+2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_66198888,Hemustbeanangel,9.92,8.0,8.0,9.8,False,,False,"Poor recent finishing positions, seventh last time with fig 56",False,3,0.0,7.0,,9.8
+2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_63811454,Black Cuillin,21.81,22.54,3.75,4.3,False,,False,,False,2,0.0,3.12,,4.2
+2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_64968029,Pride's Queen,8.69,11.0,9.0,11.5,False,,True,"Trainer 6/13 in 14 days, first-time cheekpieces, figures 8 lb above mark",False,5,0.0,13.0,,11.5
+2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_17391532396,Get On That Baby,7.06,8.5,10.5,14.5,False,,False,Hold-up style should suit strong contested pace; figures 5 lb above mark,False,6,0.0,15.0,,14.5
+2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_65225293,Sovereign Dawn,3.17,3.28,23.0,34.0,False,,False,,False,7,0.0,26.0,,34.0
+2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_17391091207,Adelaides Turn,2.37,1.6,29.0,48.0,False,,False,"Best figure 24, 29 lb below field average; trainer 0/8",False,9,0.0,29.0,,48.0
+2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_64555547,Steamy Wonder,1.44,1.0,41.0,100.0,False,,False,"93-day break, faded last time, will be taken on for the lead",False,11,0.0,81.0,,100.0
 2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_65678298,Independent Roze,1.25,1.29,51.0,200.0,False,,False,,False,,,,,200.0
-2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_60819346,Dancingonthestars,3.39,2.3,23.0,30.0,False,,False,Best recent figure 30 is 23 lb below field average,False,8,0,23.0,,30.0
-2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_65380539,Lucky Larry,1.44,1.49,41.0,110.0,False,,False,,False,10,0,81.0,,110.0
-2026-12-10,rac_32307090712,5:30,2026-12-10T17:30:00+00:00,Chelmsford (AW),Flat,True,False,4,hrs_17394119036,One Nine Seven,20.21,16.0,4.5,4.7,False,,False,Best recent figure 39 is 10 lb below field average and top weight 133 lb,False,4,0,5.0,,4.7
-2026-12-10,rac_32307090712,5:30,2026-12-10T17:30:00+00:00,Chelmsford (AW),Flat,True,False,4,hrs_64167950,Hoosier,14.82,19.0,6.0,6.8,False,,True,"Best figure 59 (10 lb above field), prominent racer suits slow pace, trainer 6/13 in 14 days",False,1,1,7.5,,6.8
-2026-12-10,rac_32307090712,5:30,2026-12-10T17:30:00+00:00,Chelmsford (AW),Flat,True,False,4,hrs_65642437,Turbo Shandy,13.61,10.5,6.5,7.6,False,,False,Below-average figures and rating; hold-up style against a steady pace,False,3,0,4.5,,7.6
-2026-12-10,rac_32307090712,5:30,2026-12-10T17:30:00+00:00,Chelmsford (AW),Flat,True,False,4,hrs_64877274,Alfey Moon,51.36,45.0,1.73,1.88,False,,False,Hold-up horse in a race expected to be steadily run; winless in five and eighth last time,False,2,0,1.8,,1.88
-2026-12-10,rac_32307092649,6:00,2026-12-10T18:00:00+00:00,Chelmsford (AW),Flat,True,False,6,hrs_17394182659,Vallejo,51.44,50.76,1.73,1.85,False,,False,,True,3,0,1.4,,1.85
-2026-12-10,rac_32307092649,6:00,2026-12-10T18:00:00+00:00,Chelmsford (AW),Flat,True,False,6,hrs_17394173272,Idealise,10.39,12.0,9.0,9.0,False,,False,First-time cheekpieces from a stable 6/36 in 14 days,True,4,0,9.5,,9.0
-2026-12-10,rac_32307092649,6:00,2026-12-10T18:00:00+00:00,Chelmsford (AW),Flat,True,False,6,hrs_63840014,Speed Basilica,15.44,15.24,5.5,6.6,False,,False,,True,5,0,9.5,,6.4
-2026-12-10,rac_32307092649,6:00,2026-12-10T18:00:00+00:00,Chelmsford (AW),Flat,True,False,6,hrs_17396646225,Storm Bolt,2.47,2.0,34.0,50.0,False,,False,"Trainer 0 from 8 in last 14 days, debutant",True,2,0,29.0,,50.0
-2026-12-10,rac_32307092649,6:00,2026-12-10T18:00:00+00:00,Chelmsford (AW),Flat,True,False,6,hrs_60819409,Yellow Mission,19.12,18.87,4.5,5.2,False,,False,,True,1,1,5.5,,5.2
-2026-12-10,rac_32307092649,6:00,2026-12-10T18:00:00+00:00,Chelmsford (AW),Flat,True,False,6,hrs_65414531,Divine Concerto,1.15,1.13,67.0,190.0,False,,False,,True,6,0,126.0,,190.0
-2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_17394623848,Civilon,10.58,12.0,7.5,9.0,False,,False,Debut figure 62 is 16 lb above field average,True,4,0,10.0,,9.0
-2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_17396727579,Dubaian Knight,14.77,12.0,5.6,6.4,False,,False,"Trainer 0 from 11 in last 14 days, debutant",True,1,1,4.0,,6.4
-2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_17394503903,Joseph Banks,0.6,0.61,101.0,300.0,False,,False,,True,9,0,251.0,,300.0
-2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_17396728622,Mac's Pride,6.17,6.28,13.0,16.5,False,,False,,True,6,0,12.0,,16.5
-2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_17396729665,Pride's King,14.48,14.74,5.5,6.6,False,,False,,True,5,0,6.0,,6.6
-2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_17393461946,Time To Spare,0.6,0.61,101.0,300.0,False,,False,,True,8,0,126.0,,300.0
-2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_17396317680,Ice River,1.4,1.43,51.0,140.0,False,,False,,True,3,0,21.0,,140.0
-2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_17395557333,Perfect Pairs,11.15,9.5,7.0,8.6,False,,False,"Only run fig 35, 11 lb below field average",True,7,0,9.0,,8.6
-2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_17396730708,The Joy of Sax,12.3,12.52,6.5,8.0,False,,False,,True,11,0,5.0,,7.4
-2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_17393327399,What A Go I've Had,2.26,2.3,29.0,65.0,False,,False,,True,10,0,81.0,,65.0
-2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_64555659,Queens Bandit,25.68,28.0,3.0,3.75,True,BET,False,"Clear best figure (70) when second over course and trip, first-time blinkers",True,2,0,4.0,,3.75
-2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_52329578,R P McMurphy,8.48,10.0,10.0,11.0,False,,False,Trainer 6/23 in 14 days and winning figure 69 two runs back,False,5,0,11.0,,11.0
-2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_25412338,Solanna,8.35,11.0,9.75,11.5,False,,True,"Best figure 76 (12 lb above field), 6 lb above his mark, finished strongly when second last time",False,7,0,19.0,,11.5
-2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_34472991,Show Biz Kid,3.18,3.19,26.0,32.0,False,,False,,False,3,0,41.0,,32.0
-2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_50339779,American State,11.0,11.02,7.5,8.6,False,,False,,False,6,0,13.0,,8.6
-2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_17392002789,Train In Vain,12.83,9.0,6.0,7.8,False,,False,"Figures 9 lb below his mark, faded last time, winless in four",False,2,0,3.0,,7.8
-2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_56219436,Exotic Baby,23.69,23.74,3.5,3.95,True,BET,False,Won last time with career-best figure 67 and has won at this trip or further,False,1,1,3.5,,3.95
-2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_36529045,Super Hit,18.27,18.31,4.5,5.2,False,,False,,False,4,0,4.5,,5.2
-2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_56961548,Hexagonal,4.61,3.5,17.0,23.0,False,,False,"Ninth, seventh, ninth in last three and 43 days off",False,11,0,34.0,,23.0
-2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_59246852,La Mariposa,0.81,0.6,67.0,240.0,False,,False,"Figures 11 lb below her mark, tenth last time",False,9,0,301.0,,240.0
-2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_29918063,Forca Timao,2.66,3.5,34.0,36.0,False,,True,"Only habitual front-runner, may get an uncontested lead, 6 lb less than average",False,10,0,12.0,,36.0
-2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_46265422,Now U Have It,6.12,6.13,13.0,16.0,False,,False,,False,8,0,34.0,,16.0
-2026-12-10,rac_32307098460,7:30,2026-12-10T19:30:00+00:00,Chelmsford (AW),Flat,True,False,9,hrs_17395996436,Allthemcs,1.79,1.77,41.0,95.0,False,,False,,True,8,0,51.0,,95.0
-2026-12-10,rac_32307098460,7:30,2026-12-10T19:30:00+00:00,Chelmsford (AW),Flat,True,False,9,hrs_60752727,All You Can Be,34.26,33.94,2.38,2.8,False,,False,,True,1,1,2.5,,2.8
-2026-12-10,rac_32307098460,7:30,2026-12-10T19:30:00+00:00,Chelmsford (AW),Flat,True,False,9,hrs_59025379,Big Money,29.18,32.0,2.88,3.25,False,,False,"Three straight seconds with improving figures (65 last time), trainer 6/23 in 14 days",True,5,0,3.0,,3.25
-2026-12-10,rac_32307098460,7:30,2026-12-10T19:30:00+00:00,Chelmsford (AW),Flat,True,False,9,hrs_17394440280,Crack O'Nine,0.56,0.55,126.0,290.0,False,,False,,True,7,0,301.0,,290.0
-2026-12-10,rac_32307098460,7:30,2026-12-10T19:30:00+00:00,Chelmsford (AW),Flat,True,False,9,hrs_64488088,Lean d'Aislingean,13.1,12.98,6.0,7.8,False,,False,,True,2,0,4.5,,7.8
-2026-12-10,rac_32307098460,7:30,2026-12-10T19:30:00+00:00,Chelmsford (AW),Flat,True,False,9,hrs_17395998522,Micro Flame,0.92,0.91,67.0,200.0,False,,False,,True,9,0,251.0,,200.0
-2026-12-10,rac_32307098460,7:30,2026-12-10T19:30:00+00:00,Chelmsford (AW),Flat,True,False,9,hrs_17395635558,Quipster,0.47,0.47,151.0,370.0,False,,False,,True,6,0,301.0,,370.0
-2026-12-10,rac_32307098460,7:30,2026-12-10T19:30:00+00:00,Chelmsford (AW),Flat,True,False,9,hrs_7000000042,Annie Sioux,0.88,0.87,91.0,250.0,False,,False,,True,4,0,51.0,,250.0
-2026-12-10,rac_32307098460,7:30,2026-12-10T19:30:00+00:00,Chelmsford (AW),Flat,True,False,9,hrs_55947633,Nada Two,18.84,16.5,4.5,5.0,False,,False,"Only figure in data 59 when fifth last time, well below the market leaders",True,3,0,5.5,,5.0
-2026-12-10,rac_32307100397,8:00,2026-12-10T20:00:00+00:00,Chelmsford (AW),Flat,True,True,8,hrs_42912506,Asuka,29.32,32.0,3.0,3.25,True,BET,False,"Four wins in six, last two with figures 98 and 102, best in the field",False,5,0,3.75,,3.25
-2026-12-10,rac_32307100397,8:00,2026-12-10T20:00:00+00:00,Chelmsford (AW),Flat,True,True,8,hrs_47868632,Cosi Bello,17.63,19.0,5.0,5.5,False,,False,"Figure 100 when second last time, 9 lb above field average",False,3,0,3.25,,5.5
-2026-12-10,rac_32307100397,8:00,2026-12-10T20:00:00+00:00,Chelmsford (AW),Flat,True,True,8,hrs_51866360,Hard Endeavor,18.83,16.0,4.33,5.4,False,,False,Eighth last time and winless in six; trainer 0/3,False,2,0,4.5,,5.4
-2026-12-10,rac_32307100397,8:00,2026-12-10T20:00:00+00:00,Chelmsford (AW),Flat,True,True,8,hrs_28098266,Two Tempting,13.18,11.0,6.5,7.6,False,,False,Winless in last six,False,6,0,8.0,,7.4
-2026-12-10,rac_32307100397,8:00,2026-12-10T20:00:00+00:00,Chelmsford (AW),Flat,True,True,8,hrs_49821590,Advancing,10.45,11.12,9.0,9.0,False,,False,,False,4,0,7.5,,9.0
-2026-12-10,rac_32307100397,8:00,2026-12-10T20:00:00+00:00,Chelmsford (AW),Flat,True,True,8,hrs_35039599,Tarkhan,1.11,0.8,67.0,200.0,False,,False,"Figures 17 lb below his mark, four unplaced runs",False,7,0,201.0,,200.0
-2026-12-10,rac_32307100397,8:00,2026-12-10T20:00:00+00:00,Chelmsford (AW),Flat,True,True,8,hrs_54712287,Elan d'Or,6.59,7.01,13.0,15.5,False,,False,,False,1,1,12.0,,15.5
+2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_60819346,Dancingonthestars,3.39,2.3,23.0,30.0,False,,False,Best recent figure 30 is 23 lb below field average,False,8,0.0,23.0,,30.0
+2026-12-10,rac_32307088775,5:00,2026-12-10T17:00:00+00:00,Chelmsford (AW),Flat,True,True,12,hrs_65380539,Lucky Larry,1.44,1.49,41.0,110.0,False,,False,,False,10,0.0,81.0,,110.0
+2026-12-10,rac_32307090712,5:30,2026-12-10T17:30:00+00:00,Chelmsford (AW),Flat,True,False,4,hrs_17394119036,One Nine Seven,20.21,16.0,4.5,4.7,False,,False,Best recent figure 39 is 10 lb below field average and top weight 133 lb,False,4,0.0,5.0,,4.7
+2026-12-10,rac_32307090712,5:30,2026-12-10T17:30:00+00:00,Chelmsford (AW),Flat,True,False,4,hrs_64167950,Hoosier,14.82,19.0,6.0,6.8,False,,True,"Best figure 59 (10 lb above field), prominent racer suits slow pace, trainer 6/13 in 14 days",False,1,1.0,7.5,,6.8
+2026-12-10,rac_32307090712,5:30,2026-12-10T17:30:00+00:00,Chelmsford (AW),Flat,True,False,4,hrs_65642437,Turbo Shandy,13.61,10.5,6.5,7.6,False,,False,Below-average figures and rating; hold-up style against a steady pace,False,3,0.0,4.5,,7.6
+2026-12-10,rac_32307090712,5:30,2026-12-10T17:30:00+00:00,Chelmsford (AW),Flat,True,False,4,hrs_64877274,Alfey Moon,51.36,45.0,1.73,1.88,False,,False,Hold-up horse in a race expected to be steadily run; winless in five and eighth last time,False,2,0.0,1.8,,1.88
+2026-12-10,rac_32307092649,6:00,2026-12-10T18:00:00+00:00,Chelmsford (AW),Flat,True,False,6,hrs_17394182659,Vallejo,51.44,50.76,1.73,1.85,False,,False,,True,3,0.0,1.4,,1.85
+2026-12-10,rac_32307092649,6:00,2026-12-10T18:00:00+00:00,Chelmsford (AW),Flat,True,False,6,hrs_17394173272,Idealise,10.39,12.0,9.0,9.0,False,,False,First-time cheekpieces from a stable 6/36 in 14 days,True,4,0.0,9.5,,9.0
+2026-12-10,rac_32307092649,6:00,2026-12-10T18:00:00+00:00,Chelmsford (AW),Flat,True,False,6,hrs_63840014,Speed Basilica,15.44,15.24,5.5,6.6,False,,False,,True,5,0.0,9.5,,6.4
+2026-12-10,rac_32307092649,6:00,2026-12-10T18:00:00+00:00,Chelmsford (AW),Flat,True,False,6,hrs_17396646225,Storm Bolt,2.47,2.0,34.0,50.0,False,,False,"Trainer 0 from 8 in last 14 days, debutant",True,2,0.0,29.0,,50.0
+2026-12-10,rac_32307092649,6:00,2026-12-10T18:00:00+00:00,Chelmsford (AW),Flat,True,False,6,hrs_60819409,Yellow Mission,19.12,18.87,4.5,5.2,False,,False,,True,1,1.0,5.5,,5.2
+2026-12-10,rac_32307092649,6:00,2026-12-10T18:00:00+00:00,Chelmsford (AW),Flat,True,False,6,hrs_65414531,Divine Concerto,1.15,1.13,67.0,190.0,False,,False,,True,6,0.0,126.0,,190.0
+2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_17394623848,Civilon,10.58,12.0,7.5,9.0,False,,False,Debut figure 62 is 16 lb above field average,True,4,0.0,10.0,,9.0
+2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_17396727579,Dubaian Knight,14.77,12.0,5.6,6.4,False,,False,"Trainer 0 from 11 in last 14 days, debutant",True,1,1.0,4.0,,6.4
+2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_17394503903,Joseph Banks,0.6,0.61,101.0,300.0,False,,False,,True,9,0.0,251.0,,300.0
+2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_17396728622,Mac's Pride,6.17,6.28,13.0,16.5,False,,False,,True,6,0.0,12.0,,16.5
+2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_17396729665,Pride's King,14.48,14.74,5.5,6.6,False,,False,,True,5,0.0,6.0,,6.6
+2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_17393461946,Time To Spare,0.6,0.61,101.0,300.0,False,,False,,True,8,0.0,126.0,,300.0
+2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_17396317680,Ice River,1.4,1.43,51.0,140.0,False,,False,,True,3,0.0,21.0,,140.0
+2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_17395557333,Perfect Pairs,11.15,9.5,7.0,8.6,False,,False,"Only run fig 35, 11 lb below field average",True,7,0.0,9.0,,8.6
+2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_17396730708,The Joy of Sax,12.3,12.52,6.5,8.0,False,,False,,True,11,0.0,5.0,,7.4
+2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_17393327399,What A Go I've Had,2.26,2.3,29.0,65.0,False,,False,,True,10,0.0,81.0,,65.0
+2026-12-10,rac_32307094586,6:30,2026-12-10T18:30:00+00:00,Chelmsford (AW),Flat,True,False,11,hrs_64555659,Queens Bandit,25.68,28.0,3.0,3.75,True,BET,False,"Clear best figure (70) when second over course and trip, first-time blinkers",True,2,0.0,4.0,,3.75
+2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_52329578,R P McMurphy,8.48,10.0,10.0,11.0,False,,False,Trainer 6/23 in 14 days and winning figure 69 two runs back,False,5,0.0,11.0,,11.0
+2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_25412338,Solanna,8.35,11.0,9.75,11.5,False,,True,"Best figure 76 (12 lb above field), 6 lb above his mark, finished strongly when second last time",False,7,0.0,19.0,,11.5
+2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_34472991,Show Biz Kid,3.18,3.19,26.0,32.0,False,,False,,False,3,0.0,41.0,,32.0
+2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_50339779,American State,11.0,11.02,7.5,8.6,False,,False,,False,6,0.0,13.0,,8.6
+2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_17392002789,Train In Vain,12.83,9.0,6.0,7.8,False,,False,"Figures 9 lb below his mark, faded last time, winless in four",False,2,0.0,3.0,,7.8
+2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_56219436,Exotic Baby,23.69,23.74,3.5,3.95,True,BET,False,Won last time with career-best figure 67 and has won at this trip or further,False,1,1.0,3.5,,3.95
+2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_36529045,Super Hit,18.27,18.31,4.5,5.2,False,,False,,False,4,0.0,4.5,,5.2
+2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_56961548,Hexagonal,4.61,3.5,17.0,23.0,False,,False,"Ninth, seventh, ninth in last three and 43 days off",False,11,0.0,34.0,,23.0
+2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_59246852,La Mariposa,0.81,0.6,67.0,240.0,False,,False,"Figures 11 lb below her mark, tenth last time",False,9,0.0,301.0,,240.0
+2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_29918063,Forca Timao,2.66,3.5,34.0,36.0,False,,True,"Only habitual front-runner, may get an uncontested lead, 6 lb less than average",False,10,0.0,12.0,,36.0
+2026-12-10,rac_32307096523,7:00,2026-12-10T19:00:00+00:00,Chelmsford (AW),Flat,True,True,11,hrs_46265422,Now U Have It,6.12,6.13,13.0,16.0,False,,False,,False,8,0.0,34.0,,16.0
+2026-12-10,rac_32307098460,7:30,2026-12-10T19:30:00+00:00,Chelmsford (AW),Flat,True,False,9,hrs_17395996436,Allthemcs,1.79,1.77,41.0,95.0,False,,False,,True,8,0.0,51.0,,95.0
+2026-12-10,rac_32307098460,7:30,2026-12-10T19:30:00+00:00,Chelmsford (AW),Flat,True,False,9,hrs_60752727,All You Can Be,34.26,33.94,2.38,2.8,False,,False,,True,1,1.0,2.5,,2.8
+2026-12-10,rac_32307098460,7:30,2026-12-10T19:30:00+00:00,Chelmsford (AW),Flat,True,False,9,hrs_59025379,Big Money,29.18,32.0,2.88,3.25,False,,False,"Three straight seconds with improving figures (65 last time), trainer 6/23 in 14 days",True,5,0.0,3.0,,3.25
+2026-12-10,rac_32307098460,7:30,2026-12-10T19:30:00+00:00,Chelmsford (AW),Flat,True,False,9,hrs_17394440280,Crack O'Nine,0.56,0.55,126.0,290.0,False,,False,,True,7,0.0,301.0,,290.0
+2026-12-10,rac_32307098460,7:30,2026-12-10T19:30:00+00:00,Chelmsford (AW),Flat,True,False,9,hrs_64488088,Lean d'Aislingean,13.1,12.98,6.0,7.8,False,,False,,True,2,0.0,4.5,,7.8
+2026-12-10,rac_32307098460,7:30,2026-12-10T19:30:00+00:00,Chelmsford (AW),Flat,True,False,9,hrs_17395998522,Micro Flame,0.92,0.91,67.0,200.0,False,,False,,True,9,0.0,251.0,,200.0
+2026-12-10,rac_32307098460,7:30,2026-12-10T19:30:00+00:00,Chelmsford (AW),Flat,True,False,9,hrs_17395635558,Quipster,0.47,0.47,151.0,370.0,False,,False,,True,6,0.0,301.0,,370.0
+2026-12-10,rac_32307098460,7:30,2026-12-10T19:30:00+00:00,Chelmsford (AW),Flat,True,False,9,hrs_7000000042,Annie Sioux,0.88,0.87,91.0,250.0,False,,False,,True,4,0.0,51.0,,250.0
+2026-12-10,rac_32307098460,7:30,2026-12-10T19:30:00+00:00,Chelmsford (AW),Flat,True,False,9,hrs_55947633,Nada Two,18.84,16.5,4.5,5.0,False,,False,"Only figure in data 59 when fifth last time, well below the market leaders",True,3,0.0,5.5,,5.0
+2026-12-10,rac_32307100397,8:00,2026-12-10T20:00:00+00:00,Chelmsford (AW),Flat,True,True,8,hrs_42912506,Asuka,29.32,32.0,3.0,3.25,True,BET,False,"Four wins in six, last two with figures 98 and 102, best in the field",False,5,0.0,3.75,,3.25
+2026-12-10,rac_32307100397,8:00,2026-12-10T20:00:00+00:00,Chelmsford (AW),Flat,True,True,8,hrs_47868632,Cosi Bello,17.63,19.0,5.0,5.5,False,,False,"Figure 100 when second last time, 9 lb above field average",False,3,0.0,3.25,,5.5
+2026-12-10,rac_32307100397,8:00,2026-12-10T20:00:00+00:00,Chelmsford (AW),Flat,True,True,8,hrs_51866360,Hard Endeavor,18.83,16.0,4.33,5.4,False,,False,Eighth last time and winless in six; trainer 0/3,False,2,0.0,4.5,,5.4
+2026-12-10,rac_32307100397,8:00,2026-12-10T20:00:00+00:00,Chelmsford (AW),Flat,True,True,8,hrs_28098266,Two Tempting,13.18,11.0,6.5,7.6,False,,False,Winless in last six,False,6,0.0,8.0,,7.4
+2026-12-10,rac_32307100397,8:00,2026-12-10T20:00:00+00:00,Chelmsford (AW),Flat,True,True,8,hrs_49821590,Advancing,10.45,11.12,9.0,9.0,False,,False,,False,4,0.0,7.5,,9.0
+2026-12-10,rac_32307100397,8:00,2026-12-10T20:00:00+00:00,Chelmsford (AW),Flat,True,True,8,hrs_35039599,Tarkhan,1.11,0.8,67.0,200.0,False,,False,"Figures 17 lb below his mark, four unplaced runs",False,7,0.0,201.0,,200.0
+2026-12-10,rac_32307100397,8:00,2026-12-10T20:00:00+00:00,Chelmsford (AW),Flat,True,True,8,hrs_54712287,Elan d'Or,6.59,7.01,13.0,15.5,False,,False,,False,1,1.0,12.0,,15.5
 2026-12-10,rac_32307100397,8:00,2026-12-10T20:00:00+00:00,Chelmsford (AW),Flat,True,True,8,hrs_22828953,Fantastic Fox,2.89,3.07,29.0,38.0,False,,False,,False,,,,,38.0
-2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_32613483,Red Hat Eagle,32.59,28.0,2.5,2.8,False,,False,"Turned out only three days after winning under 141 lb, flagged as a concern by the comment",False,2,0,2.88,,2.7
-2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_36864919,Madame de Sevigne,9.27,10.58,7.5,12.0,False,,False,,False,4,0,6.0,,12.0
-2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_31069556,H Key Lails,2.77,3.16,26.0,38.0,False,,False,,False,11,0,21.0,,38.0
-2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_50965026,Spy Kingdom,1.34,1.0,51.0,120.0,False,,False,"Unplaced last three, figures 10 lb below his mark",False,7,0,81.0,,120.0
-2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_53269237,Musical Soldier,3.53,2.8,19.0,32.0,False,,False,Figures 10 lb below his mark and likely to be taken on for the lead,False,6,0,34.0,,32.0
-2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_30865681,Thankuappreciate,4.87,5.56,15.0,21.0,False,,False,,False,10,0,21.0,,21.0
-2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_35625009,Rey de La Batalla,7.71,8.8,10.0,12.5,False,,False,,False,8,0,6.0,,12.5
-2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_54494447,Because We Can,11.1,13.0,7.5,8.0,False,,False,"Figure 71 matches the favourite's best, 4 lb above his mark, consistent placings",False,9,0,6.5,,8.0
-2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_36386875,Flag Carrier,6.26,7.15,13.0,14.5,False,,False,,False,3,0,13.0,,14.5
-2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_42815010,Token Gesture,2.49,1.8,29.0,44.0,False,,False,"Figures 8 lb below mark, faded last time, trainer 0/14, contested lead",False,12,0,41.0,,44.0
-2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_46295683,Shades of May,5.6,6.39,13.0,18.0,False,,False,,False,5,0,21.0,,18.0
-2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_34471276,Didaar,3.49,3.99,21.0,29.0,False,,False,,False,13,0,11.0,,29.0
-2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_42615972,Tofino,1.98,2.26,34.0,65.0,False,,False,,False,14,0,81.0,,65.0
-2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_57102829,Cixi,7.01,5.5,10.0,16.0,False,,False,"Figures 6 lb below her mark, seventh last time",False,1,1,19.0,,16.0
+2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_32613483,Red Hat Eagle,32.59,28.0,2.5,2.8,False,,False,"Turned out only three days after winning under 141 lb, flagged as a concern by the comment",False,2,0.0,2.88,,2.7
+2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_36864919,Madame de Sevigne,9.27,10.58,7.5,12.0,False,,False,,False,4,0.0,6.0,,12.0
+2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_31069556,H Key Lails,2.77,3.16,26.0,38.0,False,,False,,False,11,0.0,21.0,,38.0
+2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_50965026,Spy Kingdom,1.34,1.0,51.0,120.0,False,,False,"Unplaced last three, figures 10 lb below his mark",False,7,0.0,81.0,,120.0
+2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_53269237,Musical Soldier,3.53,2.8,19.0,32.0,False,,False,Figures 10 lb below his mark and likely to be taken on for the lead,False,6,0.0,34.0,,32.0
+2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_30865681,Thankuappreciate,4.87,5.56,15.0,21.0,False,,False,,False,10,0.0,21.0,,21.0
+2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_35625009,Rey de La Batalla,7.71,8.8,10.0,12.5,False,,False,,False,8,0.0,6.0,,12.5
+2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_54494447,Because We Can,11.1,13.0,7.5,8.0,False,,False,"Figure 71 matches the favourite's best, 4 lb above his mark, consistent placings",False,9,0.0,6.5,,8.0
+2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_36386875,Flag Carrier,6.26,7.15,13.0,14.5,False,,False,,False,3,0.0,13.0,,14.5
+2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_42815010,Token Gesture,2.49,1.8,29.0,44.0,False,,False,"Figures 8 lb below mark, faded last time, trainer 0/14, contested lead",False,12,0.0,41.0,,44.0
+2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_46295683,Shades of May,5.6,6.39,13.0,18.0,False,,False,,False,5,0.0,21.0,,18.0
+2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_34471276,Didaar,3.49,3.99,21.0,29.0,False,,False,,False,13,0.0,11.0,,29.0
+2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_42615972,Tofino,1.98,2.26,34.0,65.0,False,,False,,False,14,0.0,81.0,,65.0
+2026-12-10,rac_32307102334,8:30,2026-12-10T20:30:00+00:00,Chelmsford (AW),Flat,True,True,14,hrs_57102829,Cixi,7.01,5.5,10.0,16.0,False,,False,"Figures 6 lb below her mark, seventh last time",False,1,1.0,19.0,,16.0
+2026-12-11,rac_32307251483,11:20,2026-12-11T11:20:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_40095678,Paul Collins,6.23,5.2,13.0,16.5,False,,False,"Trainer 0/10 in 14 days, 71 days off",False,,,,,16.5
+2026-12-11,rac_32307251483,11:20,2026-12-11T11:20:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_51766253,Blazing Duke,5.27,4.3,15.0,20.0,False,,False,"Jumping mistakes in 3 of last 3, trainer cold 1/24, ninth last time",False,,,,,20.0
+2026-12-11,rac_32307251483,11:20,2026-12-11T11:20:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_28707063,Hellfire Princess,3.57,4.86,23.0,29.0,False,,False,,False,,,,,29.0
+2026-12-11,rac_32307251483,11:20,2026-12-11T11:20:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_50667057,Diamond White,7.67,10.0,12.0,12.0,False,,True,"First-time tongue strap/cheekpieces, best figure 102 is 6 lb above field, won two starts back",False,,,,,12.0
+2026-12-11,rac_32307251483,11:20,2026-12-11T11:20:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_41052900,Kadjar des Mottes,16.97,23.12,5.0,5.7,False,,False,,False,,,,,5.7
+2026-12-11,rac_32307251483,11:20,2026-12-11T11:20:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_57909621,Tails of Gold,3.84,3.2,21.0,28.0,False,,False,Returns from 264-day break,False,,,,,28.0
+2026-12-11,rac_32307251483,11:20,2026-12-11T11:20:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_45855355,Soldier In Mayo,23.47,20.0,3.5,4.2,False,,False,"Fell last time, first run over hurdles, jumping mistakes in 2 of last 4; lone lead partly offsets",False,,,,,4.2
+2026-12-11,rac_32307251483,11:20,2026-12-11T11:20:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_412712104,Built By Rossies,1.73,2.36,46.0,65.0,False,,False,,False,,,,,65.0
+2026-12-11,rac_32307251483,11:20,2026-12-11T11:20:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_38466190,Jacksbar,4.37,5.95,19.0,24.0,False,,False,,False,,,,,24.0
+2026-12-11,rac_32307251483,11:20,2026-12-11T11:20:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_57439228,Thesoldiersminit,26.88,21.0,3.25,3.5,True,SKIP,False,Rated 11 lb below field average with figures below the field and jumping errors; trainer 0/5,False,,,,,3.5
+2026-12-11,rac_32307222428,11:40,2026-12-11T11:40:00+00:00,Doncaster,Jumps,False,False,8,hrs_55061979,Adel,24.7,27.07,3.5,3.95,False,,False,,True,,,,,3.95
+2026-12-11,rac_32307222428,11:40,2026-12-11T11:40:00+00:00,Doncaster,Jumps,False,False,8,hrs_17392925844,Beau Chastang,6.42,7.04,13.5,16.0,False,,False,,True,,,,,16.0
+2026-12-11,rac_32307222428,11:40,2026-12-11T11:40:00+00:00,Doncaster,Jumps,False,False,8,hrs_57878023,Darius Dark,30.87,26.0,2.88,3.05,False,,False,First run over hurdles and model only 9.0%,True,,,,,3.05
+2026-12-11,rac_32307222428,11:40,2026-12-11T11:40:00+00:00,Doncaster,Jumps,False,False,8,hrs_63422576,Diligo,3.82,3.0,23.0,27.0,False,,False,"Back from a 217-day break, trainer 0/13 in 14 days, first run over hurdles",True,,,,,27.0
+2026-12-11,rac_32307222428,11:40,2026-12-11T11:40:00+00:00,Doncaster,Jumps,False,False,8,hrs_55948228,James Choice,3.31,3.63,26.0,30.0,False,,False,,True,,,,,30.0
+2026-12-11,rac_32307222428,11:40,2026-12-11T11:40:00+00:00,Doncaster,Jumps,False,False,8,hrs_59429671,Reveur,7.68,6.5,11.0,13.0,False,,False,Hold-up horse in a race expected to be slowly run; first run over hurdles,True,,,,,13.0
+2026-12-11,rac_32307222428,11:40,2026-12-11T11:40:00+00:00,Doncaster,Jumps,False,False,8,hrs_17391709706,Emberelle,7.08,7.76,11.0,15.5,False,,False,,True,,,,,15.5
+2026-12-11,rac_32307222428,11:40,2026-12-11T11:40:00+00:00,Doncaster,Jumps,False,False,8,hrs_58283043,Kelly Burn,16.11,19.0,5.0,6.4,False,,False,"Only runner with hurdle form: 2nd at Warwick (fig 101), finished strongly; trainer 22/92 in 14 days",True,,,,,6.4
+2026-12-11,rac_32307617576,11:50,2026-12-11T11:50:00+00:00,Bangor-on-Dee,Jumps,False,False,12,hrs_58196558,Turbocharged,35.64,39.0,2.2,2.58,False,,False,"Best figure 116 is 10 lb above field average, trainer 22/92 in 14 days, unbeaten in last two",True,,,,,2.58
+2026-12-11,rac_32307617576,11:50,2026-12-11T11:50:00+00:00,Bangor-on-Dee,Jumps,False,False,12,hrs_17394921103,Debrave Soldier,0.82,0.8,126.0,160.0,False,,False,,True,,,,,160.0
+2026-12-11,rac_32307617576,11:50,2026-12-11T11:50:00+00:00,Bangor-on-Dee,Jumps,False,False,12,hrs_58843967,Ercall Fox,2.41,1.9,23.0,65.0,False,,False,Returns from 315-day break and fell last time,True,,,,,65.0
+2026-12-11,rac_32307617576,11:50,2026-12-11T11:50:00+00:00,Bangor-on-Dee,Jumps,False,False,12,hrs_17393841598,Gift From Derrick,1.44,1.4,34.0,250.0,False,,False,,True,,,,,250.0
+2026-12-11,rac_32307617576,11:50,2026-12-11T11:50:00+00:00,Bangor-on-Dee,Jumps,False,False,12,hrs_61910660,Jersey Tex,0.23,0.22,201.0,1000.0,False,,False,,True,,,,,1000.0
+2026-12-11,rac_32307617576,11:50,2026-12-11T11:50:00+00:00,Bangor-on-Dee,Jumps,False,False,12,hrs_17395919254,Lord des Fresnes,1.23,1.2,67.0,130.0,False,,False,,True,,,,,130.0
+2026-12-11,rac_32307617576,11:50,2026-12-11T11:50:00+00:00,Bangor-on-Dee,Jumps,False,False,12,hrs_17395939071,Mahbury,0.5,0.49,126.0,300.0,False,,False,,True,,,,,300.0
+2026-12-11,rac_32307617576,11:50,2026-12-11T11:50:00+00:00,Bangor-on-Dee,Jumps,False,False,12,hrs_17395478065,Matudi La Colmine,6.09,5.0,9.5,22.0,False,,False,Returns from 236-day break,True,,,,,22.0
+2026-12-11,rac_32307617576,11:50,2026-12-11T11:50:00+00:00,Bangor-on-Dee,Jumps,False,False,12,hrs_61750150,Pluto Star,1.28,1.0,61.0,130.0,False,,False,"Best figure 14 lb below field average, trainer 0/10, first hurdles run",True,,,,,130.0
+2026-12-11,rac_32307617576,11:50,2026-12-11T11:50:00+00:00,Bangor-on-Dee,Jumps,False,False,12,hrs_50221304,Rices Pool,49.04,47.71,1.67,1.81,False,,False,,True,,,,,1.81
+2026-12-11,rac_32307617576,11:50,2026-12-11T11:50:00+00:00,Bangor-on-Dee,Jumps,False,False,12,hrs_17396033984,Artemis Moon,0.64,0.62,81.0,340.0,False,,False,,True,,,,,340.0
+2026-12-11,rac_32307617576,11:50,2026-12-11T11:50:00+00:00,Bangor-on-Dee,Jumps,False,False,12,hrs_52055920,Vale of Tears,0.68,0.66,67.0,390.0,False,,False,,True,,,,,390.0
+2026-12-11,rac_32307212743,12:05,2026-12-11T12:05:00+00:00,Cheltenham,Jumps,False,False,6,hrs_50188859,Cooltobecareless,25.15,28.0,3.5,3.95,False,,False,"Form 1-3-1, trainer 22/92 in 14 days, finished strongly last time (+6.0%)",False,,,,,3.95
+2026-12-11,rac_32307212743,12:05,2026-12-11T12:05:00+00:00,Cheltenham,Jumps,False,False,6,hrs_58534819,No Way Jay,4.56,4.97,19.0,23.0,False,,False,,False,,,,,22.0
+2026-12-11,rac_32307212743,12:05,2026-12-11T12:05:00+00:00,Cheltenham,Jumps,False,False,6,hrs_57942038,Saint Jeannais,8.76,11.0,10.0,11.5,False,,True,"Best recent figure 130, 8 lb above field average",False,,,,,11.5
+2026-12-11,rac_32307212743,12:05,2026-12-11T12:05:00+00:00,Cheltenham,Jumps,False,False,6,hrs_17395398797,Crookhaven,9.66,10.53,9.0,10.5,False,,False,,False,,,,,10.5
+2026-12-11,rac_32307212743,12:05,2026-12-11T12:05:00+00:00,Cheltenham,Jumps,False,False,6,hrs_49577997,Lion Rose Sivola,6.59,5.5,13.0,15.5,False,,False,Fell last time out at Cheltenham,False,,,,,15.5
+2026-12-11,rac_32307212743,12:05,2026-12-11T12:05:00+00:00,Cheltenham,Jumps,False,False,6,hrs_62582072,Roccontier,45.28,40.0,2.0,2.16,False,,False,Returns from a 271-day break with only 1 run in data; lone-lead pace edge only partly offsets,False,,,,,2.16
+2026-12-11,rac_32307224365,12:15,2026-12-11T12:15:00+00:00,Doncaster,Jumps,False,True,8,hrs_37987880,Norah's Legacy,2.54,2.0,29.0,48.0,False,,False,Returns from a 666-day break,False,,,,,48.0
+2026-12-11,rac_32307224365,12:15,2026-12-11T12:15:00+00:00,Doncaster,Jumps,False,True,8,hrs_34860210,Shadow Chaser,4.42,4.72,17.0,26.0,False,,False,,False,,,,,26.0
+2026-12-11,rac_32307224365,12:15,2026-12-11T12:15:00+00:00,Doncaster,Jumps,False,True,8,hrs_52267236,Drumlee Orders,19.26,20.55,4.5,5.0,False,,False,,False,,,,,5.0
+2026-12-11,rac_32307224365,12:15,2026-12-11T12:15:00+00:00,Doncaster,Jumps,False,True,8,hrs_46483066,Gone Country,18.42,23.0,4.5,5.4,False,,False,"3 wins in last 5, recent figures 86/92 above field average, trainer 2/6 in 14 days, model 27.2%",False,,,,,5.4
+2026-12-11,rac_32307224365,12:15,2026-12-11T12:15:00+00:00,Doncaster,Jumps,False,True,8,hrs_64621466,Moi Mon Vieux,15.9,16.96,5.5,6.0,False,,False,,False,,,,,6.0
+2026-12-11,rac_32307224365,12:15,2026-12-11T12:15:00+00:00,Doncaster,Jumps,False,True,8,hrs_58900359,Popalot,7.24,5.8,13.0,12.5,False,,False,Held up in an expected steady pace and faded last time (-3.4%),False,,,,,12.5
+2026-12-11,rac_32307224365,12:15,2026-12-11T12:15:00+00:00,Doncaster,Jumps,False,True,8,hrs_48953142,Luckie Devil,24.75,19.0,3.5,3.85,True,SKIP,False,"Pulled up 2 of last 5, figures and rating well below the field average",False,,,,,3.85
+2026-12-11,rac_32307224365,12:15,2026-12-11T12:15:00+00:00,Doncaster,Jumps,False,True,8,hrs_48700470,Bouboule,7.47,7.97,11.0,13.5,False,,False,,False,,,,,13.5
+2026-12-11,rac_32307253420,12:25,2026-12-11T12:25:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_58412179,Eastern Fire,32.34,35.0,2.38,3.0,False,,False,"Best figure 116 tops the field (10 lb above average), won last time, trainer 22/92",True,,,,,3.0
+2026-12-11,rac_32307253420,12:25,2026-12-11T12:25:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_45982272,City of London,6.6,5.0,9.5,19.0,False,,False,Returns from 735-day break,True,,,,,19.0
+2026-12-11,rac_32307253420,12:25,2026-12-11T12:25:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_63171570,Emral Bridge,1.62,1.59,41.0,120.0,False,,False,,True,,,,,120.0
+2026-12-11,rac_32307253420,12:25,2026-12-11T12:25:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_17393499494,Hive Runner,1.93,1.9,34.0,65.0,False,,False,,True,,,,,65.0
+2026-12-11,rac_32307253420,12:25,2026-12-11T12:25:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_64522990,Ja Klipdrift,0.37,0.36,151.0,980.0,False,,False,,True,,,,,980.0
+2026-12-11,rac_32307253420,12:25,2026-12-11T12:25:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_17396782858,Julienas,4.24,4.17,17.0,29.0,False,,False,,True,,,,,29.0
+2026-12-11,rac_32307253420,12:25,2026-12-11T12:25:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_17394107563,Oatsoeasy,50.92,50.04,1.67,1.76,False,,False,,True,,,,,1.75
+2026-12-11,rac_32307253420,12:25,2026-12-11T12:25:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_17395616784,Our Rarest Hour,0.26,0.26,201.0,980.0,False,,False,,True,,,,,980.0
+2026-12-11,rac_32307253420,12:25,2026-12-11T12:25:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_48853756,Petit Galet,0.37,0.36,201.0,370.0,False,,False,,True,,,,,370.0
+2026-12-11,rac_32307253420,12:25,2026-12-11T12:25:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_64967903,Anniespatient,0.97,0.95,81.0,190.0,False,,False,,True,,,,,190.0
+2026-12-11,rac_32307253420,12:25,2026-12-11T12:25:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_63104776,She Can Run,0.38,0.37,201.0,360.0,False,,False,,True,,,,,360.0
+2026-12-11,rac_32307214680,12:40,2026-12-11T12:40:00+00:00,Cheltenham,Jumps,False,False,4,hrs_44975007,Bossman Jack,59.24,52.0,1.57,1.65,False,,False,"Jumping mistakes mentioned in 5 of last 5 runs, only one chase run",False,,,,,1.65
+2026-12-11,rac_32307214680,12:40,2026-12-11T12:40:00+00:00,Cheltenham,Jumps,False,False,4,hrs_34961836,Potters Charm,25.53,30.0,3.5,3.95,False,,False,"Best recent figure 142, 16 lb above field average; prominent style suits slow pace",False,,,,,3.95
+2026-12-11,rac_32307214680,12:40,2026-12-11T12:40:00+00:00,Cheltenham,Jumps,False,False,4,hrs_412693491,Kaka's Cousin,4.71,3.8,19.0,23.0,False,,False,"OR 127, 14 lb below field average; best figure 15 lb below",False,,,,,23.0
+2026-12-11,rac_32307214680,12:40,2026-12-11T12:40:00+00:00,Cheltenham,Jumps,False,False,4,hrs_40786515,Koktail Brut,10.52,14.2,8.5,9.6,False,,False,,False,,,,,9.6
+2026-12-11,rac_32307226302,12:50,2026-12-11T12:50:00+00:00,Doncaster,Jumps,False,True,6,hrs_45855369,Shabalko d'Herm,24.15,20.0,3.75,4.0,False,,False,Habitual leader likely to be taken on; recent figures 6 lb below his mark,False,,,,,4.0
+2026-12-11,rac_32307226302,12:50,2026-12-11T12:50:00+00:00,Doncaster,Jumps,False,True,6,hrs_36970423,Torrent,6.56,5.5,13.0,16.0,False,,False,"Pulled up last time, 9 lb high in the weights, trainer 0/8, likely to be taken on for the lead",False,,,,,16.0
+2026-12-11,rac_32307226302,12:50,2026-12-11T12:50:00+00:00,Doncaster,Jumps,False,True,6,hrs_38305218,Admiral Stewart,20.33,24.5,4.33,5.0,False,,False,,False,,,,,5.0
+2026-12-11,rac_32307226302,12:50,2026-12-11T12:50:00+00:00,Doncaster,Jumps,False,True,6,hrs_51831773,Firm But Fair,25.29,27.0,3.5,3.9,True,BET,False,"Consistent form, model 23.3% backs the market, and the pace should suit; no specific negative",False,,,,,3.9
+2026-12-11,rac_32307226302,12:50,2026-12-11T12:50:00+00:00,Doncaster,Jumps,False,True,6,hrs_34652597,Gasmani,11.62,14.0,8.0,8.4,False,,False,,False,,,,,8.4
+2026-12-11,rac_32307226302,12:50,2026-12-11T12:50:00+00:00,Doncaster,Jumps,False,True,6,hrs_51123751,Breezethroughlife,12.05,9.0,7.5,8.2,False,,False,"Best figure 16 lb below the field average, 8 lb high in the weights, trainer 0/8, faded last time, likely to be taken on for the lead",False,,,,,8.2
+2026-12-11,rac_32307255357,1:00,2026-12-11T13:00:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_48644533,Jukebox King,14.08,22.52,6.0,6.8,False,,False,,False,,,,,6.8
+2026-12-11,rac_32307255357,1:00,2026-12-11T13:00:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_40332565,Anariza,15.41,13.0,5.5,6.2,False,,False,Trainer 0/21 in last 14 days,False,,,,,6.2
+2026-12-11,rac_32307255357,1:00,2026-12-11T13:00:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_34571236,Fortified Fortune,3.4,2.8,26.0,30.0,False,,False,Returns from 761-day break,False,,,,,30.0
+2026-12-11,rac_32307255357,1:00,2026-12-11T13:00:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_41814017,Maccarellu,6.93,6.0,12.0,15.0,False,,False,"First run over fences, sixth in each of last three",False,,,,,14.5
+2026-12-11,rac_32307255357,1:00,2026-12-11T13:00:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_29748964,Dj Pete,3.74,5.98,23.0,26.0,False,,False,,False,,,,,26.0
+2026-12-11,rac_32307255357,1:00,2026-12-11T13:00:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_22689072,Fay Ce Que Voudras,10.39,13.0,7.5,9.8,False,,True,"Four wins in last five including last time out, won at this trip",False,,,,,9.8
+2026-12-11,rac_32307255357,1:00,2026-12-11T13:00:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_39259990,El Rayo,6.84,5.5,12.0,14.5,False,,False,Returns from 609-day break,False,,,,,14.5
+2026-12-11,rac_32307255357,1:00,2026-12-11T13:00:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_50401673,Blue Sky Dreaming,10.01,8.0,8.0,10.0,False,,False,"First run over fences, trainer 0/14, beaten in last two",False,,,,,10.0
+2026-12-11,rac_32307255357,1:00,2026-12-11T13:00:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_24494561,Clonakilty,1.5,1.2,51.0,75.0,False,,False,"202 days off, trainer 0/11, faded 8.9% last run",False,,,,,75.0
+2026-12-11,rac_32307255357,1:00,2026-12-11T13:00:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_40095937,Babatunde,27.69,22.0,3.0,3.5,True,SKIP,False,"Winless in five, 45-day break and OR 6 lb below field; only one run in model data",False,,,,,3.5
+2026-12-11,rac_32307216617,1:15,2026-12-11T13:15:00+00:00,Cheltenham,Jumps,False,True,6,hrs_35499457,Gibbs Island,10.5,7.5,8.0,9.8,False,,False,"Recent figures 14 lb below mark, poor form, top weight 166 lb, hold-up into steady pace",False,,,,,9.8
+2026-12-11,rac_32307216617,1:15,2026-12-11T13:15:00+00:00,Cheltenham,Jumps,False,True,6,hrs_36515808,Continuance,18.86,16.5,4.5,5.4,False,,False,Trainer 0/9 in last 14 days and 49 days off,False,,,,,5.4
+2026-12-11,rac_32307216617,1:15,2026-12-11T13:15:00+00:00,Cheltenham,Jumps,False,True,6,hrs_45950674,Without Burlington,4.8,5.88,17.0,22.0,False,,False,,False,,,,,22.0
+2026-12-11,rac_32307216617,1:15,2026-12-11T13:15:00+00:00,Cheltenham,Jumps,False,True,6,hrs_58099503,Made In Reugny,36.43,44.62,2.5,2.64,False,,False,,False,,,,,2.62
+2026-12-11,rac_32307216617,1:15,2026-12-11T13:15:00+00:00,Cheltenham,Jumps,False,True,6,hrs_51766309,Lexington Wood,23.48,20.5,3.75,4.2,False,,False,Hold-up horse in a steady-pace race; comment flags 158 lb off 122,False,,,,,4.2
+2026-12-11,rac_32307216617,1:15,2026-12-11T13:15:00+00:00,Cheltenham,Jumps,False,True,6,hrs_40819548,King's Scholar,5.94,5.0,15.0,16.5,False,,False,Comment notes form slide 2-4-6,False,,,,,16.5
+2026-12-11,rac_32307228239,1:25,2026-12-11T13:25:00+00:00,Doncaster,Jumps,False,True,6,hrs_39431742,Supreme George,18.2,14.0,4.5,5.8,False,,False,"Recent figures 10 lb below his mark, faded badly last time (-12.2%), jumping mistakes in 2 of last 5",False,,,,,5.8
+2026-12-11,rac_32307228239,1:25,2026-12-11T13:25:00+00:00,Doncaster,Jumps,False,True,6,hrs_21387275,Yes Indeed,5.35,6.0,17.0,18.5,False,,False,First-time blinkers,False,,,,,18.5
+2026-12-11,rac_32307228239,1:25,2026-12-11T13:25:00+00:00,Doncaster,Jumps,False,True,6,hrs_37987957,Touquet,16.8,13.0,5.5,5.8,False,,False,"Recent figures 22 lb below his mark, 8th of 8 last time and faded, jumping mistakes",False,,,,,5.8
+2026-12-11,rac_32307228239,1:25,2026-12-11T13:25:00+00:00,Doncaster,Jumps,False,True,6,hrs_35512659,Granny Hawkins,16.57,20.0,5.5,5.9,False,,False,"Best figure 105 is 10 lb above the field average (3rd at Huntingdon over fences), fit after 18 days",False,,,,,5.9
+2026-12-11,rac_32307228239,1:25,2026-12-11T13:25:00+00:00,Doncaster,Jumps,False,True,6,hrs_47837342,Killycarn,20.95,18.0,4.33,4.7,False,,False,"Returns from a 232-day break, on his first run over fences",False,,,,,4.7
+2026-12-11,rac_32307228239,1:25,2026-12-11T13:25:00+00:00,Doncaster,Jumps,False,True,6,hrs_48818952,Midnight View,22.13,19.0,4.0,4.5,True,SKIP,False,Figures below the field average and only one good run in his last three,False,,,,,4.5
+2026-12-11,rac_32307259231,1:35,2026-12-11T13:35:00+00:00,Bangor-on-Dee,Jumps,False,True,8,hrs_35054789,Phantomofthepoints,4.78,3.8,19.0,20.0,False,,False,"First run over fences, figures 8 lb below mark, faded last time",False,,,,,20.0
+2026-12-11,rac_32307259231,1:35,2026-12-11T13:35:00+00:00,Bangor-on-Dee,Jumps,False,True,8,hrs_29156792,Major Fortune,28.55,31.0,3.0,3.45,True,BET,False,"Won last time with best figure in the field, looks well handicapped, trainer in form",False,,,,,3.45
+2026-12-11,rac_32307259231,1:35,2026-12-11T13:35:00+00:00,Bangor-on-Dee,Jumps,False,True,8,hrs_33177277,Big City Roller,10.4,10.26,8.5,9.4,False,,False,,False,,,,,9.4
+2026-12-11,rac_32307259231,1:35,2026-12-11T13:35:00+00:00,Bangor-on-Dee,Jumps,False,True,8,hrs_41052228,Quay Item,23.23,22.91,3.75,4.2,False,,False,,False,,,,,4.2
+2026-12-11,rac_32307259231,1:35,2026-12-11T13:35:00+00:00,Bangor-on-Dee,Jumps,False,True,8,hrs_32472671,Jupiter Allen,11.95,11.79,7.5,8.2,False,,False,,False,,,,,8.2
+2026-12-11,rac_32307259231,1:35,2026-12-11T13:35:00+00:00,Bangor-on-Dee,Jumps,False,True,8,hrs_29312871,Bucksy des Epeires,9.72,9.59,9.0,10.0,False,,False,,False,,,,,10.0
+2026-12-11,rac_32307259231,1:35,2026-12-11T13:35:00+00:00,Bangor-on-Dee,Jumps,False,True,8,hrs_35150283,Aboutdamntime,7.16,6.5,12.0,14.0,False,,False,"Trainer 1/24, OR 6 lb below field, pulled up in 2 of last 5",False,,,,,13.5
+2026-12-11,rac_32307259231,1:35,2026-12-11T13:35:00+00:00,Bangor-on-Dee,Jumps,False,True,8,hrs_29227114,In The Trenches,4.22,4.16,21.0,24.0,False,,False,,False,,,,,24.0
+2026-12-11,rac_32307615639,1:50,2026-12-11T13:50:00+00:00,Cheltenham,Jumps,False,True,6,hrs_50401876,Emid'io Pepe,31.4,34.0,2.88,3.15,False,,False,"Best figure and OR 140, 13 lb above field average; trainer 22/92 in 14 days",False,,,,,3.15
+2026-12-11,rac_32307615639,1:50,2026-12-11T13:50:00+00:00,Cheltenham,Jumps,False,True,6,hrs_29012753,Helnwein,9.52,7.0,9.5,10.5,False,,False,"Trainer 0/14 in 14 days, first run over fences, 8th last time",False,,,,,10.5
+2026-12-11,rac_32307615639,1:50,2026-12-11T13:50:00+00:00,Cheltenham,Jumps,False,True,6,hrs_41052298,De Temps En Temps,21.84,17.5,4.33,4.4,False,,False,"Trainer 0/9 in 14 days, hold-up into steady pace, best figure 4 lb below average",False,,,,,4.4
+2026-12-11,rac_32307615639,1:50,2026-12-11T13:50:00+00:00,Cheltenham,Jumps,False,True,6,hrs_35137081,Kingston James,4.72,3.5,19.0,21.0,False,,False,Returns from a 609-day absence,False,,,,,21.0
+2026-12-11,rac_32307615639,1:50,2026-12-11T13:50:00+00:00,Cheltenham,Jumps,False,True,6,hrs_45855740,Larzac,17.97,16.0,5.0,5.6,False,,False,Trainer 0/8 in last 14 days,False,,,,,5.6
+2026-12-11,rac_32307615639,1:50,2026-12-11T13:50:00+00:00,Cheltenham,Jumps,False,True,6,hrs_47837363,Doctors Hill,14.56,16.0,6.0,7.0,False,,False,"Won last time, finished strongly (+4.4%), 13-day turnaround, carries 6 lb less than average",False,,,,,7.0
+2026-12-11,rac_32307230176,2:00,2026-12-11T14:00:00+00:00,Doncaster,Jumps,False,True,7,hrs_29117102,Kamsinas,2.62,2.95,29.0,44.0,False,,False,,False,,,,,44.0
+2026-12-11,rac_32307230176,2:00,2026-12-11T14:00:00+00:00,Doncaster,Jumps,False,True,7,hrs_57654632,Hillberry Hill,46.87,42.0,1.83,2.06,False,,False,Jumping mistakes in 2 of last 3 runs; model only 27.0%,False,,,,,2.04
+2026-12-11,rac_32307230176,2:00,2026-12-11T14:00:00+00:00,Doncaster,Jumps,False,True,7,hrs_31395378,My Chiquita,6.23,8.5,13.0,17.0,False,,True,"Best figure 125 is the top recent figure here, trainer 3/5 in 14 days, finished strongly last time",False,,,,,17.0
+2026-12-11,rac_32307230176,2:00,2026-12-11T14:00:00+00:00,Doncaster,Jumps,False,True,7,hrs_41378407,Smokeringinthedark,10.01,11.26,8.5,9.8,False,,False,,False,,,,,9.8
+2026-12-11,rac_32307230176,2:00,2026-12-11T14:00:00+00:00,Doncaster,Jumps,False,True,7,hrs_41190429,North of Richmond,13.91,15.65,6.0,7.2,False,,False,,False,,,,,7.2
+2026-12-11,rac_32307230176,2:00,2026-12-11T14:00:00+00:00,Doncaster,Jumps,False,True,7,hrs_29593011,Cuban Court,10.35,11.64,8.5,9.4,False,,False,,False,,,,,9.4
+2026-12-11,rac_32307230176,2:00,2026-12-11T14:00:00+00:00,Doncaster,Jumps,False,True,7,hrs_49757806,Cavalier du Luy,10.01,8.0,8.5,9.8,False,,False,Best figure 105 is 14 lb below the field average; pulled up 2 runs back,False,,,,,9.8
+2026-12-11,rac_32307257294,2:10,2026-12-11T14:10:00+00:00,Bangor-on-Dee,Jumps,False,True,11,hrs_37476579,Billytherealbigred,12.84,9.5,6.5,7.6,False,,False,"Returns from 650-day break, yard 1/24",False,,,,,7.6
+2026-12-11,rac_32307257294,2:10,2026-12-11T14:10:00+00:00,Bangor-on-Dee,Jumps,False,True,11,hrs_37905770,Excelero,9.86,12.75,8.5,10.0,False,,False,,False,,,,,10.0
+2026-12-11,rac_32307257294,2:10,2026-12-11T14:10:00+00:00,Bangor-on-Dee,Jumps,False,True,11,hrs_18715319,Gunsight Ridge,1.56,2.02,51.0,65.0,False,,False,,False,,,,,65.0
+2026-12-11,rac_32307257294,2:10,2026-12-11T14:10:00+00:00,Bangor-on-Dee,Jumps,False,True,11,hrs_37807133,Kap Ouest,18.07,15.5,4.5,5.5,True,SKIP,False,280-day absence and lightly raced make fitness a doubt,False,,,,,5.5
+2026-12-11,rac_32307257294,2:10,2026-12-11T14:10:00+00:00,Bangor-on-Dee,Jumps,False,True,11,hrs_39547718,He's Bresilian,15.91,14.5,5.5,5.9,False,,False,Habitual leader likely to be taken on in a strong pace,False,,,,,5.9
+2026-12-11,rac_32307257294,2:10,2026-12-11T14:10:00+00:00,Bangor-on-Dee,Jumps,False,True,11,hrs_26692575,Petit Tonnerre,2.83,3.66,29.0,36.0,False,,False,,False,,,,,36.0
+2026-12-11,rac_32307257294,2:10,2026-12-11T14:10:00+00:00,Bangor-on-Dee,Jumps,False,True,11,hrs_49577857,Tales of Bravery,8.51,11.01,10.0,11.5,False,,False,,False,,,,,11.5
+2026-12-11,rac_32307257294,2:10,2026-12-11T14:10:00+00:00,Bangor-on-Dee,Jumps,False,True,11,hrs_31965255,Royal Mer,3.25,4.0,26.0,30.0,False,,False,"Two wins and a third in last three, won at this trip",False,,,,,30.0
+2026-12-11,rac_32307257294,2:10,2026-12-11T14:10:00+00:00,Bangor-on-Dee,Jumps,False,True,11,hrs_28014091,Cossack Chach,3.91,5.06,23.0,25.0,False,,False,,False,,,,,25.0
+2026-12-11,rac_32307257294,2:10,2026-12-11T14:10:00+00:00,Bangor-on-Dee,Jumps,False,True,11,hrs_47345284,Sweeper System,11.73,12.5,7.0,8.6,False,,False,"Won last two with figures improving to 115, hold-up style suits contested pace",False,,,,,8.6
+2026-12-11,rac_32307257294,2:10,2026-12-11T14:10:00+00:00,Bangor-on-Dee,Jumps,False,True,11,hrs_51558171,Halftheworldaway,11.52,9.5,7.0,8.8,False,,False,"Best figure 15 lb below field, figures 11 lb below mark, eighth last time, yard 1/24",False,,,,,8.8
+2026-12-11,rac_32306288794,2:25,2026-12-11T14:25:00+00:00,Cheltenham,Jumps,False,True,6,hrs_18687144,L'homme Presse,17.52,27.5,5.0,5.7,False,,False,,False,,,,,5.7
+2026-12-11,rac_32306288794,2:25,2026-12-11T14:25:00+00:00,Cheltenham,Jumps,False,True,6,hrs_21327712,Gerri Colombe,8.11,7.0,11.0,12.5,False,,False,"Faded last time (-3.5% finishing speed) when 6th of 7, carries 13 lb more than average",False,,,,,12.5
+2026-12-11,rac_32306288794,2:25,2026-12-11T14:25:00+00:00,Cheltenham,Jumps,False,True,6,hrs_23033395,The Changing Man,21.83,18.5,4.0,4.6,False,,False,Returns from a 377-day absence,False,,,,,4.6
+2026-12-11,rac_32306288794,2:25,2026-12-11T14:25:00+00:00,Cheltenham,Jumps,False,True,6,hrs_22567573,Monbeg Genius,8.59,7.5,10.0,12.0,False,,False,"Fell last time out, no win in last five",False,,,,,12.0
+2026-12-11,rac_32306288794,2:25,2026-12-11T14:25:00+00:00,Cheltenham,Jumps,False,True,6,hrs_27206879,King Turgeon,20.18,21.5,4.5,4.8,False,,False,"Runner-up in last two (figs 133, 137), fit after 13 days, finished strongly",False,,,,,4.8
+2026-12-11,rac_32306288794,2:25,2026-12-11T14:25:00+00:00,Cheltenham,Jumps,False,True,6,hrs_29379490,In d'Or,23.77,18.0,3.75,4.1,True,SKIP,False,230-day break plus jumping mistakes in both recent runs and rated 10 lb below field,False,,,,,4.1
+2026-12-11,rac_32307232113,2:35,2026-12-11T14:35:00+00:00,Doncaster,Jumps,False,True,5,hrs_22488018,Rewired,7.46,16.5,12.0,13.5,False,,False,,False,,,,,13.5
+2026-12-11,rac_32307232113,2:35,2026-12-11T14:35:00+00:00,Doncaster,Jumps,False,True,5,hrs_51650207,Belaya River,14.35,12.5,6.5,6.8,False,,False,Returns from a 238-day break after two 5ths,False,,,,,6.8
+2026-12-11,rac_32307232113,2:35,2026-12-11T14:35:00+00:00,Doncaster,Jumps,False,True,5,hrs_24141264,Ez Tiger,7.11,9.0,13.0,14.0,False,,True,Recent figures 100/98 with a win 2 runs back; model 32.5%,False,,,,,14.0
+2026-12-11,rac_32307232113,2:35,2026-12-11T14:35:00+00:00,Doncaster,Jumps,False,True,5,hrs_40766705,Aeroplane Blonde,14.21,12.0,6.0,7.4,False,,False,Returns from a 234-day break; trainer 0/4 in 14 days,False,,,,,7.4
+2026-12-11,rac_32307232113,2:35,2026-12-11T14:35:00+00:00,Doncaster,Jumps,False,True,5,hrs_31259193,Nobody Told Me,56.87,50.0,1.62,1.72,False,,False,Out again just 2 days after his last run; best figure 90 is 8 lb below the field average; jumping mistakes in 3 of last 5,False,,,,,1.72
+2026-12-11,rac_32307261168,2:45,2026-12-11T14:45:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_41263607,Static,18.7,20.0,4.5,5.1,True,BET,False,"Best figures in the field and well handicapped, in good recent form",False,,,,,5.1
+2026-12-11,rac_32307261168,2:45,2026-12-11T14:45:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_32304111,Ito Ditto,2.84,4.42,29.0,36.0,False,,False,,False,,,,,36.0
+2026-12-11,rac_32307261168,2:45,2026-12-11T14:45:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_412711565,Sauvignon,3.72,3.0,21.0,27.0,False,,False,"Returns from 621-day break, pulled up last time",False,,,,,27.0
+2026-12-11,rac_32307261168,2:45,2026-12-11T14:45:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_47952989,Lancelot Allen,17.04,14.5,5.0,5.4,False,,False,Returns from 297-day break with 166 lb,False,,,,,5.4
+2026-12-11,rac_32307261168,2:45,2026-12-11T14:45:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_48245799,Le Yacht,5.03,7.84,15.0,21.0,False,,False,,False,,,,,21.0
+2026-12-11,rac_32307261168,2:45,2026-12-11T14:45:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_51800259,Eddie My Eagle,16.51,15.0,5.0,5.8,False,,False,Returns from 261-day break; trainer 2/5 partly offsets,False,,,,,5.8
+2026-12-11,rac_32307261168,2:45,2026-12-11T14:45:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_35513520,Tradecraft,2.4,3.74,34.0,46.0,False,,False,,False,,,,,46.0
+2026-12-11,rac_32307261168,2:45,2026-12-11T14:45:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_36824116,Moutarde,8.72,10.0,9.0,12.0,False,,False,"Won last time, wind surgery, trainer 2/7 (29%)",False,,,,,12.0
+2026-12-11,rac_32307261168,2:45,2026-12-11T14:45:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_34859769,Rossbridge,15.2,13.0,5.5,6.2,False,,False,"Best figure 4 lb below field, OR 9 lb below field average",False,,,,,6.2
+2026-12-11,rac_32307261168,2:45,2026-12-11T14:45:00+00:00,Bangor-on-Dee,Jumps,False,True,10,hrs_51800427,Hurlyburly,9.85,8.5,8.5,9.6,False,,False,"Best figure 10 lb below field average, winless in five",False,,,,,9.6
+2026-12-11,rac_32307218554,3:00,2026-12-11T15:00:00+00:00,Cheltenham,Jumps,False,True,8,hrs_21290003,Hitman,9.85,8.0,9.0,9.8,False,,False,"Top weight 168 lb, fell and pulled up in recent runs",False,,,,,9.8
+2026-12-11,rac_32307218554,3:00,2026-12-11T15:00:00+00:00,Cheltenham,Jumps,False,True,8,hrs_21453943,Thunder Rock,29.89,31.0,3.0,3.2,True,BET,False,Strong recent form and figures top the field; weight is the only noted concern,False,,,,,3.2
+2026-12-11,rac_32307218554,3:00,2026-12-11T15:00:00+00:00,Cheltenham,Jumps,False,True,8,hrs_21378623,Guard Your Dreams,8.3,7.0,10.0,12.5,False,,False,"Pulled up last time, 58 days off",False,,,,,12.5
+2026-12-11,rac_32307218554,3:00,2026-12-11T15:00:00+00:00,Cheltenham,Jumps,False,True,8,hrs_21955059,Gemirande,15.74,11.0,5.5,6.2,False,,False,Returns from a 616-day absence,False,,,,,6.2
+2026-12-11,rac_32307218554,3:00,2026-12-11T15:00:00+00:00,Cheltenham,Jumps,False,True,8,hrs_22738744,Glengouly,9.05,7.5,9.0,11.5,False,,False,"Fell last time, poor recent form, trainer 0/8 in 14 days; lone lead only partial offset",False,,,,,11.5
+2026-12-11,rac_32307218554,3:00,2026-12-11T15:00:00+00:00,Cheltenham,Jumps,False,True,8,hrs_12127458,Copperhead,5.52,7.21,15.0,18.5,False,,False,,False,,,,,18.5
+2026-12-11,rac_32307218554,3:00,2026-12-11T15:00:00+00:00,Cheltenham,Jumps,False,True,8,hrs_23165478,Midnight It Is,1.79,2.34,41.0,70.0,False,,False,,False,,,,,70.0
+2026-12-11,rac_32307218554,3:00,2026-12-11T15:00:00+00:00,Cheltenham,Jumps,False,True,8,hrs_23979872,Triple Trade,19.87,25.95,4.5,4.8,False,,False,,False,,,,,4.8
+2026-12-11,rac_32307234050,3:10,2026-12-11T15:10:00+00:00,Doncaster,Jumps,False,True,9,hrs_53081483,Sevarana,17.41,19.0,5.0,5.6,False,,False,"Best figure 105 is the top recent figure here, and a prominent racer, favoured by the expected steady pace",False,,,,,5.6
+2026-12-11,rac_32307234050,3:10,2026-12-11T15:10:00+00:00,Doncaster,Jumps,False,True,9,hrs_46547172,Crystal Spring,19.09,16.0,4.5,5.1,False,,False,Recent figures 7 lb below her mark; jumping mistakes in both runs in our data,False,,,,,5.1
+2026-12-11,rac_32307234050,3:10,2026-12-11T15:10:00+00:00,Doncaster,Jumps,False,True,9,hrs_58469236,Frisky Whiskey,14.42,12.5,6.0,6.8,False,,False,Trainer 0/9 in 14 days; model only 7.9%,False,,,,,6.8
+2026-12-11,rac_32307234050,3:10,2026-12-11T15:10:00+00:00,Doncaster,Jumps,False,True,9,hrs_42226289,Keep On Cobbling,23.19,28.12,3.75,4.2,True,BET,False,Consistently placed with figures above the field average and model 23.6% agrees; the hold-up style in a steady pace is only a minor concern,False,,,,,4.2
+2026-12-11,rac_32307234050,3:10,2026-12-11T15:10:00+00:00,Doncaster,Jumps,False,True,9,hrs_59678808,Man Maid,12.66,10.0,7.0,7.8,False,,False,Recent figures 11 lb below her mark; best figure 11 lb below the field average,False,,,,,7.4
+2026-12-11,rac_32307234050,3:10,2026-12-11T15:10:00+00:00,Doncaster,Jumps,False,True,9,hrs_57686986,Laysoft,5.0,6.06,15.0,23.0,False,,False,,False,,,,,22.0
+2026-12-11,rac_32307234050,3:10,2026-12-11T15:10:00+00:00,Doncaster,Jumps,False,True,9,hrs_32868115,Asa,3.84,3.0,23.0,26.0,False,,False,Poor recent form including a fall; held up in an expected steady pace,False,,,,,26.0
+2026-12-11,rac_32307234050,3:10,2026-12-11T15:10:00+00:00,Doncaster,Jumps,False,True,9,hrs_55148618,Jax Belle,3.24,3.93,26.0,32.0,False,,False,,False,,,,,32.0
+2026-12-11,rac_32307234050,3:10,2026-12-11T15:10:00+00:00,Doncaster,Jumps,False,True,9,hrs_25026246,Annie Nail,1.15,1.39,67.0,110.0,False,,False,,False,,,,,110.0
+2026-12-11,rac_32307263105,3:20,2026-12-11T15:20:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_17395796180,Come With Me Now,8.74,9.5,9.0,11.5,False,,False,Trainer 2/7 (29%) in last 14 days,True,,,,,11.5
+2026-12-11,rac_32307263105,3:20,2026-12-11T15:20:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_17396783901,Cove Road,8.26,7.3,10.5,11.5,False,,False,Trainer 0/10 in last 14 days,True,,,,,11.5
+2026-12-11,rac_32307263105,3:20,2026-12-11T15:20:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_17395404012,Folkham,16.11,14.5,5.0,5.8,False,,False,Trainer 0/8 in last 14 days,True,,,,,5.8
+2026-12-11,rac_32307263105,3:20,2026-12-11T15:20:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_17396784944,Grandads Gift,2.79,3.06,34.0,38.0,False,,False,,True,,,,,38.0
+2026-12-11,rac_32307263105,3:20,2026-12-11T15:20:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_17396785987,Marcus Vitruvius,18.21,15.0,4.5,5.1,True,SKIP,False,Unraced favourite from a stable 0/14 in the last fortnight,True,,,,,5.1
+2026-12-11,rac_32307263105,3:20,2026-12-11T15:20:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_17396787030,Naxos Allen,16.38,17.96,5.0,5.8,False,,False,,True,,,,,5.8
+2026-12-11,rac_32307263105,3:20,2026-12-11T15:20:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_17396789116,Noble Dab,1.48,1.62,51.0,110.0,False,,False,,True,,,,,110.0
+2026-12-11,rac_32307263105,3:20,2026-12-11T15:20:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_17396110123,Pau Brasa,6.63,7.27,13.0,14.5,False,,False,,True,,,,,14.5
+2026-12-11,rac_32307263105,3:20,2026-12-11T15:20:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_17395268422,Sunshine Sheila,17.95,20.0,4.5,5.3,False,,False,"Won on debut, best figure 107 in field, finished strongly",True,,,,,5.3
+2026-12-11,rac_32307263105,3:20,2026-12-11T15:20:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_17394607160,Lady Inca,0.98,1.07,81.0,200.0,False,,False,,True,,,,,200.0
+2026-12-11,rac_32307263105,3:20,2026-12-11T15:20:00+00:00,Bangor-on-Dee,Jumps,False,False,11,hrs_17396788073,Night Dream,2.47,2.71,29.0,55.0,False,,False,,True,,,,,55.0
+2026-12-11,rac_32307220491,3:35,2026-12-11T15:35:00+00:00,Cheltenham,Jumps,False,True,11,hrs_39507853,French Ship,4.93,4.2,17.0,20.0,False,,False,"Top weight 168 lb, 14 lb more than average, poor recent placings",False,,,,,19.5
+2026-12-11,rac_32307220491,3:35,2026-12-11T15:35:00+00:00,Cheltenham,Jumps,False,True,11,hrs_29522528,Act of Authority,3.97,4.58,19.0,27.0,False,,False,,False,,,,,27.0
+2026-12-11,rac_32307220491,3:35,2026-12-11T15:35:00+00:00,Cheltenham,Jumps,False,True,11,hrs_37207975,Sir Galahad,9.81,12.0,8.5,10.0,False,,False,"Blinkers first time, best figure 132 (6 lb above field), finished strongly (+8.8%)",False,,,,,10.0
+2026-12-11,rac_32307220491,3:35,2026-12-11T15:35:00+00:00,Cheltenham,Jumps,False,True,11,hrs_40132799,Walden,17.04,19.65,5.0,5.7,False,,False,,False,,,,,5.7
+2026-12-11,rac_32307220491,3:35,2026-12-11T15:35:00+00:00,Cheltenham,Jumps,False,True,11,hrs_38306268,Ace of Spades,2.39,2.76,34.0,44.0,False,,False,,False,,,,,44.0
+2026-12-11,rac_32307220491,3:35,2026-12-11T15:35:00+00:00,Cheltenham,Jumps,False,True,11,hrs_32751355,Horaces Pearl,9.1,7.0,9.5,10.5,False,,False,Returns from a 384-day absence,False,,,,,10.5
+2026-12-11,rac_32307220491,3:35,2026-12-11T15:35:00+00:00,Cheltenham,Jumps,False,True,11,hrs_39959745,Moon Rocket,4.62,3.5,17.0,23.0,False,,False,"Pulled up in 2 of last 4, jumping mistakes, figures 7 lb below mark",False,,,,,23.0
+2026-12-11,rac_32307220491,3:35,2026-12-11T15:35:00+00:00,Cheltenham,Jumps,False,True,11,hrs_29523193,Lucky Lyreen,3.54,3.0,21.0,32.0,False,,False,"Trainer 0/9 in 14 days, jumping mistakes and a recent pull-up",False,,,,,32.0
+2026-12-11,rac_32307220491,3:35,2026-12-11T15:35:00+00:00,Cheltenham,Jumps,False,True,11,hrs_52055787,Grand Conqueror,7.79,8.99,11.0,12.5,False,,False,,False,,,,,12.5
+2026-12-11,rac_32307220491,3:35,2026-12-11T15:35:00+00:00,Cheltenham,Jumps,False,True,11,hrs_48240094,Glancing Jack,31.75,28.5,2.75,3.0,False,,False,"Unproven at the trip: furthest run in data 21f vs nearly 3m today, no 'won at this trip' line",False,,,,,3.0
+2026-12-11,rac_32307220491,3:35,2026-12-11T15:35:00+00:00,Cheltenham,Jumps,False,True,11,hrs_34598200,Mount Anglesby,5.05,5.82,17.0,19.5,False,,False,,False,,,,,19.0
+2026-12-11,rac_32307235987,5:00,2026-12-11T17:00:00+00:00,Southwell (AW),Flat,True,True,12,hrs_33205193,Popular Dream,13.22,13.21,6.5,6.8,False,,False,,False,,,,,6.8
+2026-12-11,rac_32307235987,5:00,2026-12-11T17:00:00+00:00,Southwell (AW),Flat,True,True,12,hrs_43002491,One For Harvey,9.81,11.5,8.5,9.4,False,,False,"Best fig 62 and OR 59 both 5 lb above field, course-and-distance winner, model 17.1%",False,,,,,9.4
+2026-12-11,rac_32307235987,5:00,2026-12-11T17:00:00+00:00,Southwell (AW),Flat,True,True,12,hrs_39962335,Teardrops,11.04,12.5,7.0,9.0,False,,False,"Won LTO with rising figs 50-54-59, 6 lb well handicapped, back quickly after 9 days",False,,,,,9.0
+2026-12-11,rac_32307235987,5:00,2026-12-11T17:00:00+00:00,Southwell (AW),Flat,True,True,12,hrs_25938808,Starsong,7.57,10.5,9.0,15.0,False,,True,"Won LTO with fig 68 (11 lb above field), 12 lb well handicapped, trainer 6/27 in 14d",False,,,,,15.0
+2026-12-11,rac_32307235987,5:00,2026-12-11T17:00:00+00:00,Southwell (AW),Flat,True,True,12,hrs_30151303,Winter Crown,9.06,8.0,8.5,11.0,False,,False,"Trainer 0 from 9 in 14 days, winless in six, model 5.7%",False,,,,,11.0
+2026-12-11,rac_32307235987,5:00,2026-12-11T17:00:00+00:00,Southwell (AW),Flat,True,True,12,hrs_42451892,Until Dawn,9.65,9.64,8.5,9.8,False,,False,,False,,,,,9.8
+2026-12-11,rac_32307235987,5:00,2026-12-11T17:00:00+00:00,Southwell (AW),Flat,True,True,12,hrs_49012838,Express Train,4.49,4.49,17.0,22.0,False,,False,,False,,,,,22.0
+2026-12-11,rac_32307235987,5:00,2026-12-11T17:00:00+00:00,Southwell (AW),Flat,True,True,12,hrs_53181527,Harry Mole,15.41,12.0,5.5,5.9,True,SKIP,False,Figures 9 lb below field average and model 9.7% well under market; first-time cheekpieces not enough,False,,,,,5.9
+2026-12-11,rac_32307235987,5:00,2026-12-11T17:00:00+00:00,Southwell (AW),Flat,True,True,12,hrs_40786172,Solid Bond,10.56,9.0,8.0,8.8,False,,False,Hold-up horses win 0.6x fair share at 5f here; best fig 53 below field average,False,,,,,8.8
+2026-12-11,rac_32307235987,5:00,2026-12-11T17:00:00+00:00,Southwell (AW),Flat,True,True,12,hrs_24456215,Crypto Quest,2.49,2.49,26.0,50.0,False,,False,,False,,,,,50.0
+2026-12-11,rac_32307235987,5:00,2026-12-11T17:00:00+00:00,Southwell (AW),Flat,True,True,12,hrs_36986257,Kohana Girl,5.71,5.7,13.0,18.0,False,,False,,False,,,,,18.0
+2026-12-11,rac_32307235987,5:00,2026-12-11T17:00:00+00:00,Southwell (AW),Flat,True,True,12,hrs_43951026,Surprise Again,0.98,0.98,51.0,240.0,False,,False,,False,,,,,240.0
+2026-12-11,rac_32307350270,5:15,2026-12-11T17:15:00+00:00,Dundalk (AW),Flat,True,False,8,hrs_64846859,I Ready,16.59,18.1,4.5,6.0,False,,False,,True,,,,,6.0
+2026-12-11,rac_32307350270,5:15,2026-12-11T17:15:00+00:00,Dundalk (AW),Flat,True,False,8,hrs_64781059,Controlla,52.11,46.0,1.62,1.71,False,,False,70-day break flagged in comment; model rates her only 28%,True,,,,,1.71
+2026-12-11,rac_32307350270,5:15,2026-12-11T17:15:00+00:00,Dundalk (AW),Flat,True,False,8,hrs_17396348970,Lira Na Realta,4.5,4.91,17.0,22.0,False,,False,,True,,,,,22.0
+2026-12-11,rac_32307350270,5:15,2026-12-11T17:15:00+00:00,Dundalk (AW),Flat,True,False,8,hrs_63323295,Matriarchal,12.33,14.5,6.0,9.0,False,,False,"Last-run fig 87 is best in field, 28 lb above field average",True,,,,,9.0
+2026-12-11,rac_32307350270,5:15,2026-12-11T17:15:00+00:00,Dundalk (AW),Flat,True,False,8,hrs_17391290420,Sapphire Sun,7.21,9.0,10.0,14.5,False,,False,"Won last time 9 days ago, trainer 2/5 last 14 days, prominent style suits slow pace",True,,,,,14.5
+2026-12-11,rac_32307350270,5:15,2026-12-11T17:15:00+00:00,Dundalk (AW),Flat,True,False,8,hrs_17394704159,Spotswood,4.01,4.38,19.0,25.0,False,,False,,True,,,,,25.0
+2026-12-11,rac_32307350270,5:15,2026-12-11T17:15:00+00:00,Dundalk (AW),Flat,True,False,8,hrs_17396830836,Bright Eyed Bear,2.03,2.21,29.0,85.0,False,,False,,True,,,,,85.0
+2026-12-11,rac_32307350270,5:15,2026-12-11T17:15:00+00:00,Dundalk (AW),Flat,True,False,8,hrs_17396160187,Castledown,1.21,0.9,81.0,95.0,False,,False,Held up into a slow tactical pace; fig 41 is 18 lb below field,True,,,,,95.0
+2026-12-11,rac_32307237924,5:30,2026-12-11T17:30:00+00:00,Southwell (AW),Flat,True,True,6,hrs_27535627,Nolton Cross,32.31,35.0,2.75,3.0,False,,False,"Won LTO with fig 90 (15 lb above field), 8 lb well handicapped, finished strongly",False,,,,,3.0
+2026-12-11,rac_32307237924,5:30,2026-12-11T17:30:00+00:00,Southwell (AW),Flat,True,True,6,hrs_24676169,Charging Thunder,17.95,17.11,4.5,5.8,False,,False,,False,,,,,5.8
+2026-12-11,rac_32307237924,5:30,2026-12-11T17:30:00+00:00,Southwell (AW),Flat,True,True,6,hrs_36234506,Skipper,1.94,1.85,41.0,60.0,False,,False,,False,,,,,60.0
+2026-12-11,rac_32307237924,5:30,2026-12-11T17:30:00+00:00,Southwell (AW),Flat,True,True,6,hrs_36665125,Wonder,20.5,19.54,4.5,4.6,False,,False,,False,,,,,4.6
+2026-12-11,rac_32307237924,5:30,2026-12-11T17:30:00+00:00,Southwell (AW),Flat,True,True,6,hrs_46944660,One Horse Town,13.86,15.5,6.5,7.2,False,,False,Pace data: lone leader likely to get an uncontested lead,False,,,,,7.2
+2026-12-11,rac_32307237924,5:30,2026-12-11T17:30:00+00:00,Southwell (AW),Flat,True,True,6,hrs_63422758,Outback Legend,13.45,11.0,7.0,7.0,False,,False,"Recent figs 15 lb below current mark, best fig 62 is 13 lb below field, 44 days off",False,,,,,7.0
+2026-12-11,rac_32307352207,5:45,2026-12-11T17:45:00+00:00,Dundalk (AW),Flat,True,True,15,hrs_30540783,Wiltshire,1.44,0.9,51.0,70.0,False,,False,"Recent figures 30 lb below his mark, six straight unplaced runs",False,,,,,70.0
+2026-12-11,rac_32307352207,5:45,2026-12-11T17:45:00+00:00,Dundalk (AW),Flat,True,True,15,hrs_57315881,Firewalker,24.08,24.14,3.0,3.55,True,BET,False,"Two wins from last three, best figure 93 is 15 lb above field; weight only negative",False,,,,,3.55
+2026-12-11,rac_32307352207,5:45,2026-12-11T17:45:00+00:00,Dundalk (AW),Flat,True,True,15,hrs_23324903,The Highway Rat,3.6,2.8,21.0,25.0,False,,False,"Recent figures 6 lb below mark, unplaced in last three",False,,,,,25.0
+2026-12-11,rac_32307352207,5:45,2026-12-11T17:45:00+00:00,Dundalk (AW),Flat,True,True,15,hrs_38465560,Genesis,13.01,15.5,6.0,6.2,False,,False,Lone habitual front-runner (led 83%) may get an uncontested lead; won last time,False,,,,,5.9
+2026-12-11,rac_32307352207,5:45,2026-12-11T17:45:00+00:00,Dundalk (AW),Flat,True,True,15,hrs_41876688,Caffu Zafeen,7.18,7.2,10.0,12.5,False,,False,,False,,,,,12.5
+2026-12-11,rac_32307352207,5:45,2026-12-11T17:45:00+00:00,Dundalk (AW),Flat,True,True,15,hrs_52677394,Chicago Call,8.3,8.32,9.0,9.8,False,,False,,False,,,,,9.8
+2026-12-11,rac_32307352207,5:45,2026-12-11T17:45:00+00:00,Dundalk (AW),Flat,True,True,15,hrs_35895608,City House,8.99,9.01,8.5,9.2,False,,False,,False,,,,,8.6
+2026-12-11,rac_32307352207,5:45,2026-12-11T17:45:00+00:00,Dundalk (AW),Flat,True,True,15,hrs_44481318,Kullazain,2.23,2.24,38.0,38.0,False,,False,,False,,,,,32.0
+2026-12-11,rac_32307352207,5:45,2026-12-11T17:45:00+00:00,Dundalk (AW),Flat,True,True,15,hrs_43826930,Bishopton,5.22,5.23,13.0,18.0,False,,False,,False,,,,,18.0
+2026-12-11,rac_32307352207,5:45,2026-12-11T17:45:00+00:00,Dundalk (AW),Flat,True,True,15,hrs_56843829,All The Girls,3.74,3.75,22.0,22.0,False,,False,,False,,,,,19.5
+2026-12-11,rac_32307352207,5:45,2026-12-11T17:45:00+00:00,Dundalk (AW),Flat,True,True,15,hrs_21714882,Collective Power,7.98,8.0,9.0,11.0,False,,False,,False,,,,,11.0
+2026-12-11,rac_32307352207,5:45,2026-12-11T17:45:00+00:00,Dundalk (AW),Flat,True,True,15,hrs_57255079,Fox In Flight,5.63,4.3,12.0,16.5,False,,False,Fig and OR 6 lb below field average; model only 2.6%,False,,,,,16.5
+2026-12-11,rac_32307352207,5:45,2026-12-11T17:45:00+00:00,Dundalk (AW),Flat,True,True,15,hrs_35513198,Clonmacash,4.52,4.53,15.0,20.0,False,,False,,False,,,,,20.0
+2026-12-11,rac_32307352207,5:45,2026-12-11T17:45:00+00:00,Dundalk (AW),Flat,True,True,15,hrs_51766603,Frescobaldi,2.05,2.05,34.0,46.0,False,,False,,False,,,,,46.0
+2026-12-11,rac_32307352207,5:45,2026-12-11T17:45:00+00:00,Dundalk (AW),Flat,True,True,15,hrs_28533918,Cuban Grey,2.03,2.03,34.0,48.0,False,,False,,False,,,,,48.0
+2026-12-11,rac_32307239861,6:00,2026-12-11T18:00:00+00:00,Southwell (AW),Flat,True,False,7,hrs_53476059,Arjwan,2.7,3.55,29.0,50.0,False,,False,,True,,,,,50.0
+2026-12-11,rac_32307239861,6:00,2026-12-11T18:00:00+00:00,Southwell (AW),Flat,True,False,7,hrs_17396780772,Reset,2.06,2.71,41.0,65.0,False,,False,,True,,,,,65.0
+2026-12-11,rac_32307239861,6:00,2026-12-11T18:00:00+00:00,Southwell (AW),Flat,True,False,7,hrs_62457192,Camesawconkered,5.17,6.79,15.0,25.0,False,,False,,True,,,,,25.0
+2026-12-11,rac_32307239861,6:00,2026-12-11T18:00:00+00:00,Southwell (AW),Flat,True,False,7,hrs_17395797223,Corcordium,1.49,1.96,51.0,130.0,False,,False,,True,,,,,130.0
+2026-12-11,rac_32307239861,6:00,2026-12-11T18:00:00+00:00,Southwell (AW),Flat,True,False,7,hrs_17390826285,Marchmont,2.35,2.0,34.0,55.0,False,,False,"Faded last run (-3.0%), held up into a steady pace, 116 days off",True,,,,,55.0
+2026-12-11,rac_32307239861,6:00,2026-12-11T18:00:00+00:00,Southwell (AW),Flat,True,False,7,hrs_56219394,Sergei Breeze,42.76,45.0,2.1,2.2,False,,False,"Prominent racer suited by steady pace, consistent placings, model 36.2%",True,,,,,2.2
+2026-12-11,rac_32307239861,6:00,2026-12-11T18:00:00+00:00,Southwell (AW),Flat,True,False,7,hrs_58316293,Super Crown,43.48,38.0,2.0,2.22,False,,False,"Hold-up style in a race expected to be steadily run; only two runs (4th, 5th), 83 days off",True,,,,,2.22
+2026-12-11,rac_32307354144,6:15,2026-12-11T18:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_53148816,He Bangs The Drums,2.28,2.4,29.0,44.0,False,,False,,False,,,,,44.0
+2026-12-11,rac_32307354144,6:15,2026-12-11T18:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_52087140,Poweracclaim,15.76,11.5,5.0,5.0,True,SKIP,False,57-day absence and figures 14 lb below his mark under top weight,False,,,,,5.0
+2026-12-11,rac_32307354144,6:15,2026-12-11T18:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_43951131,Blue Anthem,9.57,10.09,6.5,10.0,False,,False,,False,,,,,10.0
+2026-12-11,rac_32307354144,6:15,2026-12-11T18:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_53743270,Bullet Bourbon,4.46,3.5,17.0,18.5,False,,False,Returns from 102-day break and is held up into a steady pace,False,,,,,18.5
+2026-12-11,rac_32307354144,6:15,2026-12-11T18:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_16763194,Hero Of The Hour,12.77,14.5,5.5,6.8,False,,False,"Won last two starts, best recent fig 56; model 16.4%",False,,,,,6.8
+2026-12-11,rac_32307354144,6:15,2026-12-11T18:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_27166538,Inishmot Prince,6.24,6.58,11.0,15.0,False,,False,,False,,,,,15.0
+2026-12-11,rac_32307354144,6:15,2026-12-11T18:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_55700785,The Cosy Corner,9.23,9.73,7.0,10.0,False,,False,,False,,,,,10.0
+2026-12-11,rac_32307354144,6:15,2026-12-11T18:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_55882253,Treasured Royal,6.61,7.5,11.0,13.5,False,,False,"Recent figures 7 lb above mark, prominent style suits slow pace",False,,,,,13.5
+2026-12-11,rac_32307354144,6:15,2026-12-11T18:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_22138172,Dandyville,9.79,10.32,7.9,8.6,False,,False,,False,,,,,8.6
+2026-12-11,rac_32307354144,6:15,2026-12-11T18:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_42226079,Sovereign Banter,9.95,10.49,7.5,8.0,False,,False,,False,,,,,8.0
+2026-12-11,rac_32307354144,6:15,2026-12-11T18:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_35499513,Platino Bianco,2.15,1.6,29.0,50.0,False,,False,Recent figures 12 lb below mark; last-run fig 36 is 14 lb below field,False,,,,,50.0
+2026-12-11,rac_32307354144,6:15,2026-12-11T18:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_22689296,Gordon Bennett,2.48,2.61,29.0,34.0,False,,False,,False,,,,,34.0
+2026-12-11,rac_32307354144,6:15,2026-12-11T18:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_39259913,Whatswrongnow,2.33,2.46,34.0,40.0,False,,False,,False,,,,,40.0
+2026-12-11,rac_32307354144,6:15,2026-12-11T18:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_41346375,Star Allure,1.39,1.47,51.0,80.0,False,,False,,False,,,,,80.0
+2026-12-11,rac_32307354144,6:15,2026-12-11T18:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_54304614,Plushy,1.31,1.38,67.0,75.0,False,,False,,False,,,,,75.0
+2026-12-11,rac_32307354144,6:15,2026-12-11T18:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_53743242,Pick A Window,2.39,2.52,34.0,40.0,False,,False,,False,,,,,40.0
+2026-12-11,rac_32307354144,6:15,2026-12-11T18:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_59862453,Luminessa,1.28,1.35,67.0,70.0,False,,False,,False,,,,,70.0
+2026-12-11,rac_32307241798,6:30,2026-12-11T18:30:00+00:00,Southwell (AW),Flat,True,True,14,hrs_24665193,King of York,3.68,3.44,17.0,34.0,False,,False,,False,,,,,34.0
+2026-12-11,rac_32307241798,6:30,2026-12-11T18:30:00+00:00,Southwell (AW),Flat,True,True,14,hrs_43508556,Keats House,13.25,15.0,5.5,7.4,False,,False,"Won LTO with fig 65 (8 lb above field), 7 lb well handicapped, finished strongly",False,,,,,7.4
+2026-12-11,rac_32307241798,6:30,2026-12-11T18:30:00+00:00,Southwell (AW),Flat,True,True,14,hrs_56843682,Rua Mor,3.63,3.4,23.0,26.0,False,,False,,False,,,,,26.0
+2026-12-11,rac_32307241798,6:30,2026-12-11T18:30:00+00:00,Southwell (AW),Flat,True,True,14,hrs_27372471,Assessment,1.02,0.95,51.0,190.0,False,,False,,False,,,,,190.0
+2026-12-11,rac_32307241798,6:30,2026-12-11T18:30:00+00:00,Southwell (AW),Flat,True,True,14,hrs_37208045,Age of Baroque,4.07,5.0,19.0,25.0,False,,False,"Best fig 65 (8 lb above field), 6 lb well handicapped, placed last two",False,,,,,25.0
+2026-12-11,rac_32307241798,6:30,2026-12-11T18:30:00+00:00,Southwell (AW),Flat,True,True,14,hrs_40919739,We've Got This,3.16,2.6,26.0,30.0,False,,False,"Recent figs 9 lb below mark, 53 days off",False,,,,,30.0
+2026-12-11,rac_32307241798,6:30,2026-12-11T18:30:00+00:00,Southwell (AW),Flat,True,True,14,hrs_25443551,Mr Fustic,9.46,8.85,8.0,10.0,False,,False,,False,,,,,10.0
+2026-12-11,rac_32307241798,6:30,2026-12-11T18:30:00+00:00,Southwell (AW),Flat,True,True,14,hrs_45095134,Mythical Isle,12.54,14.0,6.0,7.8,False,,False,"Trainer 5/15 in 14d, 6 lb well handicapped, consistent 2-1-2 recent form",False,,,,,7.8
+2026-12-11,rac_32307241798,6:30,2026-12-11T18:30:00+00:00,Southwell (AW),Flat,True,True,14,hrs_51308348,Spent All Me Money,28.23,26.42,2.88,3.2,False,,False,,False,,,,,3.2
+2026-12-11,rac_32307241798,6:30,2026-12-11T18:30:00+00:00,Southwell (AW),Flat,True,True,14,hrs_46697784,Big Alex Walmsley,3.11,2.6,26.0,32.0,False,,False,"Faded last run (-4.7%), unplaced and 64 days off",False,,,,,32.0
+2026-12-11,rac_32307241798,6:30,2026-12-11T18:30:00+00:00,Southwell (AW),Flat,True,True,14,hrs_44939573,Teggy Lasso,5.85,5.47,13.0,16.5,False,,False,,False,,,,,16.5
+2026-12-11,rac_32307241798,6:30,2026-12-11T18:30:00+00:00,Southwell (AW),Flat,True,True,14,hrs_39960333,Montpellier Green,8.36,7.82,9.5,11.0,False,,False,,False,,,,,11.0
+2026-12-11,rac_32307241798,6:30,2026-12-11T18:30:00+00:00,Southwell (AW),Flat,True,True,14,hrs_48818924,Sovereign Class,2.63,3.5,26.0,44.0,False,,True,"Recent figs 15 lb above current mark, best fig 62 above field average",False,,,,,44.0
+2026-12-11,rac_32307241798,6:30,2026-12-11T18:30:00+00:00,Southwell (AW),Flat,True,True,14,hrs_43796501,Nakatomi,1.0,0.94,51.0,220.0,False,,False,,False,,,,,220.0
+2026-12-11,rac_32307356081,6:45,2026-12-11T18:45:00+00:00,Dundalk (AW),Flat,True,False,14,hrs_17390840887,Mount Pinatubo,2.04,2.25,34.0,55.0,False,,False,,True,,,,,55.0
+2026-12-11,rac_32307356081,6:45,2026-12-11T18:45:00+00:00,Dundalk (AW),Flat,True,False,14,hrs_17396167488,Pop It Pebbles,0.88,0.97,67.0,200.0,False,,False,,True,,,,,200.0
+2026-12-11,rac_32307356081,6:45,2026-12-11T18:45:00+00:00,Dundalk (AW),Flat,True,False,14,hrs_17396832922,Recanati,3.58,3.95,21.0,32.0,False,,False,,True,,,,,32.0
+2026-12-11,rac_32307356081,6:45,2026-12-11T18:45:00+00:00,Dundalk (AW),Flat,True,False,14,hrs_66494022,Shenata,22.75,27.0,3.5,4.0,False,,False,"Best fig 68 is 19 lb above field, second last time, trainer 2/5 last 14 days",True,,,,,4.0
+2026-12-11,rac_32307356081,6:45,2026-12-11T18:45:00+00:00,Dundalk (AW),Flat,True,False,14,hrs_17396169574,Thosegirlsdontplay,12.92,14.26,5.5,7.8,False,,False,,True,,,,,7.8
+2026-12-11,rac_32307356081,6:45,2026-12-11T18:45:00+00:00,Dundalk (AW),Flat,True,False,14,hrs_17396170617,Who's Liby,35.29,29.0,2.38,2.4,False,,False,"Debut fig 49 well below Shenata's 68, held up into a slow pace; model 9.8%",True,,,,,2.4
+2026-12-11,rac_32307356081,6:45,2026-12-11T18:45:00+00:00,Dundalk (AW),Flat,True,False,14,hrs_17391967327,Amorcito,1.74,1.92,34.0,95.0,False,,False,,True,,,,,95.0
+2026-12-11,rac_32307356081,6:45,2026-12-11T18:45:00+00:00,Dundalk (AW),Flat,True,False,14,hrs_17396161230,Faymiss,2.79,3.08,23.0,48.0,False,,False,,True,,,,,48.0
+2026-12-11,rac_32307356081,6:45,2026-12-11T18:45:00+00:00,Dundalk (AW),Flat,True,False,14,hrs_17393543300,Secret Vega,5.12,5.65,15.0,20.0,False,,False,,True,,,,,20.0
+2026-12-11,rac_32307356081,6:45,2026-12-11T18:45:00+00:00,Dundalk (AW),Flat,True,False,14,hrs_17396831879,Court Date,1.54,1.7,41.0,90.0,False,,False,,True,,,,,90.0
+2026-12-11,rac_32307356081,6:45,2026-12-11T18:45:00+00:00,Dundalk (AW),Flat,True,False,14,hrs_17394339109,Guana Dynasty,1.16,1.28,51.0,150.0,False,,False,,True,,,,,150.0
+2026-12-11,rac_32307356081,6:45,2026-12-11T18:45:00+00:00,Dundalk (AW),Flat,True,False,14,hrs_17391968370,Jade Fox,8.43,7.0,9.0,11.0,False,,False,"Held up, steady gallop likely makes it hard to close",True,,,,,11.0
+2026-12-11,rac_32307356081,6:45,2026-12-11T18:45:00+00:00,Dundalk (AW),Flat,True,False,14,hrs_17393542257,Liverpool Girl,1.29,1.42,41.0,190.0,False,,False,,True,,,,,120.0
+2026-12-11,rac_32307356081,6:45,2026-12-11T18:45:00+00:00,Dundalk (AW),Flat,True,False,14,hrs_17396658741,Tumbling Tammy,0.47,0.52,126.0,450.0,False,,False,,True,,,,,450.0
+2026-12-11,rac_32307243735,7:00,2026-12-11T19:00:00+00:00,Southwell (AW),Flat,True,False,9,hrs_17395448861,Aloisi Star,3.82,3.62,19.0,30.0,False,,False,,True,,,,,30.0
+2026-12-11,rac_32307243735,7:00,2026-12-11T19:00:00+00:00,Southwell (AW),Flat,True,False,9,hrs_17396202950,Azayna,16.92,16.04,5.0,5.5,False,,False,,True,,,,,5.5
+2026-12-11,rac_32307243735,7:00,2026-12-11T19:00:00+00:00,Southwell (AW),Flat,True,False,9,hrs_17392255195,Banner Babe,2.21,2.09,29.0,65.0,False,,False,,True,,,,,65.0
+2026-12-11,rac_32307243735,7:00,2026-12-11T19:00:00+00:00,Southwell (AW),Flat,True,False,9,hrs_17396582602,Florist,3.95,3.74,17.0,34.0,False,,False,,True,,,,,34.0
+2026-12-11,rac_32307243735,7:00,2026-12-11T19:00:00+00:00,Southwell (AW),Flat,True,False,9,hrs_17396726536,Lady Franklin,27.76,26.31,3.0,3.4,False,,False,,True,,,,,3.4
+2026-12-11,rac_32307243735,7:00,2026-12-11T19:00:00+00:00,Southwell (AW),Flat,True,False,9,hrs_17396645182,Monk Fryston,1.54,1.46,51.0,110.0,False,,False,,True,,,,,110.0
+2026-12-11,rac_32307243735,7:00,2026-12-11T19:00:00+00:00,Southwell (AW),Flat,True,False,9,hrs_62169233,Ruby Sands,35.65,39.0,2.38,2.64,False,,False,"Only runner with solid exposed form: best fig 74, 14 lb above field average",True,,,,,2.64
+2026-12-11,rac_32307243735,7:00,2026-12-11T19:00:00+00:00,Southwell (AW),Flat,True,False,9,hrs_64621613,Saxy Lass,1.56,1.48,51.0,70.0,False,,False,,True,,,,,70.0
+2026-12-11,rac_32307243735,7:00,2026-12-11T19:00:00+00:00,Southwell (AW),Flat,True,False,9,hrs_17395456162,Tootgarook,6.59,6.25,13.0,14.0,False,,False,,True,,,,,14.0
+2026-12-11,rac_32307358018,7:15,2026-12-11T19:15:00+00:00,Dundalk (AW),Flat,True,False,13,hrs_17394039768,Bell's Soldier,0.59,0.6,101.0,300.0,False,,False,,True,,,,,300.0
+2026-12-11,rac_32307358018,7:15,2026-12-11T19:15:00+00:00,Dundalk (AW),Flat,True,False,13,hrs_17394891899,Bugsy Siegel,2.61,2.64,29.0,38.0,False,,False,,True,,,,,38.0
+2026-12-11,rac_32307358018,7:15,2026-12-11T19:15:00+00:00,Dundalk (AW),Flat,True,False,13,hrs_17396833965,Cleasai,2.14,2.17,41.0,60.0,False,,False,,True,,,,,60.0
+2026-12-11,rac_32307358018,7:15,2026-12-11T19:15:00+00:00,Dundalk (AW),Flat,True,False,13,hrs_57041544,El Rehaiby,47.97,48.58,1.73,1.8,False,,False,,True,,,,,1.79
+2026-12-11,rac_32307358018,7:15,2026-12-11T19:15:00+00:00,Dundalk (AW),Flat,True,False,13,hrs_17396835008,Inishmot Duke,1.72,1.74,41.0,90.0,False,,False,,True,,,,,90.0
+2026-12-11,rac_32307358018,7:15,2026-12-11T19:15:00+00:00,Dundalk (AW),Flat,True,False,13,hrs_32554165,Jackandthefox,0.79,0.8,101.0,250.0,False,,False,,True,,,,,250.0
+2026-12-11,rac_32307358018,7:15,2026-12-11T19:15:00+00:00,Dundalk (AW),Flat,True,False,13,hrs_17389462041,Rock Of The Daw,0.59,0.6,101.0,300.0,False,,False,,True,,,,,300.0
+2026-12-11,rac_32307358018,7:15,2026-12-11T19:15:00+00:00,Dundalk (AW),Flat,True,False,13,hrs_17394892942,Transatlantico,14.94,12.5,5.5,6.0,False,,False,"Held up, slow tactical pace against him; model 6.1%",True,,,,,6.0
+2026-12-11,rac_32307358018,7:15,2026-12-11T19:15:00+00:00,Dundalk (AW),Flat,True,False,13,hrs_56624953,Alandownunder,0.59,0.6,101.0,300.0,False,,False,,True,,,,,300.0
+2026-12-11,rac_32307358018,7:15,2026-12-11T19:15:00+00:00,Dundalk (AW),Flat,True,False,13,hrs_17391028627,Brise Fraiche,16.46,16.67,4.5,5.9,False,,False,,True,,,,,5.9
+2026-12-11,rac_32307358018,7:15,2026-12-11T19:15:00+00:00,Dundalk (AW),Flat,True,False,13,hrs_53116413,Divine Blue,3.34,3.38,23.0,28.0,False,,False,,True,,,,,28.0
+2026-12-11,rac_32307358018,7:15,2026-12-11T19:15:00+00:00,Dundalk (AW),Flat,True,False,13,hrs_55091841,Ravishing,6.08,7.5,8.5,26.0,False,,False,First-time tongue tie; model rates her 11.1%,True,,,,,26.0
+2026-12-11,rac_32307358018,7:15,2026-12-11T19:15:00+00:00,Dundalk (AW),Flat,True,False,13,hrs_65869482,Tourin,2.19,2.22,29.0,55.0,False,,False,,True,,,,,55.0
+2026-12-11,rac_32307245672,7:30,2026-12-11T19:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_25908813,Down To The Kid,10.56,8.0,7.5,9.4,False,,False,"Recent figs 13 lb below mark, faded last run, unplaced last two",False,,,,,9.4
+2026-12-11,rac_32307245672,7:30,2026-12-11T19:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_41189743,Pietro,9.76,11.55,8.5,9.6,False,,False,,False,,,,,9.6
+2026-12-11,rac_32307245672,7:30,2026-12-11T19:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_55484499,Royal County Glory,9.05,11.0,8.5,11.0,False,,False,"Four wins in last six including LTO, finished strongly, model 20.8% (tempered by hold-up style in steady pace)",False,,,,,11.0
+2026-12-11,rac_32307245672,7:30,2026-12-11T19:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_52862537,Seoul Force,13.77,15.0,6.0,6.8,False,,False,"Won LTO over course and distance 13 days ago, prominent racer suits steady pace",False,,,,,6.8
+2026-12-11,rac_32307245672,7:30,2026-12-11T19:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_30941645,Feel The Need,9.41,11.0,9.0,10.0,False,,False,"Best fig 86 (10 lb above field), 9 lb well handicapped",False,,,,,10.0
+2026-12-11,rac_32307245672,7:30,2026-12-11T19:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_6307259,Documenting,2.21,2.61,34.0,48.0,False,,False,,False,,,,,48.0
+2026-12-11,rac_32307245672,7:30,2026-12-11T19:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_14985145,Eligible,2.71,3.21,26.0,42.0,False,,False,,False,,,,,42.0
+2026-12-11,rac_32307245672,7:30,2026-12-11T19:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_36207388,Shihoku,8.03,9.5,11.0,11.5,False,,False,,False,,,,,11.5
+2026-12-11,rac_32307245672,7:30,2026-12-11T19:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_53240824,On The Inlet,25.08,17.0,3.25,3.8,True,SKIP,False,"Comment and data flag winless run, unplaced LTO, 67-day absence; model 5.1% vs 25% market",False,,,,,3.8
+2026-12-11,rac_32307245672,7:30,2026-12-11T19:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_37220113,Cargin Bhui,8.28,9.8,10.0,11.5,False,,False,,False,,,,,11.5
+2026-12-11,rac_32307245672,7:30,2026-12-11T19:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_64388723,Regal Desire,1.13,1.34,67.0,110.0,False,,False,,False,,,,,110.0
+2026-12-11,rac_32307359955,7:45,2026-12-11T19:45:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_52054842,Sailor Batt,3.19,3.22,21.0,30.0,False,,False,,False,,,,,30.0
+2026-12-11,rac_32307359955,7:45,2026-12-11T19:45:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_39259878,Albion Power,3.81,3.84,21.0,20.0,False,,False,,False,,,,,20.0
+2026-12-11,rac_32307359955,7:45,2026-12-11T19:45:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_60626790,Princess Chloe,3.7,3.73,17.0,25.0,False,,False,,False,,,,,25.0
+2026-12-11,rac_32307359955,7:45,2026-12-11T19:45:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_37014103,Red Hugh O'Donnell,3.11,3.13,21.0,32.0,False,,False,,False,,,,,32.0
+2026-12-11,rac_32307359955,7:45,2026-12-11T19:45:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_54304369,Polanco,15.93,18.0,4.5,5.5,False,,False,"Best recent fig 61 is top of field, figures 6 lb above mark, won at trip; model 17.8%",False,,,,,5.5
+2026-12-11,rac_32307359955,7:45,2026-12-11T19:45:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_51800588,Enthusiastically,1.86,1.87,41.0,55.0,False,,False,,False,,,,,55.0
+2026-12-11,rac_32307359955,7:45,2026-12-11T19:45:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_47985735,Jasmine Affanalis,10.9,10.99,6.5,7.8,False,,False,,False,,,,,7.8
+2026-12-11,rac_32307359955,7:45,2026-12-11T19:45:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_36696212,Pansy Poe,2.26,1.7,26.0,55.0,False,,False,"Trainer 0/10 last 14 days, figures 13 lb below mark",False,,,,,55.0
+2026-12-11,rac_32307359955,7:45,2026-12-11T19:45:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_54842753,Spanish Princess,1.74,1.75,34.0,75.0,False,,False,,False,,,,,75.0
+2026-12-11,rac_32307359955,7:45,2026-12-11T19:45:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_53602234,Spiritofthedawn,20.59,20.75,3.75,3.75,True,BET,False,"Second in last two, figures 9 lb above mark, prominent style suits slow pace",False,,,,,3.75
+2026-12-11,rac_32307359955,7:45,2026-12-11T19:45:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_17390848188,Steppinoncats,11.3,11.39,5.5,8.6,False,,False,,False,,,,,8.6
+2026-12-11,rac_32307359955,7:45,2026-12-11T19:45:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_66655253,Aghadrum Boy,11.57,9.5,6.5,7.2,False,,False,Held up into a slow pace; model only 4.1%,False,,,,,7.2
+2026-12-11,rac_32307359955,7:45,2026-12-11T19:45:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_54432406,Sceitimini,2.77,2.79,26.0,30.0,False,,False,,False,,,,,30.0
+2026-12-11,rac_32307359955,7:45,2026-12-11T19:45:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_42226884,Cosmic Force,1.59,1.6,51.0,70.0,False,,False,,False,,,,,70.0
+2026-12-11,rac_32307359955,7:45,2026-12-11T19:45:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_37821560,Exceeding,2.15,2.17,26.0,70.0,False,,False,,False,,,,,70.0
+2026-12-11,rac_32307359955,7:45,2026-12-11T19:45:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_22939973,River Derwent,1.91,1.93,34.0,60.0,False,,False,,False,,,,,60.0
+2026-12-11,rac_32307359955,7:45,2026-12-11T19:45:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_19510351,Manhattan Dandy,1.62,1.63,41.0,75.0,False,,False,,False,,,,,75.0
+2026-12-11,rac_32307247609,8:00,2026-12-11T20:00:00+00:00,Southwell (AW),Flat,True,True,4,hrs_53294451,Come On Over,27.79,31.0,3.25,3.5,False,,False,"Best fig 78 (9 lb above field), first-time blinkers, prominent racer suits slow pace",False,,,,,3.5
+2026-12-11,rac_32307247609,8:00,2026-12-11T20:00:00+00:00,Southwell (AW),Flat,True,True,4,hrs_58196719,Arishka's Dream,18.15,17.58,5.0,5.4,False,,False,,False,,,,,5.4
+2026-12-11,rac_32307247609,8:00,2026-12-11T20:00:00+00:00,Southwell (AW),Flat,True,True,4,hrs_50434160,Tactical Blitz,10.78,9.5,8.5,9.2,False,,False,"Trainer 0 from 9 in 14 days, fifth and sixth in last two",False,,,,,9.2
+2026-12-11,rac_32307247609,8:00,2026-12-11T20:00:00+00:00,Southwell (AW),Flat,True,True,4,hrs_52710343,Head For Freedom,43.27,41.92,2.1,2.24,False,,False,,False,,,,,2.24
+2026-12-11,rac_32307361892,8:15,2026-12-11T20:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_46697357,Palmezzano,5.19,6.5,12.0,17.5,False,,True,Last-run fig 78 is 13 lb above field and 6 lb above mark,False,,,,,17.5
+2026-12-11,rac_32307361892,8:15,2026-12-11T20:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_15441566,Walhaan,3.25,3.37,19.0,30.0,False,,False,,False,,,,,30.0
+2026-12-11,rac_32307361892,8:15,2026-12-11T20:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_29906800,Wandering Rocks,7.56,7.85,8.0,12.5,False,,False,,False,,,,,12.5
+2026-12-11,rac_32307361892,8:15,2026-12-11T20:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_34678483,Big Dispute,13.41,10.0,5.0,6.2,True,SKIP,False,"Wide draw 17, form figures don't beat his mark, model 2.0%",False,,,,,6.2
+2026-12-11,rac_32307361892,8:15,2026-12-11T20:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_56843626,African Affair,11.55,11.99,7.0,7.0,False,,False,,False,,,,,7.0
+2026-12-11,rac_32307361892,8:15,2026-12-11T20:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_65745687,Phlox,5.24,5.44,13.0,15.5,False,,False,,False,,,,,15.5
+2026-12-11,rac_32307361892,8:15,2026-12-11T20:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_40260626,Young Churchill,9.71,10.08,6.5,9.2,False,,False,,False,,,,,9.2
+2026-12-11,rac_32307361892,8:15,2026-12-11T20:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_412712174,Dancing Steve,6.02,6.25,11.0,14.5,False,,False,,False,,,,,14.5
+2026-12-11,rac_32307361892,8:15,2026-12-11T20:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_32709649,Deed Pole,11.6,12.04,5.0,8.4,False,,False,,False,,,,,8.4
+2026-12-11,rac_32307361892,8:15,2026-12-11T20:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_35992551,Limestone Red,3.93,4.08,17.0,22.0,False,,False,,False,,,,,22.0
+2026-12-11,rac_32307361892,8:15,2026-12-11T20:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_37316104,Raydamann,2.31,2.4,26.0,44.0,False,,False,,False,,,,,44.0
+2026-12-11,rac_32307361892,8:15,2026-12-11T20:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_42944013,Wolfpack,1.53,1.59,41.0,90.0,False,,False,,False,,,,,90.0
+2026-12-11,rac_32307361892,8:15,2026-12-11T20:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_60279975,Je Suis Celebre,2.4,2.49,26.0,44.0,False,,False,,False,,,,,44.0
+2026-12-11,rac_32307361892,8:15,2026-12-11T20:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_55764506,A Pretty Penny,3.99,5.0,17.0,21.0,False,,True,Lone habitual front-runner who may get an uncontested lead,False,,,,,21.0
+2026-12-11,rac_32307361892,8:15,2026-12-11T20:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_54712357,Cherry Hill Girl,2.11,2.19,34.0,44.0,False,,False,,False,,,,,44.0
+2026-12-11,rac_32307361892,8:15,2026-12-11T20:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_53269181,Robot Rock,8.75,7.2,8.5,8.6,False,,False,"Trainer 0/8 last 14 days, figures 7 lb below field, ran 2 days ago",False,,,,,8.6
+2026-12-11,rac_32307361892,8:15,2026-12-11T20:15:00+00:00,Dundalk (AW),Flat,True,True,17,hrs_52054079,Nita,1.46,1.52,51.0,70.0,False,,False,,False,,,,,70.0
+2026-12-11,rac_32307249546,8:30,2026-12-11T20:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_41305166,Glorious Kitty,11.35,9.0,7.0,8.4,False,,False,"Recent figs 10 lb below mark, poor recent positions, seventh LTO",False,,,,,8.4
+2026-12-11,rac_32307249546,8:30,2026-12-11T20:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_35864402,North View,15.36,12.0,5.5,5.9,False,,False,Comment flags yard out of form (3/55 in 14d); model 5.4%,False,,,,,5.9
+2026-12-11,rac_32307249546,8:30,2026-12-11T20:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_35714399,Newsreader,29.62,31.93,2.75,3.05,False,,False,,False,,,,,3.05
+2026-12-11,rac_32307249546,8:30,2026-12-11T20:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_33165104,Shaw Park,14.45,12.5,5.5,6.6,False,,False,"Form tailing off: 9th LTO with fig 53, 8th before",False,,,,,6.6
+2026-12-11,rac_32307249546,8:30,2026-12-11T20:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_55700939,Girls Allowed,9.22,13.0,8.5,10.5,False,,True,"Best fig 71 (16 lb above field), 9 lb well handicapped, two wins in last three",False,,,,,10.5
+2026-12-11,rac_32307249546,8:30,2026-12-11T20:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_51736041,Sweet Lord,2.42,2.61,26.0,60.0,False,,False,,False,,,,,60.0
+2026-12-11,rac_32307249546,8:30,2026-12-11T20:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_17394098176,Beatrice Briannie,3.21,3.46,21.0,40.0,False,,False,,False,,,,,40.0
+2026-12-11,rac_32307249546,8:30,2026-12-11T20:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_45921596,Rovinia,3.95,4.26,17.0,30.0,False,,False,,False,,,,,30.0
+2026-12-11,rac_32307249546,8:30,2026-12-11T20:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_35015533,Brother Dave,2.58,2.78,29.0,40.0,False,,False,,False,,,,,40.0
+2026-12-11,rac_32307249546,8:30,2026-12-11T20:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_30151296,Mickey Mongoose,5.89,6.35,13.0,16.5,False,,False,,False,,,,,16.5
+2026-12-11,rac_32307249546,8:30,2026-12-11T20:30:00+00:00,Southwell (AW),Flat,True,True,11,hrs_35714483,First Encounter,1.96,2.11,34.0,65.0,False,,False,,False,,,,,65.0

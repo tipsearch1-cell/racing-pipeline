@@ -1,0 +1,71 @@
+{"meeting": "bangor_on_dee", "races": [
+  {"race_id": "rac_32307251483", "changes": [
+    {"horse_id": "hrs_57439228", "horse": "Thesoldiersminit", "chance_pct": 21.0, "reason": "OR 87 is 11 lb below field average, best figure 6 lb below, jumping mistakes in 2 of last 5, trainer 0/5"},
+    {"horse_id": "hrs_45855355", "horse": "Soldier In Mayo", "chance_pct": 20.0, "reason": "Fell last time, first run over hurdles, jumping mistakes in 2 of last 4; lone lead partly offsets"},
+    {"horse_id": "hrs_50667057", "horse": "Diamond White", "chance_pct": 10.0, "reason": "First-time tongue strap/cheekpieces, best figure 102 is 6 lb above field, won two starts back"},
+    {"horse_id": "hrs_40095678", "horse": "Paul Collins", "chance_pct": 5.2, "reason": "Trainer 0/10 in 14 days, 71 days off"},
+    {"horse_id": "hrs_51766253", "horse": "Blazing Duke", "chance_pct": 4.3, "reason": "Jumping mistakes in 3 of last 3, trainer cold 1/24, ninth last time"},
+    {"horse_id": "hrs_57909621", "horse": "Tails of Gold", "chance_pct": 3.2, "reason": "Returns from 264-day break"}
+  ], "checks": [
+    {"horse_id": "hrs_57439228", "horse": "Thesoldiersminit", "verdict": "SKIP", "reason": "Rated 11 lb below field average with figures below the field and jumping errors; trainer 0/5"}
+  ]},
+  {"race_id": "rac_32307617576", "changes": [
+    {"horse_id": "hrs_58196558", "horse": "Turbocharged", "chance_pct": 39.0, "reason": "Best figure 116 is 10 lb above field average, trainer 22/92 in 14 days, unbeaten in last two"},
+    {"horse_id": "hrs_17395478065", "horse": "Matudi La Colmine", "chance_pct": 5.0, "reason": "Returns from 236-day break"},
+    {"horse_id": "hrs_58843967", "horse": "Ercall Fox", "chance_pct": 1.9, "reason": "Returns from 315-day break and fell last time"},
+    {"horse_id": "hrs_61750150", "horse": "Pluto Star", "chance_pct": 1.0, "reason": "Best figure 14 lb below field average, trainer 0/10, first hurdles run"}
+  ], "checks": []},
+  {"race_id": "rac_32307253420", "changes": [
+    {"horse_id": "hrs_58412179", "horse": "Eastern Fire", "chance_pct": 35.0, "reason": "Best figure 116 tops the field (10 lb above average), won last time, trainer 22/92"},
+    {"horse_id": "hrs_45982272", "horse": "City of London", "chance_pct": 5.0, "reason": "Returns from 735-day break"}
+  ], "checks": []},
+  {"race_id": "rac_32307255357", "changes": [
+    {"horse_id": "hrs_40095937", "horse": "Babatunde", "chance_pct": 22.0, "reason": "Card calls him hard to fancy: winless in five, 45-day break, OR 6 lb below field average"},
+    {"horse_id": "hrs_40332565", "horse": "Anariza", "chance_pct": 13.0, "reason": "Trainer 0/21 in last 14 days"},
+    {"horse_id": "hrs_22689072", "horse": "Fay Ce Que Voudras", "chance_pct": 13.0, "reason": "Four wins in last five including last time out, won at this trip"},
+    {"horse_id": "hrs_50401673", "horse": "Blue Sky Dreaming", "chance_pct": 8.0, "reason": "First run over fences, trainer 0/14, beaten in last two"},
+    {"horse_id": "hrs_41814017", "horse": "Maccarellu", "chance_pct": 6.0, "reason": "First run over fences, sixth in each of last three"},
+    {"horse_id": "hrs_39259990", "horse": "El Rayo", "chance_pct": 5.5, "reason": "Returns from 609-day break"},
+    {"horse_id": "hrs_34571236", "horse": "Fortified Fortune", "chance_pct": 2.8, "reason": "Returns from 761-day break"},
+    {"horse_id": "hrs_24494561", "horse": "Clonakilty", "chance_pct": 1.2, "reason": "202 days off, trainer 0/11, faded 8.9% last run"}
+  ], "checks": [
+    {"horse_id": "hrs_40095937", "horse": "Babatunde", "verdict": "SKIP", "reason": "Winless in five, 45-day break and OR 6 lb below field; only one run in model data"}
+  ]},
+  {"race_id": "rac_32307259231", "changes": [
+    {"horse_id": "hrs_29156792", "horse": "Major Fortune", "chance_pct": 31.0, "reason": "Won last time, best figure 128 is 9 lb above field, figures 4 lb above mark, trainer 22/92"},
+    {"horse_id": "hrs_35054789", "horse": "Phantomofthepoints", "chance_pct": 3.8, "reason": "First run over fences, figures 8 lb below mark, faded last time"},
+    {"horse_id": "hrs_35150283", "horse": "Aboutdamntime", "chance_pct": 6.5, "reason": "Trainer 1/24, OR 6 lb below field, pulled up in 2 of last 5"}
+  ], "checks": [
+    {"horse_id": "hrs_29156792", "horse": "Major Fortune", "verdict": "BET", "reason": "Won last time with best figure in the field, looks well handicapped, trainer in form"}
+  ]},
+  {"race_id": "rac_32307257294", "changes": [
+    {"horse_id": "hrs_37807133", "horse": "Kap Ouest", "chance_pct": 15.5, "reason": "Returns from 280-day break, only 2 runs in data"},
+    {"horse_id": "hrs_39547718", "horse": "He's Bresilian", "chance_pct": 14.5, "reason": "Habitual leader likely to be taken on in a strong pace"},
+    {"horse_id": "hrs_37476579", "horse": "Billytherealbigred", "chance_pct": 9.5, "reason": "Returns from 650-day break, yard 1/24"},
+    {"horse_id": "hrs_47345284", "horse": "Sweeper System", "chance_pct": 12.5, "reason": "Won last two with figures improving to 115, hold-up style suits contested pace"},
+    {"horse_id": "hrs_51558171", "horse": "Halftheworldaway", "chance_pct": 9.5, "reason": "Best figure 15 lb below field, figures 11 lb below mark, eighth last time, yard 1/24"},
+    {"horse_id": "hrs_31965255", "horse": "Royal Mer", "chance_pct": 4.0, "reason": "Two wins and a third in last three, won at this trip"}
+  ], "checks": [
+    {"horse_id": "hrs_37807133", "horse": "Kap Ouest", "verdict": "SKIP", "reason": "280-day absence and lightly raced make fitness a doubt"}
+  ]},
+  {"race_id": "rac_32307261168", "changes": [
+    {"horse_id": "hrs_41263607", "horse": "Static", "chance_pct": 20.0, "reason": "Best figure 126 is 14 lb above field, figures 4 lb above mark, placed last two"},
+    {"horse_id": "hrs_47952989", "horse": "Lancelot Allen", "chance_pct": 14.5, "reason": "Returns from 297-day break with 166 lb"},
+    {"horse_id": "hrs_51800259", "horse": "Eddie My Eagle", "chance_pct": 15.0, "reason": "Returns from 261-day break; trainer 2/5 partly offsets"},
+    {"horse_id": "hrs_34859769", "horse": "Rossbridge", "chance_pct": 13.0, "reason": "Best figure 4 lb below field, OR 9 lb below field average"},
+    {"horse_id": "hrs_51800427", "horse": "Hurlyburly", "chance_pct": 8.5, "reason": "Best figure 10 lb below field average, winless in five"},
+    {"horse_id": "hrs_36824116", "horse": "Moutarde", "chance_pct": 10.0, "reason": "Won last time, wind surgery, trainer 2/7 (29%)"},
+    {"horse_id": "hrs_412711565", "horse": "Sauvignon", "chance_pct": 3.0, "reason": "Returns from 621-day break, pulled up last time"}
+  ], "checks": [
+    {"horse_id": "hrs_41263607", "horse": "Static", "verdict": "BET", "reason": "Best figures in the field and well handicapped, in good recent form"}
+  ]},
+  {"race_id": "rac_32307263105", "changes": [
+    {"horse_id": "hrs_17396785987", "horse": "Marcus Vitruvius", "chance_pct": 15.0, "reason": "Debutant with no form, trainer 0/14 in 14 days"},
+    {"horse_id": "hrs_17395268422", "horse": "Sunshine Sheila", "chance_pct": 20.0, "reason": "Won on debut, best figure 107 in field, finished strongly"},
+    {"horse_id": "hrs_17395404012", "horse": "Folkham", "chance_pct": 14.5, "reason": "Trainer 0/8 in last 14 days"},
+    {"horse_id": "hrs_17395796180", "horse": "Come With Me Now", "chance_pct": 9.5, "reason": "Trainer 2/7 (29%) in last 14 days"},
+    {"horse_id": "hrs_17396783901", "horse": "Cove Road", "chance_pct": 7.3, "reason": "Trainer 0/10 in last 14 days"}
+  ], "checks": [
+    {"horse_id": "hrs_17396785987", "horse": "Marcus Vitruvius", "verdict": "SKIP", "reason": "Unraced favourite from a stable 0/14 in the last fortnight"}
+  ]}
+]}

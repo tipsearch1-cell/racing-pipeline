@@ -1,0 +1,54 @@
+{"meeting": "doncaster", "races": [
+  {"race_id": "rac_32307222428", "changes": [
+    {"horse_id": "hrs_58283043", "horse": "Kelly Burn", "chance_pct": 19.0, "reason": "Only runner with hurdle form: 2nd at Warwick (fig 101), finished strongly; trainer 22/92 in 14 days"},
+    {"horse_id": "hrs_57878023", "horse": "Darius Dark", "chance_pct": 26.0, "reason": "First run over hurdles and model only 9.0%"},
+    {"horse_id": "hrs_59429671", "horse": "Reveur", "chance_pct": 6.5, "reason": "Hold-up horse in a race expected to be slowly run; first run over hurdles"},
+    {"horse_id": "hrs_63422576", "horse": "Diligo", "chance_pct": 3.0, "reason": "Back from a 217-day break, trainer 0/13 in 14 days, first run over hurdles"}
+  ], "checks": []},
+  {"race_id": "rac_32307224365", "changes": [
+    {"horse_id": "hrs_48953142", "horse": "Luckie Devil", "chance_pct": 19.0, "reason": "Pulled up in 2 of last 5; best figure 77 is 8 lb below the field average; comment says form is inconsistent"},
+    {"horse_id": "hrs_46483066", "horse": "Gone Country", "chance_pct": 23.0, "reason": "3 wins in last 5, recent figures 86/92 above field average, trainer 2/6 in 14 days, model 27.2%"},
+    {"horse_id": "hrs_58900359", "horse": "Popalot", "chance_pct": 5.8, "reason": "Held up in an expected steady pace and faded last time (-3.4%)"},
+    {"horse_id": "hrs_37987880", "horse": "Norah's Legacy", "chance_pct": 2.0, "reason": "Returns from a 666-day break"}
+  ], "checks": [
+    {"horse_id": "hrs_48953142", "horse": "Luckie Devil", "verdict": "SKIP", "reason": "Pulled up 2 of last 5, figures and rating well below the field average"}
+  ]},
+  {"race_id": "rac_32307226302", "changes": [
+    {"horse_id": "hrs_51831773", "horse": "Firm But Fair", "chance_pct": 27.0, "reason": "Consistently placed (fig 110 over fences); midfield run style suits the strong contested pace expected"},
+    {"horse_id": "hrs_45855369", "horse": "Shabalko d'Herm", "chance_pct": 20.0, "reason": "Habitual leader likely to be taken on; recent figures 6 lb below his mark"},
+    {"horse_id": "hrs_51123751", "horse": "Breezethroughlife", "chance_pct": 9.0, "reason": "Best figure 16 lb below the field average, 8 lb high in the weights, trainer 0/8, faded last time, likely to be taken on for the lead"},
+    {"horse_id": "hrs_36970423", "horse": "Torrent", "chance_pct": 5.5, "reason": "Pulled up last time, 9 lb high in the weights, trainer 0/8, likely to be taken on for the lead"}
+  ], "checks": [
+    {"horse_id": "hrs_51831773", "horse": "Firm But Fair", "verdict": "BET", "reason": "Consistent form, model 23.3% backs the market, and the pace should suit; no specific negative"}
+  ]},
+  {"race_id": "rac_32307228239", "changes": [
+    {"horse_id": "hrs_48818952", "horse": "Midnight View", "chance_pct": 19.0, "reason": "Best figure 90 is 5 lb below the field average; comment flags 7th and 4th before last win"},
+    {"horse_id": "hrs_47837342", "horse": "Killycarn", "chance_pct": 18.0, "reason": "Returns from a 232-day break, on his first run over fences"},
+    {"horse_id": "hrs_39431742", "horse": "Supreme George", "chance_pct": 14.0, "reason": "Recent figures 10 lb below his mark, faded badly last time (-12.2%), jumping mistakes in 2 of last 5"},
+    {"horse_id": "hrs_37987957", "horse": "Touquet", "chance_pct": 13.0, "reason": "Recent figures 22 lb below his mark, 8th of 8 last time and faded, jumping mistakes"},
+    {"horse_id": "hrs_35512659", "horse": "Granny Hawkins", "chance_pct": 20.0, "reason": "Best figure 105 is 10 lb above the field average (3rd at Huntingdon over fences), fit after 18 days"},
+    {"horse_id": "hrs_21387275", "horse": "Yes Indeed", "chance_pct": 6.0, "reason": "First-time blinkers"}
+  ], "checks": [
+    {"horse_id": "hrs_48818952", "horse": "Midnight View", "verdict": "SKIP", "reason": "Figures below the field average and only one good run in his last three"}
+  ]},
+  {"race_id": "rac_32307230176", "changes": [
+    {"horse_id": "hrs_57654632", "horse": "Hillberry Hill", "chance_pct": 42.0, "reason": "Jumping mistakes in 2 of last 3 runs; model only 27.0%"},
+    {"horse_id": "hrs_31395378", "horse": "My Chiquita", "chance_pct": 8.5, "reason": "Best figure 125 is the top recent figure here, trainer 3/5 in 14 days, finished strongly last time"},
+    {"horse_id": "hrs_49757806", "horse": "Cavalier du Luy", "chance_pct": 8.0, "reason": "Best figure 105 is 14 lb below the field average; pulled up 2 runs back"}
+  ], "checks": []},
+  {"race_id": "rac_32307232113", "changes": [
+    {"horse_id": "hrs_31259193", "horse": "Nobody Told Me", "chance_pct": 50.0, "reason": "Out again just 2 days after his last run; best figure 90 is 8 lb below the field average; jumping mistakes in 3 of last 5"},
+    {"horse_id": "hrs_24141264", "horse": "Ez Tiger", "chance_pct": 9.0, "reason": "Recent figures 100/98 with a win 2 runs back; model 32.5%"},
+    {"horse_id": "hrs_51650207", "horse": "Belaya River", "chance_pct": 12.5, "reason": "Returns from a 238-day break after two 5ths"},
+    {"horse_id": "hrs_40766705", "horse": "Aeroplane Blonde", "chance_pct": 12.0, "reason": "Returns from a 234-day break; trainer 0/4 in 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32307234050", "changes": [
+    {"horse_id": "hrs_46547172", "horse": "Crystal Spring", "chance_pct": 16.0, "reason": "Recent figures 7 lb below her mark; jumping mistakes in both runs in our data"},
+    {"horse_id": "hrs_58469236", "horse": "Frisky Whiskey", "chance_pct": 12.5, "reason": "Trainer 0/9 in 14 days; model only 7.9%"},
+    {"horse_id": "hrs_59678808", "horse": "Man Maid", "chance_pct": 10.0, "reason": "Recent figures 11 lb below her mark; best figure 11 lb below the field average"},
+    {"horse_id": "hrs_32868115", "horse": "Asa", "chance_pct": 3.0, "reason": "Poor recent form including a fall; held up in an expected steady pace"},
+    {"horse_id": "hrs_53081483", "horse": "Sevarana", "chance_pct": 19.0, "reason": "Best figure 105 is the top recent figure here, and a prominent racer, favoured by the expected steady pace"}
+  ], "checks": [
+    {"horse_id": "hrs_42226289", "horse": "Keep On Cobbling", "verdict": "BET", "reason": "Consistently placed with figures above the field average and model 23.6% agrees; the hold-up style in a steady pace is only a minor concern"}
+  ]}
+]}

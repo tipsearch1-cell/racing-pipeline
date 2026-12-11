@@ -1,0 +1,8 @@
+Provider,SelectionName,MarketType,StartTime,BetType,MinPrice,BSP,Course,OffUK,Code,MorningMedian
+Frankie,Firm But Fair,WIN,2026-12-11 12:50:00,BACK,3.32,false,Doncaster,12:50,Jumps,3.5
+Frankie,Major Fortune,WIN,2026-12-11 13:35:00,BACK,2.85,false,Bangor-on-Dee,13:35,Jumps,3.0
+Frankie,Static,WIN,2026-12-11 14:45:00,BACK,4.27,false,Bangor-on-Dee,14:45,Jumps,4.5
+Frankie,Thunder Rock,WIN,2026-12-11 15:00:00,BACK,2.85,false,Cheltenham,15:00,Jumps,3.0
+Frankie,Keep On Cobbling,WIN,2026-12-11 15:10:00,BACK,3.56,false,Doncaster,15:10,Jumps,3.75
+Frankie,Firewalker,WIN,2026-12-11 17:45:00,BACK,2.85,false,Dundalk (AW),17:45,Flat,3.0
+Frankie,Spiritofthedawn,WIN,2026-12-11 19:45:00,BACK,3.56,false,Dundalk (AW),19:45,Flat,3.75

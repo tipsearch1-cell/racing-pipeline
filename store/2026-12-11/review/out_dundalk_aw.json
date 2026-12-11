@@ -1,0 +1,49 @@
+{"meeting": "dundalk_aw", "races": [
+  {"race_id": "rac_32307350270", "changes": [
+    {"horse_id": "hrs_64781059", "horse": "Controlla", "chance_pct": 46.0, "reason": "70-day break flagged in comment; model rates her only 28%"},
+    {"horse_id": "hrs_63323295", "horse": "Matriarchal", "chance_pct": 14.5, "reason": "Last-run fig 87 is best in field, 28 lb above field average"},
+    {"horse_id": "hrs_17391290420", "horse": "Sapphire Sun", "chance_pct": 9.0, "reason": "Won last time 9 days ago, trainer 2/5 last 14 days, prominent style suits slow pace"},
+    {"horse_id": "hrs_17396160187", "horse": "Castledown", "chance_pct": 0.9, "reason": "Held up into a slow tactical pace; fig 41 is 18 lb below field"}
+  ], "checks": []},
+  {"race_id": "rac_32307352207", "changes": [
+    {"horse_id": "hrs_38465560", "horse": "Genesis", "chance_pct": 15.5, "reason": "Lone habitual front-runner (led 83%) may get an uncontested lead; won last time"},
+    {"horse_id": "hrs_30540783", "horse": "Wiltshire", "chance_pct": 0.9, "reason": "Recent figures 30 lb below his mark, six straight unplaced runs"},
+    {"horse_id": "hrs_23324903", "horse": "The Highway Rat", "chance_pct": 2.8, "reason": "Recent figures 6 lb below mark, unplaced in last three"},
+    {"horse_id": "hrs_57255079", "horse": "Fox In Flight", "chance_pct": 4.3, "reason": "Fig and OR 6 lb below field average; model only 2.6%"}
+  ], "checks": [
+    {"horse_id": "hrs_57315881", "horse": "Firewalker", "verdict": "BET", "reason": "Two wins from last three, best figure 93 is 15 lb above field; weight only negative"}
+  ]},
+  {"race_id": "rac_32307354144", "changes": [
+    {"horse_id": "hrs_52087140", "horse": "Poweracclaim", "chance_pct": 11.5, "reason": "57 days off, recent figures 14 lb below mark, top weight 10 lb above average"},
+    {"horse_id": "hrs_16763194", "horse": "Hero Of The Hour", "chance_pct": 14.5, "reason": "Won last two starts, best recent fig 56; model 16.4%"},
+    {"horse_id": "hrs_55882253", "horse": "Treasured Royal", "chance_pct": 7.5, "reason": "Recent figures 7 lb above mark, prominent style suits slow pace"},
+    {"horse_id": "hrs_53743270", "horse": "Bullet Bourbon", "chance_pct": 3.5, "reason": "Returns from 102-day break and is held up into a steady pace"},
+    {"horse_id": "hrs_35499513", "horse": "Platino Bianco", "chance_pct": 1.6, "reason": "Recent figures 12 lb below mark; last-run fig 36 is 14 lb below field"}
+  ], "checks": [
+    {"horse_id": "hrs_52087140", "horse": "Poweracclaim", "verdict": "SKIP", "reason": "57-day absence and figures 14 lb below his mark under top weight"}
+  ]},
+  {"race_id": "rac_32307356081", "changes": [
+    {"horse_id": "hrs_17396170617", "horse": "Who's Liby", "chance_pct": 29.0, "reason": "Debut fig 49 well below Shenata's 68, held up into a slow pace; model 9.8%"},
+    {"horse_id": "hrs_66494022", "horse": "Shenata", "chance_pct": 27.0, "reason": "Best fig 68 is 19 lb above field, second last time, trainer 2/5 last 14 days"},
+    {"horse_id": "hrs_17391968370", "horse": "Jade Fox", "chance_pct": 7.0, "reason": "Held up, steady gallop likely makes it hard to close"}
+  ], "checks": []},
+  {"race_id": "rac_32307358018", "changes": [
+    {"horse_id": "hrs_17394892942", "horse": "Transatlantico", "chance_pct": 12.5, "reason": "Held up, slow tactical pace against him; model 6.1%"},
+    {"horse_id": "hrs_55091841", "horse": "Ravishing", "chance_pct": 7.5, "reason": "First-time tongue tie; model rates her 11.1%"}
+  ], "checks": []},
+  {"race_id": "rac_32307359955", "changes": [
+    {"horse_id": "hrs_54304369", "horse": "Polanco", "chance_pct": 18.0, "reason": "Best recent fig 61 is top of field, figures 6 lb above mark, won at trip; model 17.8%"},
+    {"horse_id": "hrs_66655253", "horse": "Aghadrum Boy", "chance_pct": 9.5, "reason": "Held up into a slow pace; model only 4.1%"},
+    {"horse_id": "hrs_36696212", "horse": "Pansy Poe", "chance_pct": 1.7, "reason": "Trainer 0/10 last 14 days, figures 13 lb below mark"}
+  ], "checks": [
+    {"horse_id": "hrs_53602234", "verdict": "BET", "horse": "Spiritofthedawn", "reason": "Second in last two, figures 9 lb above mark, prominent style suits slow pace"}
+  ]},
+  {"race_id": "rac_32307361892", "changes": [
+    {"horse_id": "hrs_34678483", "horse": "Big Dispute", "chance_pct": 10.0, "reason": "Only win fig 65 is below OR 66, drawn 17 of 17, model just 2.0%"},
+    {"horse_id": "hrs_46697357", "horse": "Palmezzano", "chance_pct": 6.5, "reason": "Last-run fig 78 is 13 lb above field and 6 lb above mark"},
+    {"horse_id": "hrs_55764506", "horse": "A Pretty Penny", "chance_pct": 5.0, "reason": "Lone habitual front-runner who may get an uncontested lead"},
+    {"horse_id": "hrs_53269181", "horse": "Robot Rock", "chance_pct": 7.2, "reason": "Trainer 0/8 last 14 days, figures 7 lb below field, ran 2 days ago"}
+  ], "checks": [
+    {"horse_id": "hrs_34678483", "horse": "Big Dispute", "verdict": "SKIP", "reason": "Wide draw 17, form figures don't beat his mark, model 2.0%"}
+  ]}
+]}
