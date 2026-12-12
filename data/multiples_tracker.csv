@@ -35,3 +35,5 @@ day,bet_id,bookmaker,bet_type,legs,winners,stake,returns,pl
 2026-12-09,2026-12-09-William Hill-1,William Hill,Lucky 15,4,1,7.5,2.25,-5.25
 2026-12-09,2026-12-09-William Hill-2,William Hill,Trixie (3 doubles + treble),3,0,2.0,0.0,-2.0
 2026-12-10,2026-12-10-Betfred-1,Betfred,Trixie (3 doubles + treble),3,1,2.0,0.0,-2.0
+2026-12-11,2026-12-11-Betfred-single,Betfred,Single only (no partner leg),1,1,0.5,1.88,1.38
+2026-12-11,2026-12-11-William Hill-single,William Hill,Single only (no partner leg),1,0,0.5,0.0,-0.5
