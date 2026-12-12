@@ -1,0 +1,51 @@
+{"meeting": "lingfield", "races": [
+  {"race_id": "rac_32307389010", "changes": [
+    {"horse_id": "hrs_38667237", "horse": "Ronnies Reflection", "chance_pct": 27.0, "reason": "260-day absence, top-heavy 153lb and faded last run (-5.2% finishing speed)"},
+    {"horse_id": "hrs_33790855", "horse": "Elpologreg", "chance_pct": 14.0, "reason": "Recent figures 11lb below current mark and pulled up in 1 of last 2"},
+    {"horse_id": "hrs_33743962", "horse": "Lily Grace", "chance_pct": 10.5, "reason": "Winless in five, poor recent form and first run over fences"},
+    {"horse_id": "hrs_23906085", "horse": "King of Brazil", "chance_pct": 9.0, "reason": "Returns from a 388-day layoff, carries 9lb more than average"},
+    {"horse_id": "hrs_29816059", "horse": "Vendant", "chance_pct": 13.0, "reason": "Lone habitual front-runner, may get an uncontested lead; model 16.8%"},
+    {"horse_id": "hrs_50188033", "horse": "Just Forty", "chance_pct": 4.0, "reason": "Pulled up in each of last three outings, 168lb"}
+  ], "checks": []},
+  {"race_id": "rac_32307390947", "changes": [
+    {"horse_id": "hrs_37150911", "horse": "Lord Melbourne", "chance_pct": 30.0, "reason": "First run over hurdles in data; untested at jumping"},
+    {"horse_id": "hrs_17394113821", "horse": "Willow Tide", "chance_pct": 20.0, "reason": "Held-up type in a slow/tactical race, first run over hurdles"},
+    {"horse_id": "hrs_50906303", "horse": "Pitch And Toss", "chance_pct": 8.0, "reason": "Trainer 21/85 in 14 days, finished strongly last time, prominent style suits steady pace"},
+    {"horse_id": "hrs_63000483", "horse": "Le Lempriere", "chance_pct": 3.8, "reason": "Best figure 103, 10lb above field average; trainer 4/16 and prominent style suits pace"},
+    {"horse_id": "hrs_43002568", "horse": "Seeking Charles", "chance_pct": 1.8, "reason": "Trainer 0 wins from 16 runs in last 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32307392884", "changes": [], "checks": []},
+  {"race_id": "rac_32307394821", "changes": [
+    {"horse_id": "hrs_412653178", "horse": "Moon Monarch", "chance_pct": 13.0, "reason": "Recent figures 6lb below mark and best figure 8lb below field average"},
+    {"horse_id": "hrs_34401864", "horse": "Ventara", "chance_pct": 11.0, "reason": "Winless in last four and carries 159lb; aged 8, older than field"},
+    {"horse_id": "hrs_58900331", "horse": "Mr Winter", "chance_pct": 8.0, "reason": "Recent figures 12lb above current mark, best figure 17lb above field average"},
+    {"horse_id": "hrs_51124885", "horse": "Josh Central", "chance_pct": 4.5, "reason": "Poor recent finishing positions and held up in a likely steady gallop"},
+    {"horse_id": "hrs_60527782", "horse": "Cast's Georgie", "chance_pct": 2.5, "reason": "293-day break, poor form, trainer 0/13 in 14 days"},
+    {"horse_id": "hrs_59059273", "horse": "Lakeview Lass", "chance_pct": 2.8, "reason": "Best figure 16lb below field average, trainer 0/10, held up in slow pace"}
+  ], "checks": [
+    {"horse_id": "hrs_59367259", "horse": "Winston's Oath", "verdict": "BET", "reason": "Consistent recent form (win and two thirds), has won at trip, fresh 11-day turnaround"}
+  ]},
+  {"race_id": "rac_32307396758", "changes": [
+    {"horse_id": "hrs_39568298", "horse": "Swindon Village", "chance_pct": 19.5, "reason": "Recent figures 17lb below current mark and jumping mistakes in 3 of last 5, top weight 168lb"},
+    {"horse_id": "hrs_46233894", "horse": "Modern Man", "chance_pct": 15.0, "reason": "Returns from a 371-day break carrying 165lb"},
+    {"horse_id": "hrs_49578704", "horse": "Jeu d'Opale", "chance_pct": 12.0, "reason": "Pulled up last time and fell in 1 of last 3 jumps runs"},
+    {"horse_id": "hrs_26988360", "horse": "Icare Grandchamp", "chance_pct": 5.5, "reason": "Recent figures 14lb below mark and faded last time"},
+    {"horse_id": "hrs_29409541", "horse": "Classic Anthem", "chance_pct": 4.0, "reason": "595-day absence and ninth last time out"}
+  ], "checks": [
+    {"horse_id": "hrs_39568298", "horse": "Swindon Village", "verdict": "SKIP", "reason": "Figures 17lb below his mark plus repeated jumping mistakes undermine the favourite despite the lone lead"}
+  ]},
+  {"race_id": "rac_32307398695", "changes": [
+    {"horse_id": "hrs_30396177", "horse": "Icaque de L'Isle", "chance_pct": 9.5, "reason": "Lone habitual front-runner, may get an uncontested lead; has won at trip"},
+    {"horse_id": "hrs_25204760", "horse": "Happy And Fine", "chance_pct": 5.5, "reason": "Unseated twice in last five and jumping mistakes noted"},
+    {"horse_id": "hrs_51185974", "horse": "No Cure", "chance_pct": 5.0, "reason": "302-day break and faded on last run"}
+  ], "checks": []},
+  {"race_id": "rac_32307400632", "changes": [
+    {"horse_id": "hrs_58099510", "horse": "Monark Wood", "chance_pct": 13.0, "reason": "Trainer 0 wins from 13 runs in last 14 days"},
+    {"horse_id": "hrs_48414030", "horse": "Risk It All", "chance_pct": 11.0, "reason": "222-day break, jumping mistakes in 2 of last 5, first run over fences"},
+    {"horse_id": "hrs_61456122", "horse": "Gili Island", "chance_pct": 6.5, "reason": "Pulled up last time, unplaced since, OR 11lb below field average"},
+    {"horse_id": "hrs_33302654", "horse": "Mavis Pike", "chance_pct": 8.5, "reason": "Recent figures 6lb above current mark, best figure 11lb above field average"},
+    {"horse_id": "hrs_38174255", "horse": "Kourosh", "chance_pct": 7.5, "reason": "Placed in four of last five, second last time, quick 14-day turnaround"}
+  ], "checks": [
+    {"horse_id": "hrs_45346070", "horse": "Low Expectations", "verdict": "BET", "reason": "Best figure 100, 10lb above field average and trainer 2/8; no strong specific doubt beyond weight"}
+  ]}
+]}

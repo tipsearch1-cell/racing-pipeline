@@ -1,0 +1,52 @@
+{"meeting": "doncaster", "races": [
+  {"race_id": "rac_32307375451", "changes": [
+    {"horse_id": "hrs_17393455688", "horse": "Jet Bay", "chance_pct": 38.0, "reason": "Trainer 0/15 last 14 days and only 2 runs in data (model 15.5%)"},
+    {"horse_id": "hrs_17394658267", "horse": "Hang Out", "chance_pct": 15.0, "reason": "Best figure 119, 16 lb above field average, and lone leader likely to get an easy lead"}
+  ], "checks": []},
+  {"race_id": "rac_32307377388", "changes": [], "checks": []},
+  {"race_id": "rac_32307379325", "changes": [
+    {"horse_id": "hrs_34361614", "horse": "Jasmin de Grugy", "chance_pct": 16.0, "reason": "Unplaced last, PU two back, fall four back; figures 6 lb below mark and faded last run"},
+    {"horse_id": "hrs_21327649", "horse": "Docpickedme", "chance_pct": 16.5, "reason": "Recent figures 9 lb below current mark and best figure 10 lb below field average"},
+    {"horse_id": "hrs_28875294", "horse": "Alien Storm", "chance_pct": 20.0, "reason": "Trainer 6/16 last 14 days, won last time with fig 133 and finished strongly"},
+    {"horse_id": "hrs_33774643", "horse": "Dartmoor Pirate", "chance_pct": 11.5, "reason": "Pulled up last two runs and unseated before that; poor recent positions"},
+    {"horse_id": "hrs_14995512", "horse": "Hang In There", "chance_pct": 10.0, "reason": "Best figure 147 matches mark, 17 lb above field, finished strongly last time"},
+    {"horse_id": "hrs_34845825", "horse": "Cadell", "chance_pct": 10.0, "reason": "Won last time with fig 133 off OR 136, habitual leader (model 21.4%)"},
+    {"horse_id": "hrs_28294658", "horse": "King's Threshold", "chance_pct": 5.5, "reason": "Pulled up last time and jumping mistakes in 3 of last 4 runs"}
+  ], "checks": [
+    {"horse_id": "hrs_34361614", "horse": "Jasmin de Grugy", "verdict": "SKIP", "reason": "Poor recent form (0, P, F) and figures below his mark"}
+  ]},
+  {"race_id": "rac_32307381262", "changes": [
+    {"horse_id": "hrs_35417116", "horse": "Lavida Adiva", "chance_pct": 19.0, "reason": "Seventh last time and faded (-2.0% finishing speed); model only 10.5%"},
+    {"horse_id": "hrs_37631853", "horse": "Park Princess", "chance_pct": 25.0, "reason": "Trainer 4/15 last 14 days, has won at the trip, OR 5 lb above field average"},
+    {"horse_id": "hrs_40352494", "horse": "Jackie Hobbs", "chance_pct": 21.0, "reason": "First-time cheekpieces after a third last time"},
+    {"horse_id": "hrs_30486407", "horse": "Paggane", "chance_pct": 14.0, "reason": "Highest OR 139 and lone leader likely to get an easy lead, though first run over hurdles"},
+    {"horse_id": "hrs_38231319", "horse": "Molto Bene", "chance_pct": 7.0, "reason": "Trainer 6/16 last 14 days and consistently placed"},
+    {"horse_id": "hrs_39020919", "horse": "Heather Honey", "chance_pct": 2.5, "reason": "Best figure 16 lb and OR 11 lb below field average; eighth last time"}
+  ], "checks": [
+    {"horse_id": "hrs_35417116", "horse": "Lavida Adiva", "verdict": "SKIP", "reason": "Beaten 7th of 8 last time and faded; form model well below market"}
+  ]},
+  {"race_id": "rac_32307383199", "changes": [
+    {"horse_id": "hrs_55273113", "horse": "Indian River", "chance_pct": 15.0, "reason": "Recent figures 13 lb below current mark and 49 days off"},
+    {"horse_id": "hrs_34166643", "horse": "Williethebuilder", "chance_pct": 15.5, "reason": "Recent figures 6 lb above mark (best 147) and finished strongly last time"},
+    {"horse_id": "hrs_39109567", "horse": "Jubilee Alpha", "chance_pct": 2.2, "reason": "Recent figures 17 lb below current mark; seventh then PU"}
+  ], "checks": [
+    {"horse_id": "hrs_50841959", "horse": "Leaumec de Mee", "verdict": "BET", "reason": "Two straight wins, last fig 126, trainer 21/85 and finished strongly; jumping mistakes noted but no strong reason to oppose"}
+  ]},
+  {"race_id": "rac_32307385136", "changes": [
+    {"horse_id": "hrs_32780258", "horse": "Jeteye", "chance_pct": 18.0, "reason": "Recent figures 6 lb below current mark after rises, 159 lb off 111; model 11.6%"},
+    {"horse_id": "hrs_34457276", "horse": "Finn Lough", "chance_pct": 8.5, "reason": "Trainer 0/20 last 14 days and jumping mistakes/fall in recent runs"},
+    {"horse_id": "hrs_46384233", "horse": "Jupiter des Bordes", "chance_pct": 9.0, "reason": "Winless run, figures 6 lb below mark, best figure 9 lb below field"},
+    {"horse_id": "hrs_28891597", "horse": "My Gift To You", "chance_pct": 11.0, "reason": "Best recent figure 118, 9 lb above field average, has won at the trip"},
+    {"horse_id": "hrs_33165153", "horse": "Mumford's Magic", "chance_pct": 7.5, "reason": "Fell last time, jumping mistakes in 3 of last 5, figures 8 lb below mark"},
+    {"horse_id": "hrs_34253800", "horse": "Muskerry Rock", "chance_pct": 2.0, "reason": "Trainer 0/15, faded last time (-5.9%) and figures 7 lb below mark"}
+  ], "checks": [
+    {"horse_id": "hrs_32780258", "horse": "Jeteye", "verdict": "SKIP", "reason": "Winning figures (101-105) still 6 lb below his raised mark of 111"}
+  ]},
+  {"race_id": "rac_32307387073", "changes": [
+    {"horse_id": "hrs_48052480", "horse": "Ballynoe Boy", "chance_pct": 20.0, "reason": "Habitual leader likely to be taken on in a strong pace, 169 lb after 31 days"},
+    {"horse_id": "hrs_17391213238", "horse": "I've Got A Friend", "chance_pct": 18.0, "reason": "Trainer 0/13 last 14 days and likely to be taken on for the lead"},
+    {"horse_id": "hrs_20496182", "horse": "Tiger Orchid", "chance_pct": 8.0, "reason": "Midfield runner suited by strong contested pace; best figure 115, 7 lb above field"},
+    {"horse_id": "hrs_34845356", "horse": "Kintail", "chance_pct": 4.0, "reason": "Figures 11 lb below mark and leader likely to be taken on"},
+    {"horse_id": "hrs_20183793", "horse": "Iron Heart", "chance_pct": 2.0, "reason": "Returns from 558-day absence; trainer 0/15 last 14 days"}
+  ], "checks": []}
+]}

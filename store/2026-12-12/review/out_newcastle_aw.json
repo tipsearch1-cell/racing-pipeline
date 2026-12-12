@@ -1,0 +1,70 @@
+{"meeting": "newcastle_aw", "races": [
+  {"race_id": "rac_32307402569", "changes": [
+    {"horse_id": "hrs_28532693", "horse": "Humble Spark", "chance_pct": 17.0, "reason": "Trainer 0/11 last 14 days and a hold-up horse in a race where a steady pace is expected; back after only 7 days"},
+    {"horse_id": "hrs_53743431", "horse": "Mr Moonshine", "chance_pct": 15.5, "reason": "First-time visor, plus a rising fig 71 when second last time"},
+    {"horse_id": "hrs_35123662", "horse": "Golspie", "chance_pct": 12.0, "reason": "Trainer 5/15 last 14 days, form 142121 and improving figures"},
+    {"horse_id": "hrs_22354612", "horse": "Haveyoumissedme", "chance_pct": 7.0, "reason": "Aged 8, held up in a slow-pace race, 7th last time; model 5.4%"},
+    {"horse_id": "hrs_22381583", "horse": "Pleasant Man", "chance_pct": 4.0, "reason": "8th last time; figures 6 lb below his mark with 136 lb to carry"},
+    {"horse_id": "hrs_21857024", "horse": "Farasi Lane", "chance_pct": 2.4, "reason": "Poor recent finishes, aged 8, held up when a slow pace is likely"},
+    {"horse_id": "hrs_39960424", "horse": "Seventy", "chance_pct": 2.0, "reason": "Last fig 40 is 30 lb below his mark; held up when a slow pace is likely"},
+    {"horse_id": "hrs_54178404", "horse": "Savile Row", "chance_pct": 0.6, "reason": "100-day break, trainer 0/13, faded last time"}
+  ], "checks": [
+    {"horse_id": "hrs_28532693", "horse": "Humble Spark", "verdict": "SKIP", "reason": "Trainer 0/11 and a hold-up style against the expected steady pace; model only 12.8%"}
+  ]},
+  {"race_id": "rac_32307404506", "changes": [
+    {"horse_id": "hrs_64812930", "horse": "Virtuous Star", "chance_pct": 44.0, "reason": "Returns from a 196-day break after a single run"},
+    {"horse_id": "hrs_17393848899", "horse": "Hot Moonstone", "chance_pct": 5.0, "reason": "Trainer 9/32 last 14 days and 2nd last time; model 19.2%"}
+  ], "checks": []},
+  {"race_id": "rac_32307406443", "changes": [
+    {"horse_id": "hrs_17389051099", "horse": "Mollisha", "chance_pct": 19.0, "reason": "Comment says the risk is a winless run; 10th of 14 (fig 47) last time"},
+    {"horse_id": "hrs_63741923", "horse": "Marralyn", "chance_pct": 19.5, "reason": "First-time cheekpieces, finished strongly last time (+2.4%); trainer 3/16"},
+    {"horse_id": "hrs_64812916", "horse": "Time And Effort", "chance_pct": 18.5, "reason": "Trainer 5/15 last 14 days; best recent fig 58, 9 lb above the field average"},
+    {"horse_id": "hrs_7000002219", "horse": "Peacock's Way", "chance_pct": 11.0, "reason": "Comment says she is hard to fancy: finished 9th, 9th, 6th; model 4.3%"},
+    {"horse_id": "hrs_17389469342", "horse": "Suenicora Star", "chance_pct": 9.0, "reason": "Returns from a 104-day absence after a 7th"},
+    {"horse_id": "hrs_17390110787", "horse": "Mystic Unicorn", "chance_pct": 9.5, "reason": "Lone leader at a course where front-runners do well over 6f; first-time tongue tie"}
+  ], "checks": [
+    {"horse_id": "hrs_17389051099", "horse": "Mollisha", "verdict": "SKIP", "reason": "Comment flags a winless run, and she was well beaten (10th, fig 47) last time"}
+  ]},
+  {"race_id": "rac_32307408380", "changes": [
+    {"horse_id": "hrs_17391009853", "horse": "Rey de Vega", "chance_pct": 40.0, "reason": "Best fig in the field by 13 lb, finished strongly (+3.6%), prominent style suits the slow pace"},
+    {"horse_id": "hrs_17395807653", "horse": "Al Lazzaz", "chance_pct": 17.0, "reason": "9th of 12 on debut (fig 42), held up when a steady pace is likely; model 9.2%"}
+  ], "checks": []},
+  {"race_id": "rac_32307410317", "changes": [
+    {"horse_id": "hrs_46265471", "horse": "Jamaican Storm", "chance_pct": 15.0, "reason": "Trainer 0/9 last 14 days"},
+    {"horse_id": "hrs_36062047", "horse": "Lessay", "chance_pct": 12.5, "reason": "Won last time, finishing strongly (+2.8%); trainer 5/15"},
+    {"horse_id": "hrs_30837681", "horse": "Sea Legend", "chance_pct": 5.8, "reason": "Trainer 0/11, held up when a steady pace is likely, finished 5th, 5th, 8th"},
+    {"horse_id": "hrs_39960781", "horse": "Jersey Maverick", "chance_pct": 1.5, "reason": "Figures 12 lb below his mark, faded last time, trainer 0/9"}
+  ], "checks": [
+    {"horse_id": "hrs_34471850", "horse": "Moonstone Boy", "verdict": "BET", "reason": "Figures 8 lb above his mark, trainer 9/32; pace concern is minor"}
+  ]},
+  {"race_id": "rac_32307412254", "changes": [
+    {"horse_id": "hrs_58316342", "horse": "Allegrino", "chance_pct": 8.0, "reason": "Returns from a 92-day break; rating 8 lb below the field average"}
+  ], "checks": []},
+  {"race_id": "rac_32307414191", "changes": [
+    {"horse_id": "hrs_36207598", "horse": "Lion's House", "chance_pct": 14.0, "reason": "Comment: winless in his last six, 130 lb from stall 8, looks more of a place player"},
+    {"horse_id": "hrs_51800455", "horse": "Go Victor", "chance_pct": 18.5, "reason": "Lone leader, may get an uncontested lead; consistent figures"},
+    {"horse_id": "hrs_43385293", "horse": "Bonnie's Boy", "chance_pct": 13.5, "reason": "8th last time, winless in six, 135 lb from stall 9; model 11%"},
+    {"horse_id": "hrs_39191495", "horse": "Cayman Tai", "chance_pct": 13.0, "reason": "Two straight wins and the top figure (77), but carries 14 lb more than average"},
+    {"horse_id": "hrs_30765098", "horse": "Wen Moon", "chance_pct": 3.2, "reason": "Figures 15 lb below his mark, faded last time, 38 days off"},
+    {"horse_id": "hrs_52772307", "horse": "Pal Joey", "chance_pct": 1.8, "reason": "Figures 19 lb below his mark, trainer 0/11, poor recent finishes"}
+  ], "checks": [
+    {"horse_id": "hrs_36207598", "horse": "Lion's House", "verdict": "SKIP", "reason": "Comment says he is winless in six and looks more of a place player than a winner; model 10%"}
+  ]},
+  {"race_id": "rac_32307416128", "changes": [
+    {"horse_id": "hrs_55665967", "horse": "Zain Primus", "chance_pct": 14.0, "reason": "Comment says he has tailed off; poor recent finishes; model 8.1%"},
+    {"horse_id": "hrs_37475389", "horse": "Beale Street", "chance_pct": 15.0, "reason": "Trainer 0/9 last 14 days, form trending the wrong way"},
+    {"horse_id": "hrs_34666044", "horse": "Grand Traverse", "chance_pct": 11.0, "reason": "Winless in his last five, poor recent finishes; model 6.2%"},
+    {"horse_id": "hrs_19797358", "horse": "Juan Les Pins", "chance_pct": 12.5, "reason": "Won last time (fig 85), figures 5 lb above his mark, trainer 7/28"}
+  ], "checks": [
+    {"horse_id": "hrs_37701622", "horse": "Diligent Resdev", "verdict": "BET", "reason": "Fig 83 when 2nd last time, figures 6 lb above his mark; nothing specific against"}
+  ]},
+  {"race_id": "rac_32307418065", "changes": [
+    {"horse_id": "hrs_54525618", "horse": "Asian Journey", "chance_pct": 17.5, "reason": "Two straight wins, finished strongly, trainer 3/10"},
+    {"horse_id": "hrs_29918420", "horse": "Be Frank", "chance_pct": 13.0, "reason": "Figures 8 lb above his mark, finished strongly last time; best fig in the field"},
+    {"horse_id": "hrs_51800546", "horse": "Supreme Dancer", "chance_pct": 7.5, "reason": "Won last time finishing strongly (+7.5%), figures 5 lb above his mark"},
+    {"horse_id": "hrs_40165818", "horse": "Sanafi Zabeel", "chance_pct": 5.5, "reason": "86-day break, trainer 0/11, faded last time"},
+    {"horse_id": "hrs_41189645", "horse": "Ardaddy", "chance_pct": 5.5, "reason": "Lone leader, may get an uncontested lead; trainer 7/28, 2nd last time"}
+  ], "checks": [
+    {"horse_id": "hrs_29227275", "horse": "Signcastle City", "verdict": "BET", "reason": "Consistent, top five in each of his last six; nothing specific on the card against him"}
+  ]}
+]}

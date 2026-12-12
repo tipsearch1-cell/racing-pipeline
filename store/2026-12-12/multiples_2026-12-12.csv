@@ -1,0 +1,6 @@
+day,off_uk,course,race_id,horse,horse_id,best_price,median,bookmaker,price,also_ok_at,bet_id,bet_type,n_lines,stake_per_line,total_stake
+2026-12-12,3:28,Wolverhampton (AW),rac_32307423876,Oxford Circus,hrs_46078032,3.0,3.0,William Hill,3.0,Betfred 3,2026-12-12-William Hill-1,Lucky 15,15,0.5,7.5
+2026-12-12,4:30,Wolverhampton (AW),rac_32307425813,The Sweet Escape,hrs_50875146,4.33,4.0,William Hill,4.33,Betfred 4,2026-12-12-William Hill-1,Lucky 15,15,0.5,7.5
+2026-12-12,5:15,Newcastle (AW),rac_32307410317,Moonstone Boy,hrs_34471850,4.5,4.5,William Hill,4.5,Betfred 4.5,2026-12-12-William Hill-1,Lucky 15,15,0.5,7.5
+2026-12-12,6:00,Wolverhampton (AW),rac_32307431624,Bajan Bandit,hrs_30192414,4.0,3.75,William Hill,4.0,Betfred 3.75,2026-12-12-William Hill-1,Lucky 15,15,0.5,7.5
+2026-12-12,6:45,Newcastle (AW),rac_32307416128,Diligent Resdev,hrs_37701622,4.33,4.0,William Hill,4.33,Betfred 4,2026-12-12-William Hill-single,Single only (no partner leg),1,0.5,0.5

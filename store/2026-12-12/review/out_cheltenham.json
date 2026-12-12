@@ -1,0 +1,45 @@
+{"meeting": "cheltenham", "races": [
+  {"race_id": "rac_32307363829", "changes": [
+    {"horse_id": "hrs_62645485", "horse": "Television", "chance_pct": 42.0, "reason": "Returns from a 220-day break with form 6D-D and no runs in our data (model 11.3%)."},
+    {"horse_id": "hrs_63971166", "horse": "Don Dandy", "chance_pct": 37.0, "reason": "First-time tongue tie plus wind surgery, finished strongly (+2.5%) last time; model 48.5%, tempered by jumping mistakes."},
+    {"horse_id": "hrs_66160752", "horse": "Tokyo Tower", "chance_pct": 4.0, "reason": "Trainer 0 from 20 in last 14 days and faded (-6.0%) last time."}
+  ], "checks": []},
+  {"race_id": "rac_32307365766", "changes": [
+    {"horse_id": "hrs_40647334", "horse": "Tormund Giantsbane", "chance_pct": 19.0, "reason": "Comment flags 160 lb burden; recent figures 18 lb below mark and jumping mistakes in 3 of last 3 runs."},
+    {"horse_id": "hrs_48700505", "horse": "Champagne Chic", "chance_pct": 14.5, "reason": "Trainer 0 from 10 in last 14 days; comment notes form can dip under 152 lb."},
+    {"horse_id": "hrs_40646984", "horse": "Call Me Legend", "chance_pct": 9.5, "reason": "Strong contested pace (4 front-runners) should suit his midfield style; has won at this trip."}
+  ], "checks": [
+    {"horse_id": "hrs_40647334", "horse": "Tormund Giantsbane", "verdict": "SKIP", "reason": "Looks high in the weights (figures 18 lb below mark) with repeated jumping mistakes, and likely to be in a contested pace."}
+  ]},
+  {"race_id": "rac_32307367703", "changes": [
+    {"horse_id": "hrs_17389398418", "horse": "Whermyrosemarygoes", "chance_pct": 12.5, "reason": "First run over fences, likely to be taken on for the lead, trainer 0 from 7 in 14 days."},
+    {"horse_id": "hrs_40352487", "horse": "Kalista Love", "chance_pct": 12.5, "reason": "First-time cheekpieces and hold-up style suits the contested strong pace."},
+    {"horse_id": "hrs_34845902", "horse": "Shakeyatailfeather", "chance_pct": 8.0, "reason": "Yet to win under 164 lb, jumping mistakes in 3 of last 5, unseated recently and faded last time (model 4.3%)."},
+    {"horse_id": "hrs_46914119", "horse": "Lady Tadita", "chance_pct": 5.8, "reason": "Trainer 5 from 18 in last 14 days and first-time cheekpieces."},
+    {"horse_id": "hrs_32682566", "horse": "Bobbi's Beauty", "chance_pct": 1.6, "reason": "Well beaten eighth and faded (-6.1%) last time, trainer 0 from 12, likely taken on for the lead."}
+  ], "checks": [
+    {"horse_id": "hrs_17389398418", "horse": "Whermyrosemarygoes", "verdict": "SKIP", "reason": "Fencing debut in a race with four front-runners, so the lead will be contested; trainer cold (0/7)."}
+  ]},
+  {"race_id": "rac_32306290731", "changes": [
+    {"horse_id": "hrs_40494041", "horse": "Meetmebythesea", "chance_pct": 37.0, "reason": "Comment names 168 lb off a mark of 157 as the big risk; carries 14 lb more than average (model 14.4%)."},
+    {"horse_id": "hrs_28220458", "horse": "Twinjets", "chance_pct": 5.0, "reason": "Lone leader who may get an easy lead; best recent figure 156 tops the field and finished strongly last time."},
+    {"horse_id": "hrs_32597838", "horse": "Vincenzo", "chance_pct": 4.0, "reason": "Returns from 287 days off; comment says fitness is a question."},
+    {"horse_id": "hrs_34789755", "horse": "U Cant Be Serious", "chance_pct": 3.3, "reason": "Best figure 22 lb below field average and recent figures 12 lb below his mark."}
+  ], "checks": []},
+  {"race_id": "rac_32307369640", "changes": [
+    {"horse_id": "hrs_24263722", "horse": "Sans Bruit", "chance_pct": 31.0, "reason": "Lone leader who may be allowed an easy lead; consistent recent seconds."},
+    {"horse_id": "hrs_24675987", "horse": "Matterhorn", "chance_pct": 5.5, "reason": "Patchy recent form (seventh last time, two pulled-up runs), 59 days off and 163 lb."}
+  ], "checks": []},
+  {"race_id": "rac_32307371577", "changes": [
+    {"horse_id": "hrs_44450623", "horse": "Lord Byron", "chance_pct": 9.5, "reason": "Best recent figure 110 is well short of his OR 142 and trainer 0 from 7 in 14 days."}
+  ], "checks": []},
+  {"race_id": "rac_32307373514", "changes": [
+    {"horse_id": "hrs_58596552", "horse": "Highland Crystal", "chance_pct": 13.0, "reason": "Returns from 274 days off with 12 lb more than average, likely taken on for the lead."},
+    {"horse_id": "hrs_58745442", "horse": "Manganese", "chance_pct": 5.5, "reason": "275-day absence, trainer 0 from 13 in 14 days, likely taken on for the lead."},
+    {"horse_id": "hrs_41845636", "horse": "Charisma Cat", "chance_pct": 11.5, "reason": "Trainer 0 from 16 in last 14 days; 157 lb off 133 flagged in comment."},
+    {"horse_id": "hrs_29816451", "horse": "Take No Chances", "chance_pct": 10.0, "reason": "Best recent figure 142, 22 lb above field average, and trainer 25% in last 14 days."},
+    {"horse_id": "hrs_47192173", "horse": "Hornica", "chance_pct": 13.0, "reason": "Wind surgery, finished strongly (+5.9%) last time and carries 8 lb less than average."}
+  ], "checks": [
+    {"horse_id": "hrs_58596552", "horse": "Highland Crystal", "verdict": "SKIP", "reason": "Fitness doubt after 274 days off, top-weight burden and a contested pace with three front-runners."}
+  ]}
+]}

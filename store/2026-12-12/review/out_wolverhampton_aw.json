@@ -1,0 +1,52 @@
+{"meeting": "wolverhampton_aw", "races": [
+  {"race_id": "rac_32307420002", "changes": [
+    {"horse_id": "hrs_412652982", "horse": "Uncle Sam", "chance_pct": 28.0, "reason": "Top weight 135lb and only one win in last six per comment; model 22.5% well below market"},
+    {"horse_id": "hrs_51491559", "horse": "Queensmaite", "chance_pct": 7.5, "reason": "Best recent figure 58, 7lb above current mark (looks well handicapped)"},
+    {"horse_id": "hrs_64257935", "horse": "Auradue", "chance_pct": 4.5, "reason": "First-time cheekpieces and recent figures 5lb above mark; won over C&D-type trip two starts back"},
+    {"horse_id": "hrs_22111509", "horse": "Khabib", "chance_pct": 4.8, "reason": "Best recent figure 39, 10lb below current mark; ninth last time"},
+    {"horse_id": "hrs_41090854", "horse": "Fancy Dancer", "chance_pct": 7.0, "reason": "Trainer 2/4 last 14 days, consistent placings (229325)"}
+  ], "checks": []},
+  {"race_id": "rac_32307421939", "changes": [
+    {"horse_id": "hrs_17394051241", "horse": "Miss Deeds", "chance_pct": 54.0, "reason": "Best figure 95, 38lb above field average; trainer 5/13 last 14 days"},
+    {"horse_id": "hrs_63810999", "horse": "Goldtrader", "chance_pct": 17.0, "reason": "Only one decent figure (63) in three runs; model 5% far below market"},
+    {"horse_id": "hrs_65414538", "horse": "Spirit of Glory", "chance_pct": 15.0, "reason": "Debut figure 50, 7lb below field average; faces pace rival Miss Deeds for the lead"}
+  ], "checks": []},
+  {"race_id": "rac_32307423876", "changes": [
+    {"horse_id": "hrs_46078032", "horse": "Oxford Circus", "chance_pct": 33.0, "reason": "Best figure 67, 13lb above field and 6lb above mark; two recent wins; trainer 6/40"},
+    {"horse_id": "hrs_7000000273", "horse": "Coilltedudeisback", "chance_pct": 17.0, "reason": "Comment 'hard to fancy'; best figure 48 and OR 50 both well below field average"},
+    {"horse_id": "hrs_55454140", "horse": "Pulsar Star", "chance_pct": 17.0, "reason": "Winless in last six with midfield finishes (668568); carries 6lb more than average"},
+    {"horse_id": "hrs_49974022", "horse": "All About George", "chance_pct": 2.8, "reason": "Best figure 37, 17lb below field; held up in a steady-pace race; 58 days off"}
+  ], "checks": [
+    {"horse_id": "hrs_46078032", "horse": "Oxford Circus", "verdict": "BET", "reason": "Form figures and handicap mark all positive; no specific card reason to doubt"}
+  ]},
+  {"race_id": "rac_32307681497", "changes": [
+    {"horse_id": "hrs_50435315", "horse": "Blue Hill", "chance_pct": 18.5, "reason": "Best figure 67, recent figures 9lb above mark; placed in two of last three"},
+    {"horse_id": "hrs_37027032", "horse": "Made All", "chance_pct": 6.5, "reason": "Recent flat figures 7lb below mark; ninth and unplaced in last two"}
+  ], "checks": []},
+  {"race_id": "rac_32307425813", "changes": [
+    {"horse_id": "hrs_50875146", "horse": "The Sweet Escape", "chance_pct": 25.0, "reason": "Won last two over this C&D trip, figure 81 7lb above field; trainer 3/13"},
+    {"horse_id": "hrs_62678098", "horse": "Watch The King", "chance_pct": 16.0, "reason": "40-day absence and recent figures 18lb below mark per comment/DATA"},
+    {"horse_id": "hrs_66655568", "horse": "Colonnade", "chance_pct": 18.5, "reason": "Lone habitual front-runner may get an easy lead; won last time"},
+    {"horse_id": "hrs_56007959", "horse": "Merci Monsieur", "chance_pct": 13.0, "reason": "Seventh last time, faded, recent figures 9lb below mark"}
+  ], "checks": [
+    {"horse_id": "hrs_50875146", "horse": "The Sweet Escape", "verdict": "BET", "reason": "Two straight course-and-distance wins and in-form trainer; nothing on card to doubt"}
+  ]},
+  {"race_id": "rac_32307427750", "changes": [], "checks": []},
+  {"race_id": "rac_32307429687", "changes": [
+    {"horse_id": "hrs_20260646", "horse": "Intervention", "chance_pct": 29.0, "reason": "Aged 9, carries 6lb more than average, back after only 3 days; model 15.1%"},
+    {"horse_id": "hrs_41189694", "horse": "Edmond Halley", "chance_pct": 16.5, "reason": "Best figure 71, recent figures 6lb above mark; trainer 2/6 last 14 days"},
+    {"horse_id": "hrs_45791935", "horse": "Bad Habits", "chance_pct": 14.5, "reason": "Won last two, figures 5lb above mark, finished strongly last time"},
+    {"horse_id": "hrs_25082309", "horse": "Kit Gabriel", "chance_pct": 3.8, "reason": "Recent figures 22lb below mark; tailed off 13/13 last time"}
+  ], "checks": []},
+  {"race_id": "rac_32307431624", "changes": [
+    {"horse_id": "hrs_42846776", "horse": "El Fox", "chance_pct": 25.5, "reason": "On a hat-trick of wins; trainer 6/16 last 14 days"},
+    {"horse_id": "hrs_35336882", "horse": "Ziggy's Condor", "chance_pct": 6.8, "reason": "Out of sorts: ninth last time and poor recent finishing positions"}
+  ], "checks": [
+    {"horse_id": "hrs_30192414", "horse": "Bajan Bandit", "verdict": "BET", "reason": "Placed in five of last six, trainer 5/15, figure 65 above field; no strong card reason to doubt"}
+  ]},
+  {"race_id": "rac_32307433561", "changes": [
+    {"horse_id": "hrs_56437787", "horse": "Aerial Silk", "chance_pct": 10.5, "reason": "82-day absence, faded last time, held up in a steady-pace race"},
+    {"horse_id": "hrs_51800511", "horse": "Ubetterseethis", "chance_pct": 10.5, "reason": "59-day break, winless recent run, 134lb from draw 8"},
+    {"horse_id": "hrs_55545798", "horse": "Amber Hamur", "chance_pct": 6.3, "reason": "First-time visor, trainer 2/6 last 14 days, prominent racer suits steady pace"}
+  ], "checks": []}
+]}

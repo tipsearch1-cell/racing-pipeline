@@ -1,0 +1,72 @@
+{"meeting": "fairyhouse", "races": [
+  {"race_id": "rac_32307511041", "changes": [
+    {"horse_id": "hrs_44975196", "horse": "Talk The Talk", "chance_pct": 31.0, "reason": "Returns from 277-day break on first run over fences; model only 7.3%"},
+    {"horse_id": "hrs_56931063", "horse": "Apolon De Charnie", "chance_pct": 17.0, "reason": "Faded last run (-3.2% finishing speed), 224-day break, first run over fences"},
+    {"horse_id": "hrs_51123870", "horse": "Arcadian Emperor", "chance_pct": 12.0, "reason": "Proven over fences, best figure 129 is 9 lb above field, in the frame in last five"},
+    {"horse_id": "hrs_52236639", "horse": "Largy Star", "chance_pct": 6.5, "reason": "Best chase figure 136, 16 lb above field average; model 10.1%"}
+  ], "checks": []},
+  {"race_id": "rac_32307512978", "changes": [
+    {"horse_id": "hrs_50433152", "horse": "Port Authority", "chance_pct": 28.0, "reason": "Only 1 run in data; chase figure 124 below The Big Clubman's 132; model 11.8%"},
+    {"horse_id": "hrs_43637132", "horse": "Vicar Street", "chance_pct": 27.0, "reason": "OR 137 is 7 lb above field, trainer 26% last 14 days, won at trip; model 26.2%"},
+    {"horse_id": "hrs_51831612", "horse": "Gin Tonic", "chance_pct": 14.0, "reason": "Pulled up in 3 of last 4 jumps runs; trainer 0/14 last 14 days"},
+    {"horse_id": "hrs_39431679", "horse": "The Big Clubman", "chance_pct": 22.0, "reason": "Best figure 132, 10 lb above field average; model 40.6% (trainer cold tempers it)"},
+    {"horse_id": "hrs_52495541", "horse": "Look Sport", "chance_pct": 6.0, "reason": "Best figure 115 is 8 lb below field average; trainer 0/14"}
+  ], "checks": []},
+  {"race_id": "rac_32307514915", "changes": [
+    {"horse_id": "hrs_64073191", "horse": "Glen Echo", "chance_pct": 13.5, "reason": "Hurdle figure 103 is 13 lb above field average, second on hurdle debut"},
+    {"horse_id": "hrs_57504188", "horse": "Blissful Bonita", "chance_pct": 9.5, "reason": "Finished strongly last time (+4.9%), good recent positions; model 13.1%"},
+    {"horse_id": "hrs_63422527", "horse": "Chairmanforlife", "chance_pct": 4.2, "reason": "Jumping mistakes in 2 of last 3 runs and pulled up once"},
+    {"horse_id": "hrs_17393744599", "horse": "Contador", "chance_pct": 2.6, "reason": "Jumping mistakes mentioned in both hurdle runs"}
+  ], "checks": []},
+  {"race_id": "rac_32307516852", "changes": [
+    {"horse_id": "hrs_63357315", "horse": "The Flying Rambler", "chance_pct": 9.5, "reason": "Figures 6 lb below mark, hold-up horse in a steady pace, 50-day absence"},
+    {"horse_id": "hrs_40669041", "horse": "Arctic Piper", "chance_pct": 11.5, "reason": "Won last time 16 days ago, finished strongly (+6.8%), best fig 89 above field"},
+    {"horse_id": "hrs_61276544", "horse": "Million Dollar Man", "chance_pct": 5.0, "reason": "Poor recent positions, faded last time, hold-up horse in steady pace"},
+    {"horse_id": "hrs_64325688", "horse": "Bethpage Theatre", "chance_pct": 4.2, "reason": "Recent figures 13 lb below current mark; pulled up in 2 of last 5"},
+    {"horse_id": "hrs_51650298", "horse": "Beat The Devil", "chance_pct": 6.3, "reason": "Best figure 97 is 13 lb above field average, finished strongly last time"},
+    {"horse_id": "hrs_40920376", "horse": "Telnobody", "chance_pct": 4.0, "reason": "519-day absence, trainer 0/10 last 14 days, top weight"},
+    {"horse_id": "hrs_63104643", "horse": "Fay Og", "chance_pct": 5.5, "reason": "Best figure 95 is 11 lb above field average"},
+    {"horse_id": "hrs_31368701", "horse": "Leitzel", "chance_pct": 3.0, "reason": "Recent figures 19 lb below current mark"},
+    {"horse_id": "hrs_54644555", "horse": "Frontier Rose", "chance_pct": 4.3, "reason": "Recent figures 5 lb above mark (well handicapped), 9 lb less than average"},
+    {"horse_id": "hrs_29931657", "horse": "Get It Right", "chance_pct": 2.5, "reason": "Recent figures 12 lb below mark, hold-up horse in steady pace"},
+    {"horse_id": "hrs_55061601", "horse": "Talas Kera", "chance_pct": 3.0, "reason": "Won two starts back, won at trip; model 10.4%"}
+  ], "checks": [
+    {"horse_id": "hrs_40260661", "horse": "Max Meridius", "verdict": "BET", "reason": "Two recent thirds, best figure 94 is 10 lb above field, finished strongly; no strong reason to doubt"}
+  ]},
+  {"race_id": "rac_32307518789", "changes": [
+    {"horse_id": "hrs_59186568", "horse": "Too Hot To Trot", "chance_pct": 33.0, "reason": "Best figure 120 is 19 lb above field average, prominent in a steady pace"},
+    {"horse_id": "hrs_50188404", "horse": "Heldam", "chance_pct": 20.0, "reason": "225-day break and first run over hurdles"},
+    {"horse_id": "hrs_17394887727", "horse": "Got The Honours", "chance_pct": 8.0, "reason": "Figure 106 is 5 lb above field; model 12.4%"}
+  ], "checks": []},
+  {"race_id": "rac_32307683434", "changes": [
+    {"horse_id": "hrs_37687391", "horse": "Juke Box Rock", "chance_pct": 15.5, "reason": "Hold-up horse in expected steady pace, top weight 167 lb after 43 days, only 1 run in data"},
+    {"horse_id": "hrs_34874455", "horse": "Jolly Potter", "chance_pct": 12.0, "reason": "Best figure 80 is 6 lb below field average; model 6.3%"},
+    {"horse_id": "hrs_53081175", "horse": "Where Are You Now", "chance_pct": 13.0, "reason": "Won last time with figure 101, 15 lb above field (jumping errors noted)"},
+    {"horse_id": "hrs_51155958", "horse": "The Eggler", "chance_pct": 4.5, "reason": "153-day break, hold-up horse in steady pace"},
+    {"horse_id": "hrs_50402422", "horse": "Kinturk Nelson", "chance_pct": 3.3, "reason": "294-day break, faded last time (-5.0%)"},
+    {"horse_id": "hrs_38532732", "horse": "Miss Mini Bee", "chance_pct": 3.2, "reason": "Recent figures 9 lb below mark, hold-up horse in steady pace"},
+    {"horse_id": "hrs_50622390", "horse": "Land Of Punt", "chance_pct": 3.0, "reason": "Pulled up last time, poor recent positions"},
+    {"horse_id": "hrs_40767223", "horse": "Minority Interest", "chance_pct": 1.6, "reason": "216-day break, faded last time (-6.4%)"},
+    {"horse_id": "hrs_30138073", "horse": "Albatala", "chance_pct": 1.0, "reason": "Recent figures 12 lb below mark, poor recent positions"}
+  ], "checks": [
+    {"horse_id": "hrs_37687391", "horse": "Juke Box Rock", "verdict": "SKIP", "reason": "Held-up style versus a steady pace, 10 lb more than average and lightly raced in data"}
+  ]},
+  {"race_id": "rac_32307520726", "changes": [
+    {"horse_id": "hrs_53328317", "horse": "Ballinaboola Gold", "chance_pct": 10.0, "reason": "Best figure 78 below field average, back after only 4 days; model 4.0%"},
+    {"horse_id": "hrs_41090917", "horse": "Comanche Moon", "chance_pct": 9.5, "reason": "Trainer 0/11, jumping mistakes in 3 of last 5, hold-up horse in steady pace"},
+    {"horse_id": "hrs_36970332", "horse": "Johnny Cakes", "chance_pct": 7.0, "reason": "Hold-up horse in expected steady pace"},
+    {"horse_id": "hrs_34598151", "horse": "Its Not Over Yet", "chance_pct": 10.0, "reason": "Best figure 95 is 13 lb above field, finished strongly, prominent in steady pace"},
+    {"horse_id": "hrs_62361250", "horse": "Leo Messy", "chance_pct": 6.0, "reason": "Recent figures 13 lb below mark, best fig 15 lb below field"},
+    {"horse_id": "hrs_61277328", "horse": "Clonbury Court", "chance_pct": 5.0, "reason": "Poor recent positions, hold-up horse in steady pace"},
+    {"horse_id": "hrs_21614789", "horse": "Chosen Diamond", "chance_pct": 3.0, "reason": "270-day break after pulling up, aged 10"},
+    {"horse_id": "hrs_17389173130", "horse": "Fox Walk", "chance_pct": 1.9, "reason": "Recent figures 12 lb below mark, faded last time"}
+  ], "checks": [
+    {"horse_id": "hrs_46233635", "horse": "Sheer Raz", "verdict": "BET", "reason": "Unseat last time is a one-off; OR 94 is 9 lb above field and model 11.3% supports"}
+  ]},
+  {"race_id": "rac_32307522663", "changes": [
+    {"horse_id": "hrs_17395154735", "horse": "Bride Of Arainn", "chance_pct": 15.0, "reason": "Lone leader may get uncontested lead; figure 96 is 7 lb above field"},
+    {"horse_id": "hrs_17395477022", "horse": "Inner Bloom", "chance_pct": 11.0, "reason": "Figure 102 is 13 lb above field average"},
+    {"horse_id": "hrs_64295014", "horse": "Fiery Robin", "chance_pct": 1.1, "reason": "Best figure 69 is 20 lb below field average"},
+    {"horse_id": "hrs_17395157864", "horse": "Klass Ella", "chance_pct": 1.0, "reason": "Best figure 74 is 15 lb below field average, ninth last time"}
+  ], "checks": []}
+]}

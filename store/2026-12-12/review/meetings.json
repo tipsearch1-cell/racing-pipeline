@@ -1,0 +1,44 @@
+{
+ "fairyhouse": {
+  "course": "Fairyhouse",
+  "in": "/home/claude/racing-pipeline/store/2026-12-12/review/in_fairyhouse.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-12/review/out_fairyhouse.json",
+  "races": 8,
+  "checks": 3
+ },
+ "lingfield": {
+  "course": "Lingfield",
+  "in": "/home/claude/racing-pipeline/store/2026-12-12/review/in_lingfield.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-12/review/out_lingfield.json",
+  "races": 7,
+  "checks": 3
+ },
+ "doncaster": {
+  "course": "Doncaster",
+  "in": "/home/claude/racing-pipeline/store/2026-12-12/review/in_doncaster.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-12/review/out_doncaster.json",
+  "races": 7,
+  "checks": 4
+ },
+ "cheltenham": {
+  "course": "Cheltenham",
+  "in": "/home/claude/racing-pipeline/store/2026-12-12/review/in_cheltenham.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-12/review/out_cheltenham.json",
+  "races": 7,
+  "checks": 3
+ },
+ "wolverhampton_aw": {
+  "course": "Wolverhampton (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-12/review/in_wolverhampton_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-12/review/out_wolverhampton_aw.json",
+  "races": 9,
+  "checks": 3
+ },
+ "newcastle_aw": {
+  "course": "Newcastle (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-12/review/in_newcastle_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-12/review/out_newcastle_aw.json",
+  "races": 9,
+  "checks": 6
+ }
+}
