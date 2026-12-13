@@ -1,0 +1,10 @@
+OffUK,StartTimeUTC,Course,SelectionName,Code,Source,MorningMedian,MinPrice,BestPrice9am,Matchbook9am,ReviewerChancePct,MarketChancePct,Reason,Status
+12:10,2026-12-13T12:10:00+00:00,Navan,Young Rebel,Jumps,CHECK verdict BET,3.25,3.09,4.0,4.0,24.37,22.23,"Consistent recent form (2nd, 3rd), best recent figure 113 is top of the field, model 18.6% backs the market",BOT FILE
+13:10,2026-12-13T13:10:00+00:00,Navan,Fuusland,Jumps,CHECK verdict BET,4.33,4.11,4.4,4.4,21.24,19.36,"Consistently placed, best recent figure 111 is 9 lb above field and 9 lb above his mark",BOT FILE
+13:33,2026-12-13T13:33:00+00:00,Carlisle,Kazar Forez,Jumps,CHECK verdict BET,3.25,3.09,3.3,3.3,29.95,28.4,"Three wins in last five, has won at trip, finished strongly last run; no specific doubt beyond weight",BOT FILE
+13:42,2026-12-13T13:42:00+00:00,Navan,Park That,Jumps,CHECK verdict BET,4.0,3.8,4.4,4.4,23.77,21.36,"Second last time, in the frame 3 of last 5, top-rated and model 23.5% agrees despite 190-day break",BOT FILE
+14:08,2026-12-13T14:08:00+00:00,Carlisle,Bunker Bay,Jumps,reviewer BET flag,21.0,22.22,29.0,29.0,4.5,3.55,Form 1-1-2 recently and has won at this trip,PAPER - value flag (cut from bot from 27 Nov)
+14:08,2026-12-13T14:08:00+00:00,Carlisle,Jack Dempsey,Jumps,CHECK verdict BET,5.0,4.75,5.9,5.9,16.82,16.02,"Placed last two, finished strongly last run; no specific negative beyond being winless",BOT FILE
+14:17,2026-12-13T14:17:00+00:00,Navan,Potters Pal,Jumps,CHECK verdict BET,4.5,4.27,5.0,5.0,18.86,17.38,"Won 2 of last 3, fresh after 12 days, best recent figure 112 is 12 lb above field average",BOT FILE
+14:43,2026-12-13T14:43:00+00:00,Carlisle,Cote d'Ange,Jumps,CHECK verdict BET,3.25,3.09,3.8,3.8,26.46,24.78,"Won last time over 24f chase, highest-rated with good recent positions",BOT FILE
+14:52,2026-12-13T14:52:00+00:00,Navan,Anodandawink,Jumps,reviewer BET flag,8.5,9.52,13.0,13.0,10.5,8.32,Lone habitual leader may get an uncontested lead; won 3 of last 6; model 16.6%,PAPER - value flag (cut from bot from 27 Nov)

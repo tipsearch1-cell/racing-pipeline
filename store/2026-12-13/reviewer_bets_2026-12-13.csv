@@ -1,0 +1,8 @@
+Provider,SelectionName,MarketType,StartTime,BetType,MinPrice,BSP,Course,OffUK,Code,MorningMedian
+Frankie,Young Rebel,WIN,2026-12-13 12:10:00,BACK,3.09,false,Navan,12:10,Jumps,3.25
+Frankie,Fuusland,WIN,2026-12-13 13:10:00,BACK,4.11,false,Navan,13:10,Jumps,4.33
+Frankie,Kazar Forez,WIN,2026-12-13 13:33:00,BACK,3.09,false,Carlisle,13:33,Jumps,3.25
+Frankie,Park That,WIN,2026-12-13 13:42:00,BACK,3.8,false,Navan,13:42,Jumps,4.0
+Frankie,Jack Dempsey,WIN,2026-12-13 14:08:00,BACK,4.75,false,Carlisle,14:08,Jumps,5.0
+Frankie,Potters Pal,WIN,2026-12-13 14:17:00,BACK,4.27,false,Navan,14:17,Jumps,4.5
+Frankie,Cote d'Ange,WIN,2026-12-13 14:43:00,BACK,3.09,false,Carlisle,14:43,Jumps,3.25

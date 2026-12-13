@@ -1,0 +1,30 @@
+{
+ "southwell": {
+  "course": "Southwell",
+  "in": "/home/claude/racing-pipeline/store/2026-12-13/review/in_southwell.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-13/review/out_southwell.json",
+  "races": 7,
+  "checks": 2
+ },
+ "carlisle": {
+  "course": "Carlisle",
+  "in": "/home/claude/racing-pipeline/store/2026-12-13/review/in_carlisle.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-13/review/out_carlisle.json",
+  "races": 7,
+  "checks": 4
+ },
+ "navan": {
+  "course": "Navan",
+  "in": "/home/claude/racing-pipeline/store/2026-12-13/review/in_navan.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-13/review/out_navan.json",
+  "races": 7,
+  "checks": 7
+ },
+ "wincanton": {
+  "course": "Wincanton",
+  "in": "/home/claude/racing-pipeline/store/2026-12-13/review/in_wincanton.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-13/review/out_wincanton.json",
+  "races": 6,
+  "checks": 0
+ }
+}

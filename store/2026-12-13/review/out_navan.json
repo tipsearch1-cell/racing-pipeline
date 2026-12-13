@@ -1,0 +1,76 @@
+{"meeting": "navan", "races": [
+  {"race_id": "rac_32307524600", "changes": [
+    {"horse_id": "hrs_52709412", "horse": "Radiator Springs", "chance_pct": 11.0, "reason": "Habitual leader likely to be taken on in a strong, contested pace; carries 10 lb more than average"},
+    {"horse_id": "hrs_36614942", "horse": "Papagei", "chance_pct": 7.0, "reason": "Best recent figure 95 is 13 lb below field average; jumping mistakes in 2 of last 5"},
+    {"horse_id": "hrs_36614354", "horse": "Theflyingbee", "chance_pct": 7.0, "reason": "Recent figures 6 lb below current mark; aged 9 and winless in last five"},
+    {"horse_id": "hrs_43228087", "horse": "Combs", "chance_pct": 5.5, "reason": "Recent figures 10 lb below mark, 166 lb off 120, jumping mistakes in 2 of last 5"},
+    {"horse_id": "hrs_53328261", "horse": "Likealightswitch", "chance_pct": 4.0, "reason": "Recent figures 5 lb above current mark (well handicapped); fig 110 last time"},
+    {"horse_id": "hrs_30208157", "horse": "Duke Of Leggagh", "chance_pct": 2.3, "reason": "Best recent figure 114 is 6 lb above field average and 4 lb above his mark"},
+    {"horse_id": "hrs_29104593", "horse": "Rockbrook", "chance_pct": 1.5, "reason": "Leader likely taken on in a strong pace; jumping mistakes in 3 of last 5; aged 9"}
+  ], "checks": [
+    {"horse_id": "hrs_51434404", "horse": "Young Rebel", "verdict": "BET", "reason": "Consistent recent form (2nd, 3rd), best recent figure 113 is top of the field, model 18.6% backs the market"}
+  ]},
+  {"race_id": "rac_32307526537", "changes": [
+    {"horse_id": "hrs_61684518", "horse": "Who's Going", "chance_pct": 14.5, "reason": "Comment notes unplaced or well beaten in other recent runs; last-run fig 109 below several rivals; model only 3.2%"},
+    {"horse_id": "hrs_41190079", "horse": "Red Acres Georgie", "chance_pct": 10.0, "reason": "Best recent figure 114, 8 lb above field average, with good recent finishing positions"},
+    {"horse_id": "hrs_32668433", "horse": "Ms Agartha Yeats", "chance_pct": 6.5, "reason": "Second last time with figure 115, 9 lb above field average"},
+    {"horse_id": "hrs_57654513", "horse": "It's Bobsled Time", "chance_pct": 4.5, "reason": "Figures 7 lb below mark and below field; jumping mistakes and a fall in last 5"},
+    {"horse_id": "hrs_50402422", "horse": "Kinturk Nelson", "chance_pct": 3.5, "reason": "295-day absence after a seventh, faded 5% last run, OR 15 lb below field"},
+    {"horse_id": "hrs_40095671", "horse": "Nelson County", "chance_pct": 3.5, "reason": "267-day absence, trainer 0 from 8 in 14 days, first run over hurdles in data"},
+    {"horse_id": "hrs_47620874", "horse": "Mossy Way", "chance_pct": 2.4, "reason": "Recent figures 8 lb below mark, faded last time, jumping mistakes in 2 of last 4"},
+    {"horse_id": "hrs_35337568", "horse": "Bhean Saibhre", "chance_pct": 3.8, "reason": "Comment: arrives in cracking nick, won last time and second before, fresh after 18 days"},
+    {"horse_id": "hrs_56559279", "horse": "Cala Gracioneta", "chance_pct": 2.0, "reason": "Form trending down 5-6-7; figures 9 lb below mark and 13 lb below field"},
+    {"horse_id": "hrs_37563750", "horse": "Maxwell Smart", "chance_pct": 1.3, "reason": "Trainer 0 from 10 in last 14 days; ninth last time after 53 days off"}
+  ], "checks": [
+    {"horse_id": "hrs_61684518", "horse": "Who's Going", "verdict": "SKIP", "reason": "Form 080-41 is mostly poor with one win; last-run fig 109 is below Red Acres Georgie (114) and Ms Agartha Yeats (115); model 3.2%"}
+  ]},
+  {"race_id": "rac_32307528474", "changes": [
+    {"horse_id": "hrs_58132655", "horse": "Drumconnor Hill", "chance_pct": 10.5, "reason": "Trainer 0 from 15 in last 14 days; PU in last 5"},
+    {"horse_id": "hrs_29522689", "horse": "Private Policy", "chance_pct": 10.0, "reason": "Prominent racer suited by slow tactical pace, finished strongly last time, model 13.2%"},
+    {"horse_id": "hrs_50221297", "horse": "Bergamasquo", "chance_pct": 6.5, "reason": "Fall and pulled up in recent runs, jumping mistakes in 2 of last 5"},
+    {"horse_id": "hrs_36371230", "horse": "Dolly Watkins", "chance_pct": 6.5, "reason": "Fell last time and returns from 233-day absence"},
+    {"horse_id": "hrs_34571362", "horse": "Spellacy's Cross", "chance_pct": 3.5, "reason": "Hold-up horse in a steady pace; best figure 85 is 17 lb below field average"},
+    {"horse_id": "hrs_51124185", "horse": "Grandy Lane", "chance_pct": 3.0, "reason": "Poor recent finishing positions, faded last time, fall and PU in last 5"}
+  ], "checks": [
+    {"horse_id": "hrs_66272430", "horse": "Fuusland", "verdict": "BET", "reason": "Consistently placed, best recent figure 111 is 9 lb above field and 9 lb above his mark"}
+  ]},
+  {"race_id": "rac_32307530411", "changes": [
+    {"horse_id": "hrs_40096035", "horse": "Champagne Jury", "chance_pct": 15.0, "reason": "Comment flags 166 lb as a big weight; jumping mistakes in 2 of last 4; well beaten recently"},
+    {"horse_id": "hrs_38649737", "horse": "Stoneyford Lady", "chance_pct": 18.5, "reason": "Won last time with best figure 110 (8 lb above field), finished strongly +6.5%"},
+    {"horse_id": "hrs_58347555", "horse": "Piccolo Player", "chance_pct": 9.5, "reason": "Back-to-back eighths, figures 8 lb below mark and 14 lb below field; jumping mistakes"},
+    {"horse_id": "hrs_50188831", "horse": "Saveforarainyday", "chance_pct": 10.0, "reason": "Recent figures 8 lb below current mark; tenth last time"}
+  ], "checks": [
+    {"horse_id": "hrs_40260563", "horse": "Park That", "verdict": "BET", "reason": "Second last time, in the frame 3 of last 5, top-rated and model 23.5% agrees despite 190-day break"}
+  ]},
+  {"race_id": "rac_32307532348", "changes": [
+    {"horse_id": "hrs_34361320", "horse": "Prince Palace", "chance_pct": 9.0, "reason": "OR 6 lb below field, jumping mistakes and PU in last 5, twelfth of 13 two runs back"},
+    {"horse_id": "hrs_33205151", "horse": "Jupiter Du Gite", "chance_pct": 5.5, "reason": "Recent figures 6 lb below mark and poor recent finishing positions"},
+    {"horse_id": "hrs_38305260", "horse": "Minella Post", "chance_pct": 4.5, "reason": "Recent figures 19 lb below mark, partly offset by likely uncontested lead"},
+    {"horse_id": "hrs_39109581", "horse": "Bridie's Beau", "chance_pct": 3.5, "reason": "196-day absence after PU; pulled up 2 of last 4 with jumping mistakes in 3"},
+    {"horse_id": "hrs_23961623", "horse": "Duffys Hodey", "chance_pct": 3.8, "reason": "Recent figures 11 lb below mark; jumping mistakes in 3 of last 5"}
+  ], "checks": [
+    {"horse_id": "hrs_50188432", "horse": "Potters Pal", "verdict": "BET", "reason": "Won 2 of last 3, fresh after 12 days, best recent figure 112 is 12 lb above field average"}
+  ]},
+  {"race_id": "rac_32307534285", "changes": [
+    {"horse_id": "hrs_41190002", "horse": "Daydream Nation", "chance_pct": 17.0, "reason": "Form 30-535 with no recent win, top weight 166 lb, jumping mistakes in 2 of last 5; model only 7.2%"},
+    {"horse_id": "hrs_50188852", "horse": "Anodandawink", "chance_pct": 10.5, "reason": "Lone habitual leader may get an uncontested lead; won 3 of last 6; model 16.6%"},
+    {"horse_id": "hrs_34775083", "horse": "So They Tell Me", "chance_pct": 10.5, "reason": "286-day absence, two PUs in last five, jumping mistakes in 2 of last 3"},
+    {"horse_id": "hrs_34253772", "horse": "Maxi Mac Gold", "chance_pct": 9.0, "reason": "166-day absence with 163 lb to carry"},
+    {"horse_id": "hrs_23274237", "horse": "Onethreefivenotout", "chance_pct": 7.5, "reason": "Comment: a fall and unseated rider in last three raise jumping doubts"},
+    {"horse_id": "hrs_38649653", "horse": "Mywayofthinkin", "chance_pct": 6.3, "reason": "Jumping mistakes in both runs in data, well beaten in both"},
+    {"horse_id": "hrs_24372733", "horse": "Ney", "chance_pct": 4.2, "reason": "Recent figures 17 lb below current mark; sixth and seventh last two"},
+    {"horse_id": "hrs_40786319", "horse": "Kingkong Ciergues", "chance_pct": 3.0, "reason": "Pulled up last two, 285-day absence, first run over fences"},
+    {"horse_id": "hrs_29226225", "horse": "No Time To Wait", "chance_pct": 2.7, "reason": "Pulled up 2 of last 4, jumping mistakes in 3 of last 4"},
+    {"horse_id": "hrs_23165324", "horse": "Clonmeen", "chance_pct": 1.8, "reason": "Recent figures 13 lb below mark, aged 11, ninth last time"}
+  ], "checks": [
+    {"horse_id": "hrs_41190002", "horse": "Daydream Nation", "verdict": "SKIP", "reason": "Winless recent form 5-3-5, top weight, jumping mistakes in 2 of last 5; model 7.2% well below market"}
+  ]},
+  {"race_id": "rac_32307536222", "changes": [
+    {"horse_id": "hrs_58745827", "horse": "Oh My Word", "chance_pct": 22.0, "reason": "Returns from 364-day absence; no form in data, model 13.3%"},
+    {"horse_id": "hrs_51558052", "horse": "Ealu", "chance_pct": 20.0, "reason": "285-day absence and fell two starts back"},
+    {"horse_id": "hrs_17393626740", "horse": "Klassical Kid", "chance_pct": 11.0, "reason": "Hold-up runner in a slow tactical pace, hard to close"},
+    {"horse_id": "hrs_17395255906", "horse": "Heron Hill", "chance_pct": 12.0, "reason": "Unbeaten, best recent figure 112 is top of the field (4 lb above average), prominent style suits slow pace"}
+  ], "checks": [
+    {"horse_id": "hrs_58745827", "horse": "Oh My Word", "verdict": "SKIP", "reason": "364-day absence and no runs in data; model 13.3% half the market chance"}
+  ]}
+]}

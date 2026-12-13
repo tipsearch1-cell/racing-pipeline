@@ -1,0 +1,51 @@
+{"meeting": "carlisle", "races": [
+  {"race_id": "rac_32307435498", "changes": [
+    {"horse_id": "hrs_17396731751", "horse": "Onehellofalaugh", "chance_pct": 4.5, "reason": "Returns from 308-day break and trainer 0/21 in last 14 days"},
+    {"horse_id": "hrs_41379457", "horse": "Eroico", "chance_pct": 2.0, "reason": "Jumping mistakes in both of last 2 runs; hurdle figs only 98"},
+    {"horse_id": "hrs_17395160993", "horse": "Old Colony", "chance_pct": 2.8, "reason": "Prominent racer suits slow tactical pace; finished strongly last run"},
+    {"horse_id": "hrs_52205307", "horse": "Wicklow Way", "chance_pct": 2.8, "reason": "Hurdle fig 104 when 2nd last run and finished strongly"},
+    {"horse_id": "hrs_64360912", "horse": "Office Banter", "chance_pct": 0.9, "reason": "Best fig 8lb below field, hold-up horse in steady pace, trainer 0/10, hurdles debut"},
+    {"horse_id": "hrs_33303921", "horse": "Pfingstberg", "chance_pct": 0.45, "reason": "Best fig 12lb below field and poor recent finishing positions"},
+    {"horse_id": "hrs_17394721890", "horse": "Noble Thistle", "chance_pct": 0.5, "reason": "Held up, steady gallop likely makes it hard to close; 7/8 last run"}
+  ], "checks": []},
+  {"race_id": "rac_32307437435", "changes": [
+    {"horse_id": "hrs_37807119", "horse": "Gamesters Guy", "chance_pct": 8.0, "reason": "239-day absence, pulled up last time, stable 0/21, jumping mistakes"},
+    {"horse_id": "hrs_29327130", "horse": "Marty McFly", "chance_pct": 3.3, "reason": "Pulled up only 7 days ago and trainer 0/10 in last 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32307439372", "changes": [
+    {"horse_id": "hrs_50590309", "horse": "Sanilam", "chance_pct": 15.0, "reason": "Trainer 0/10 last 14 days, pulled up two back, 42-day break; model only 9.8%"},
+    {"horse_id": "hrs_41052725", "horse": "Gillane", "chance_pct": 12.0, "reason": "Recent figures 22lb below current mark, looks high in the weights"},
+    {"horse_id": "hrs_34526184", "horse": "Nab Wood", "chance_pct": 12.0, "reason": "274-day absence carrying 149lb"},
+    {"horse_id": "hrs_26861625", "horse": "Iroko", "chance_pct": 8.0, "reason": "246-day break, trainer 0/21, top weight 168lb, first run over hurdles"},
+    {"horse_id": "hrs_52056011", "horse": "Royal Gladiator", "chance_pct": 6.5, "reason": "Poor recent trend (8th, 10th) and figures 16lb below mark"}
+  ], "checks": [
+    {"horse_id": "hrs_50590309", "horse": "Sanilam", "verdict": "SKIP", "reason": "Stable 0/10 in 14 days, PU two back and 42 days off give specific doubts"}
+  ]},
+  {"race_id": "rac_32307441309", "changes": [
+    {"horse_id": "hrs_46892258", "horse": "Oh Clare", "chance_pct": 23.0, "reason": "First-time tongue tie after wind surgery, good recent form"},
+    {"horse_id": "hrs_39469101", "horse": "That One", "chance_pct": 10.5, "reason": "Faded last run, poor recent positions, held up in a likely steady pace"},
+    {"horse_id": "hrs_39296523", "horse": "Canunclecani", "chance_pct": 8.5, "reason": "Returns from 300-day break with 158lb, winless in last five"}
+  ], "checks": [
+    {"horse_id": "hrs_40166056", "horse": "Kazar Forez", "verdict": "BET", "reason": "Three wins in last five, has won at trip, finished strongly last run; no specific doubt beyond weight"}
+  ]},
+  {"race_id": "rac_32307443246", "changes": [
+    {"horse_id": "hrs_21461636", "horse": "Rickety Gate", "chance_pct": 12.5, "reason": "Won last time, trainer 25% last 14 days, first-time cheekpieces"},
+    {"horse_id": "hrs_17392037208", "horse": "Funny Hunny", "chance_pct": 11.0, "reason": "Figures 9lb below mark and jumping mistakes in 2 of last 3"},
+    {"horse_id": "hrs_27068048", "horse": "Heritier", "chance_pct": 4.5, "reason": "Best fig 18lb below field, trainer 0/11, poor recent positions"},
+    {"horse_id": "hrs_48644547", "horse": "Eagle's Cairn", "chance_pct": 2.8, "reason": "Pulled up in 3 of last 4 and returns from 235-day break"},
+    {"horse_id": "hrs_26607371", "horse": "Bunker Bay", "chance_pct": 4.5, "reason": "Form 1-1-2 recently and has won at this trip"}
+  ], "checks": [
+    {"horse_id": "hrs_46974886", "verdict": "BET", "horse": "Jack Dempsey", "reason": "Placed last two, finished strongly last run; no specific negative beyond being winless"}
+  ]},
+  {"race_id": "rac_32307445183", "changes": [
+    {"horse_id": "hrs_34221117", "horse": "Cave Hill", "chance_pct": 8.5, "reason": "Best fig 14lb below field, jumping mistakes in 2 of last 5"},
+    {"horse_id": "hrs_39431539", "horse": "Jet Light", "chance_pct": 8.5, "reason": "Winless in last four, best fig 8lb below field, 43 days off"},
+    {"horse_id": "hrs_46013793", "horse": "Malayalam", "chance_pct": 7.0, "reason": "Faded last run (-5.5% finishing speed) and 50 days off"},
+    {"horse_id": "hrs_18311041", "horse": "No Regrets", "chance_pct": 5.5, "reason": "Likely uncontested lone lead, best fig 15lb above field, trainer 25%"}
+  ], "checks": [
+    {"horse_id": "hrs_50187858", "horse": "Cote d'Ange", "verdict": "BET", "reason": "Won last time over 24f chase, highest-rated with good recent positions"}
+  ]},
+  {"race_id": "rac_32307447120", "changes": [
+    {"horse_id": "hrs_17391473988", "horse": "Pether's Daisy", "chance_pct": 5.5, "reason": "Finished strongly (+6.3%) on her only run"}
+  ], "checks": []}
+]}

@@ -1,0 +1,27 @@
+{"meeting": "wincanton", "races": [
+  {"race_id": "rac_32307464553", "changes": [
+    {"horse_id": "hrs_29944656", "horse": "Premiere Ligne", "chance_pct": 19.0, "reason": "Jumping mistakes noted in both of last 2 runs and faded (-2.9% finishing speed) last time"}
+  ], "checks": []},
+  {"race_id": "rac_32307466490", "changes": [
+    {"horse_id": "hrs_45126095", "horse": "The Green Mile", "chance_pct": 32.0, "reason": "Best recent figure 110, 11 lb above field average, and finished strongly (+3.7%) last run"},
+    {"horse_id": "hrs_36528219", "horse": "Royal Approval", "chance_pct": 2.4, "reason": "Fell and pulled up in last 2 jumps runs; trainer 0/8 in 14 days"},
+    {"horse_id": "hrs_63171661", "horse": "Crock's Bottom", "chance_pct": 2.5, "reason": "Best figure 86 is 13 lb below field average and faded last run"}
+  ], "checks": []},
+  {"race_id": "rac_32307470364", "changes": [
+    {"horse_id": "hrs_29918658", "horse": "Taritino", "chance_pct": 6.0, "reason": "Best figure 5 lb below field average, OR 6 lb below, trainer 0/8 in 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32307472301", "changes": [
+    {"horse_id": "hrs_36302546", "horse": "Knight Templar", "chance_pct": 9.5, "reason": "Figure 112 4 lb above field, has won at this trip, good recent placings (1-3)"}
+  ], "checks": []},
+  {"race_id": "rac_32307468427", "changes": [
+    {"horse_id": "hrs_60884852", "horse": "That Is Blue", "chance_pct": 35.0, "reason": "Trainer 0/10 in 14 days and jumping mistakes in 2 of last 4 runs"},
+    {"horse_id": "hrs_58196635", "horse": "Lady Litigator", "chance_pct": 31.0, "reason": "Recent figures 11 lb below current mark (high in the weights) and jumping mistakes in 2 of last 3"},
+    {"horse_id": "hrs_41052053", "horse": "Clotilda", "chance_pct": 13.5, "reason": "Returns from 243-day break, first hurdles run in data, fell in 1 of last 3"}
+  ], "checks": []},
+  {"race_id": "rac_32307462616", "changes": [
+    {"horse_id": "hrs_52896921", "horse": "Dublinofficecallin", "chance_pct": 29.0, "reason": "Hold-up horse in likely steady gallop, figures 7 lb below mark with 165 lb, trainer 0/6"},
+    {"horse_id": "hrs_58535113", "horse": "JPR Two", "chance_pct": 23.0, "reason": "Faded badly last run (-8.5%), OR 8 lb below field, held up in likely slow pace"},
+    {"horse_id": "hrs_35767627", "horse": "Victory Shout", "chance_pct": 19.0, "reason": "Best figure 90, 10 lb above field average; trainer 2/9 in 14 days"},
+    {"horse_id": "hrs_29479247", "horse": "Watchoutitscookie", "chance_pct": 12.0, "reason": "Best figure 64, 16 lb below field average, comment says hard to fancy"}
+  ], "checks": []}
+]}

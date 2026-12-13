@@ -1,0 +1,48 @@
+{"meeting": "southwell", "races": [
+  {"race_id": "rac_32307449057", "changes": [
+    {"horse_id": "hrs_51766519", "horse": "Zamek", "chance_pct": 22.0, "reason": "287-day absence, pulled up last time and first run over fences in our data, carrying 167lb"},
+    {"horse_id": "hrs_34003032", "horse": "Park Annonciade", "chance_pct": 28.0, "reason": "Best figure 120 is 7lb above field, figures 4lb above mark, finished strongly last time"},
+    {"horse_id": "hrs_24228722", "horse": "Thelasthighking", "chance_pct": 11.0, "reason": "Faded last run (-6.3% finishing speed), winless in four, 61 days off"},
+    {"horse_id": "hrs_27566056", "horse": "The Folkes Tiara", "chance_pct": 10.0, "reason": "Fig 115 two runs back near top of field, finished strongly last time, fit after 8 days"},
+    {"horse_id": "hrs_49174237", "horse": "Hill In Brazil", "chance_pct": 5.5, "reason": "Pulled up last time, OR 13lb below field average"}
+  ], "checks": [
+    {"horse_id": "hrs_51766519", "horse": "Zamek", "verdict": "SKIP", "reason": "287-day break, pulled up last time and first run over fences give specific grounds to doubt the favourite"}
+  ]},
+  {"race_id": "rac_32307450994", "changes": [
+    {"horse_id": "hrs_29523333", "horse": "Seasmoke", "chance_pct": 24.0, "reason": "Recent figures 10lb below mark, jumping mistakes in 2 of last 5, winless in the spell"},
+    {"horse_id": "hrs_29621935", "horse": "Gata Ban", "chance_pct": 37.0, "reason": "Won last time, best figure 93 is 12lb above field, has won at the trip"},
+    {"horse_id": "hrs_32568557", "horse": "Ballygelly", "chance_pct": 14.0, "reason": "244-day break, OR 13lb below field, held up in a race expected to be steadily run"},
+    {"horse_id": "hrs_34961668", "horse": "Voleur de Terres", "chance_pct": 13.5, "reason": "Won last two and finished strongly, prominent style suits slow pace (offset partly by 296 days off)"},
+    {"horse_id": "hrs_40591943", "horse": "Walkingtheline", "chance_pct": 2.6, "reason": "Figure 72 is 9lb below field, held up in a slow-pace race"}
+  ], "checks": []},
+  {"race_id": "rac_32307452931", "changes": [
+    {"horse_id": "hrs_17396409464", "horse": "County Prospect", "chance_pct": 52.0, "reason": "Returns from a 308-day break with no runs in our data"},
+    {"horse_id": "hrs_59742109", "horse": "Pride Hill", "chance_pct": 27.0, "reason": "Fig 112 is 9lb above field, finished strongly last time, trainer 9/50 in 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32307454868", "changes": [
+    {"horse_id": "hrs_44975063", "horse": "Blue Skies Ahead", "chance_pct": 9.5, "reason": "203-day break, trainer 0/9 in 14 days, faded last run"},
+    {"horse_id": "hrs_17394325550", "horse": "Music Maker", "chance_pct": 10.5, "reason": "Fig 101 is 7lb above field, finished strongly last time"},
+    {"horse_id": "hrs_62645534", "horse": "It Takes Two", "chance_pct": 4.5, "reason": "Trainer 0 wins from 17 runs in 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32307456805", "changes": [
+    {"horse_id": "hrs_39334232", "horse": "Mayday Games", "chance_pct": 20.0, "reason": "Habitual leader likely to be taken on in a strong contested pace, carries 6lb more than average"},
+    {"horse_id": "hrs_37052330", "horse": "Battle of Omdurman", "chance_pct": 11.0, "reason": "Figure 70 is 18lb below field and 17lb below mark, faded last time, likely taken on for lead"},
+    {"horse_id": "hrs_34774964", "horse": "Hijo de La Luna", "chance_pct": 16.5, "reason": "Consistent placed form and hold-up style suited by contested lead"},
+    {"horse_id": "hrs_51766547", "horse": "Alba Crus", "chance_pct": 8.5, "reason": "Comment notes 110 rating vs official 96, first-time hood and wind surgery"},
+    {"horse_id": "hrs_15233358", "horse": "Castle Quarter", "chance_pct": 5.5, "reason": "Faded last run (-6.7%), 8th last time, figure 6lb below field"},
+    {"horse_id": "hrs_36387323", "horse": "Avatar Jet", "chance_pct": 2.4, "reason": "Figures 7lb below mark, jumping mistakes in 2 of last 3"}
+  ], "checks": [
+    {"horse_id": "hrs_39334232", "horse": "Mayday Games", "verdict": "SKIP", "reason": "Front-runner in a race with 3 habitual leaders, likely taken on for the lead, carrying 6lb more than average"}
+  ]},
+  {"race_id": "rac_32307458742", "changes": [
+    {"horse_id": "hrs_29647457", "horse": "I Love You Sivola", "chance_pct": 42.0, "reason": "Lone leader who may get an easy lead, won last two, finished strongly last time"},
+    {"horse_id": "hrs_34373787", "horse": "Ballela Blaze", "chance_pct": 17.0, "reason": "156-day absence after a 7th last time"},
+    {"horse_id": "hrs_46850839", "horse": "Smart Bucks", "chance_pct": 15.0, "reason": "Figure 64 is 9lb below field, no better than 4th in last four, jumping mistakes"},
+    {"horse_id": "hrs_62393898", "horse": "Moorhead", "chance_pct": 12.5, "reason": "Three poor recent runs (8th, 9th, 13th)"}
+  ], "checks": []},
+  {"race_id": "rac_32307460679", "changes": [
+    {"horse_id": "hrs_58686873", "horse": "Eustace Grenier", "chance_pct": 9.0, "reason": "Recent figures 11lb below mark, unplaced last time"},
+    {"horse_id": "hrs_51988937", "horse": "Glance of Glory", "chance_pct": 8.5, "reason": "Fell in 2 of last 5 including last time, trainer 0/14 in 14 days"},
+    {"horse_id": "hrs_61276621", "horse": "Carrigane", "chance_pct": 1.4, "reason": "Trainer 0/19 in 14 days, jumping mistakes in 2 of last 3"}
+  ], "checks": []}
+]}
