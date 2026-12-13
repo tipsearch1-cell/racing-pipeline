@@ -1,2 +1,3 @@
 {"file": "phase5/snapshots/E/20261212T210920Z.json.gz", "sha256": "2379be8edd0072db864e6edf0df5d7e1ffee468c97abecb4f32bf6859f2ccf72", "bytes": 48185, "captured_at_utc": "2026-12-12T21:09:20+00:00", "prev_line_sha256": "genesis"}
 {"file": "shadow_phase4.json.gz", "sha256": "febfe048b08e11f948d4733d84a886c9da899b2959ed485b0f507218826532bb", "bytes": 7307, "captured_at_utc": "2026-12-13T08:40:13+00:00", "prev_line_sha256": "8892ceaf07d02cb48d2efd45d3b621651677b79bf19c1dc57a42e4c9a577a5db"}
+{"file": "phase5/components.json.gz", "sha256": "c388404e3bf50699c64cf66e2cfacf8f07cdc22d57628ce130e69f5f606d816a", "bytes": 8759, "captured_at_utc": "2026-12-13T08:41:58+00:00", "prev_line_sha256": "1064e30049da77162f787f1c387abb968f343b9965f616499889378ad3309e05"}
