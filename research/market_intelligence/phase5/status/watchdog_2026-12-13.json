@@ -1,0 +1,32 @@
+{
+ "day": "2026-12-13",
+ "checked_utc": "2026-12-13T10:24:17Z",
+ "files_present": [
+  "store/2026-12-13/sealed_card.json.gz",
+  "research/market_intelligence/phase3/archive/archive_data/2026-12-13/phase5/components.json.gz",
+  "research/market_intelligence/phase3/archive/archive_data/2026-12-13/phase5/pred_0900.json.gz",
+  "research/market_intelligence/phase3/archive/archive_data/2026-12-13/phase5/stamps/6c1b8880c39f.json.gz",
+  "research/market_intelligence/phase3/archive/archive_data/2026-12-13/phase5/snapshots/E/20261212T210920Z.json.gz"
+ ],
+ "files_missing": [],
+ "verify": {
+  "ok": true,
+  "archive_integrity_failures": 0,
+  "frozen_model_sha256_ok": true,
+  "races": 27,
+  "eligible_0900": 27,
+  "confirmatory_settled": 0,
+  "timestamp_violations": 0,
+  "mapping_errors": 0,
+  "model_hash_discrepancies": 0,
+  "missing_E": 0,
+  "missing_M": 0,
+  "duplicate_snapshots": 0
+ },
+ "build_chain": "intact",
+ "build_chain_detail": {
+  "tomorrow_build": "trig_012pkTdDr1amjCowduVssep3 '14 Dec 08:35 racing build' next 2026-12-14T08:35:00Z",
+  "evening_snapshot": "trig_015BYZE9tR5CrpDivoTofYmD enabled",
+  "watchdog": "trig_01ACUz3mb5ZY2XZxnmRkTo56 enabled"
+ }
+}
