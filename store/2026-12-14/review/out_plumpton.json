@@ -1,0 +1,57 @@
+{"meeting": "plumpton", "races": [
+  {"race_id": "rac_32307538159", "changes": [
+    {"horse_id": "hrs_64360065", "horse": "Nicomede", "chance_pct": 10.0, "reason": "Returns from 190-day break with no form; trainer 1/13 last 14 days"},
+    {"horse_id": "hrs_56559475", "horse": "Master Roque", "chance_pct": 11.0, "reason": "Trainer 0 wins from 18 runs last 14 days"},
+    {"horse_id": "hrs_51735936", "horse": "Marnier", "chance_pct": 10.5, "reason": "Held-up runner and a steady pace is expected, so hard to close"},
+    {"horse_id": "hrs_17396852739", "horse": "Hello Max", "chance_pct": 2.8, "reason": "Returns from a 239-day break"}
+  ], "checks": [
+    {"horse_id": "hrs_46108153", "horse": "Quaviste", "verdict": "BET", "reason": "Best figure 114 is 8 lb above field average, trainer 22% last 14 days, finished strongly last time"}
+  ]},
+  {"race_id": "rac_32307540096", "changes": [
+    {"horse_id": "hrs_32030768", "horse": "Always Busy", "chance_pct": 26.0, "reason": "Best figure 103 is 6 lb below field average, OR 5 lb below; jumping mistakes and a fall in last 5"},
+    {"horse_id": "hrs_38188815", "horse": "Diplomatic Ash", "chance_pct": 27.0, "reason": "Best figure 115 is 6 lb above field average and finished strongly last time"},
+    {"horse_id": "hrs_38305603", "horse": "Jubilant", "chance_pct": 15.0, "reason": "Figures 8 lb below his mark, faded last time, 168 lb after 42 days off"},
+    {"horse_id": "hrs_37381631", "horse": "Melton Mossy", "chance_pct": 6.5, "reason": "Unseated last time and the yard is 0/29 in the last 14 days"}
+  ], "checks": [
+    {"horse_id": "hrs_32030768", "horse": "Always Busy", "verdict": "SKIP", "reason": "Figures and OR below the field average plus jumping errors and a fall in recent runs"}
+  ]},
+  {"race_id": "rac_32307542033", "changes": [
+    {"horse_id": "hrs_17396733837", "horse": "Treasure Born", "chance_pct": 25.0, "reason": "Returns from a 218-day break and fell last time (form 3-F)"},
+    {"horse_id": "hrs_60492446", "horse": "Fine Tuning", "chance_pct": 21.0, "reason": "Prominent racer suits the steady pace, good recent finishing positions"},
+    {"horse_id": "hrs_17396901760", "horse": "War Officer", "chance_pct": 2.5, "reason": "Returns from a 302-day break"}
+  ], "checks": [
+    {"horse_id": "hrs_17394728148", "horse": "Meetmebythelake", "verdict": "BET", "reason": "Best figure 109 is 5 lb above field average, prominent style suits the pace, trainer 22% last 14 days"}
+  ]},
+  {"race_id": "rac_32307543970", "changes": [
+    {"horse_id": "hrs_17394598816", "horse": "Killarney", "chance_pct": 34.0, "reason": "Comment flags 163 lb off a mark of 94 after two sevenths before the win; held up behind a lone leader"},
+    {"horse_id": "hrs_41052375", "horse": "Sea Thrift", "chance_pct": 17.0, "reason": "Lone habitual front-runner may get an easy lead; best figure 12 lb above field average"},
+    {"horse_id": "hrs_48853868", "horse": "Hard Stare", "chance_pct": 22.5, "reason": "Two seconds in a row and finished strongly last time"},
+    {"horse_id": "hrs_27315750", "horse": "Birdman Bob", "chance_pct": 2.6, "reason": "Pulled up last time out 14 days ago"},
+    {"horse_id": "hrs_35150528", "horse": "Everyonesacritic", "chance_pct": 3.0, "reason": "Comment says hard to fancy; trainer 0/29 last 14 days"}
+  ], "checks": [
+    {"horse_id": "hrs_17394598816", "verdict": "SKIP", "horse": "Killarney", "reason": "Card flags 163 lb off OR 94 and the win followed two sevenths; held-up style vs a lone leader"}
+  ]},
+  {"race_id": "rac_32307545907", "changes": [
+    {"horse_id": "hrs_30865751", "horse": "Eliza Dolittle", "chance_pct": 21.0, "reason": "Only habitual front-runner, may get an uncontested lead; trainer 22% last 14 days"},
+    {"horse_id": "hrs_24758412", "horse": "Snapius", "chance_pct": 9.0, "reason": "Recent figures 8 lb below his current mark"},
+    {"horse_id": "hrs_37686922", "horse": "Macari", "chance_pct": 8.5, "reason": "74 days off, faded last time and poor recent finishing positions"},
+    {"horse_id": "hrs_36386938", "horse": "Ephyra", "chance_pct": 11.5, "reason": "Best figure 12 lb below field average; pulled up in 2 of last 5"}
+  ], "checks": [
+    {"horse_id": "hrs_65161621", "horse": "Zeus Forlonge", "verdict": "BET", "reason": "Best figure 106 is 18 lb above field average and matches his mark; placed in last two"}
+  ]},
+  {"race_id": "rac_32307547844", "changes": [
+    {"horse_id": "hrs_40919445", "horse": "Imperial Trooper", "chance_pct": 58.0, "reason": "Recent figures 6 lb above his mark (well handicapped), won last time, yard at 26%"},
+    {"horse_id": "hrs_40646774", "horse": "Model Approach", "chance_pct": 6.0, "reason": "Figures 10 lb below his mark and trainer 0/29 last 14 days"},
+    {"horse_id": "hrs_46449809", "horse": "Graeme The Grey", "chance_pct": 12.5, "reason": "Figures 10 lb below his mark and poor recent positions, only partly offset by first-time hood"},
+    {"horse_id": "hrs_30441110", "horse": "Foinix", "chance_pct": 22.0, "reason": "Held up and a steady pace is expected; winless in last five"}
+  ], "checks": [
+    {"horse_id": "hrs_40919445", "horse": "Imperial Trooper", "verdict": "BET", "reason": "Best figure 19 lb above field average, well handicapped, won 4 days ago, trainer 26%"}
+  ]},
+  {"race_id": "rac_32307549781", "changes": [
+    {"horse_id": "hrs_63809669", "horse": "Pretty Fortunate", "chance_pct": 22.0, "reason": "Returns from 230 days off after only a 7th of 18; held-up style in a slow-paced race"},
+    {"horse_id": "hrs_17395125531", "horse": "Alabama Way", "chance_pct": 21.0, "reason": "Recent run with figure 113 (3rd of 14) after a win; prominent style suits the pace"},
+    {"horse_id": "hrs_17395628257", "horse": "Longhouse Lady", "chance_pct": 14.0, "reason": "Fell on latest outing and returns after 246 days off"}
+  ], "checks": [
+    {"horse_id": "hrs_63809669", "horse": "Pretty Fortunate", "verdict": "SKIP", "reason": "230-day break, only form a 7th, held-up style in a slow-paced race"}
+  ]}
+]}

@@ -1,0 +1,68 @@
+{"meeting": "lingfield_aw", "races": [
+  {"race_id": "rac_32307571088", "changes": [
+    {"horse_id": "hrs_65916823", "horse": "Fully Stocked", "chance_pct": 40.0, "reason": "Won last two (fig 80, 8 lb above field), trainer 9/35, contested lead suits hold-up style"},
+    {"horse_id": "hrs_17389284731", "horse": "Uomo Valeroso", "chance_pct": 20.0, "reason": "Recent figures 20 lb below mark (best 61) and likely to be taken on for the lead"},
+    {"horse_id": "hrs_65287243", "horse": "Queen of Christmas", "chance_pct": 16.0, "reason": "Runner-up last time (fig 76), looks well handicapped, carries 6 lb less than average"},
+    {"horse_id": "hrs_64324610", "horse": "Harry's Pop", "chance_pct": 11.0, "reason": "Habitual leader likely to be taken on in a strongly contested pace"},
+    {"horse_id": "hrs_63650433", "horse": "Beauty Box", "chance_pct": 5.0, "reason": "81-day break, tailed off last time, and pace against a leader"}
+  ], "checks": []},
+  {"race_id": "rac_32307567214", "changes": [
+    {"horse_id": "hrs_17394557096", "horse": "Lady Bb", "chance_pct": 10.5, "reason": "Trainer 5/13 last 14 days, fig 52 above field average and improving"},
+    {"horse_id": "hrs_17395702310", "horse": "Rose Deer", "chance_pct": 7.0, "reason": "Hold-up style in a slow, tactical race"},
+    {"horse_id": "hrs_17394300518", "horse": "Choir of Angels", "chance_pct": 1.3, "reason": "Best fig 41 below field average and held up in a slow pace"},
+    {"horse_id": "hrs_66527440", "horse": "Jumeirah Pearl", "chance_pct": 0.6, "reason": "Best fig 33, 15 lb below field average, faded last time"}
+  ], "checks": []},
+  {"race_id": "rac_32307569151", "changes": [
+    {"horse_id": "hrs_17390683394", "horse": "Cloak of Power", "chance_pct": 30.0, "reason": "40-day layoff and lightly raced; model only 18.9%"},
+    {"horse_id": "hrs_17393175121", "horse": "Afif", "chance_pct": 17.0, "reason": "Figures 19 lb below mark (best 50) and 129 lb from stall seven"},
+    {"horse_id": "hrs_63811412", "horse": "Capricious Star", "chance_pct": 20.0, "reason": "Lone leader may get an easy lead, first-time cheekpieces, fig 71 last time"},
+    {"horse_id": "hrs_7000002254", "horse": "Somers Isles", "chance_pct": 13.5, "reason": "Trainer in form 9/34 last 14 days"},
+    {"horse_id": "hrs_63741895", "horse": "Global Success", "chance_pct": 8.5, "reason": "Trainer 0/8 last 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32307573025", "changes": [
+    {"horse_id": "hrs_24102288", "horse": "Alafdhal", "chance_pct": 12.0, "reason": "Best recent fig 47, 6 lb below field average"},
+    {"horse_id": "hrs_35337001", "horse": "Unico", "chance_pct": 14.0, "reason": "Trainer 4/14 last 14 days and looks well handicapped"},
+    {"horse_id": "hrs_55700764", "horse": "Kiss Don't Tell", "chance_pct": 10.0, "reason": "Ran 10/11 (fig 42) just 2 days ago and carries 6 lb more than average"},
+    {"horse_id": "hrs_32371402", "horse": "Colors of Freedom", "chance_pct": 6.5, "reason": "Returns from a 196-day break"},
+    {"horse_id": "hrs_58133558", "horse": "Vannessa", "chance_pct": 6.0, "reason": "Winless in last four with poor placings, comment says hard to fancy"},
+    {"horse_id": "hrs_44721887", "horse": "Apple's Angel", "chance_pct": 2.5, "reason": "Returns from a 111-day break"},
+    {"horse_id": "hrs_27279063", "horse": "Battle Point", "chance_pct": 1.2, "reason": "111-day break, OR 5 lb below field, trainer 0/8"}
+  ], "checks": [
+    {"horse_id": "hrs_53777136", "horse": "Bridget's Baby", "verdict": "BET", "reason": "Consistent (two thirds), well handicapped, fig 59 above field, fit after 12 days; no specific negative"}
+  ]},
+  {"race_id": "rac_32307580773", "changes": [
+    {"horse_id": "hrs_46046042", "horse": "War Hawk", "chance_pct": 30.0, "reason": "Hold-up horse in a slow, tactical race and carries 137 lb"},
+    {"horse_id": "hrs_36738786", "horse": "Duke's Command", "chance_pct": 10.0, "reason": "Held up in a slow pace and winless in last six"},
+    {"horse_id": "hrs_47621553", "horse": "Crack On Boys", "chance_pct": 9.0, "reason": "Best fig 76 and OR both 8 lb below field average, winless in last five"},
+    {"horse_id": "hrs_27889631", "horse": "Teumessias Fox", "chance_pct": 2.0, "reason": "Figures below mark, poor recent positions, hold-up style in slow pace"}
+  ], "checks": []},
+  {"race_id": "rac_32307574962", "changes": [
+    {"horse_id": "hrs_43827000", "horse": "Poke The Bear", "chance_pct": 18.0, "reason": "Best fig 59 above field, well handicapped, finished strongly, prominent-ish style suits slow pace"},
+    {"horse_id": "hrs_7000000273", "horse": "Coilltedudeisback", "chance_pct": 13.5, "reason": "Draw 14 with 129 lb and ran only 2 days ago (5/8)"},
+    {"horse_id": "hrs_36302637", "horse": "Thundering Breeze", "chance_pct": 10.0, "reason": "Won last time, finished strongly, trainer 5/26"},
+    {"horse_id": "hrs_41305026", "horse": "Muy Muy Loco", "chance_pct": 4.0, "reason": "Two ninths and held up in a slow pace"},
+    {"horse_id": "hrs_57686895", "horse": "Celtic Spirit", "chance_pct": 5.5, "reason": "Fig 57 above field, well handicapped, consistent placings"},
+    {"horse_id": "hrs_40919452", "horse": "Infantry Officer", "chance_pct": 2.5, "reason": "Faded last time (13/14), best fig below field average"},
+    {"horse_id": "hrs_51308369", "horse": "Invigorated", "chance_pct": 0.8, "reason": "Returns from a 490-day break after unplaced runs"},
+    {"horse_id": "hrs_56338660", "horse": "Gatlinburg", "chance_pct": 0.9, "reason": "Trainer 0/8 and poor recent finishing positions"}
+  ], "checks": [
+    {"horse_id": "hrs_56065989", "horse": "Blue Samuna", "verdict": "BET", "reason": "Second last time, well handicapped, finished strongly, trainer 7/41; pace concern outweighed"}
+  ]},
+  {"race_id": "rac_32307578836", "changes": [
+    {"horse_id": "hrs_57590183", "horse": "Roccobear", "chance_pct": 9.5, "reason": "First-time blinkers, fig 61 10 lb above field, well handicapped"},
+    {"horse_id": "hrs_53572638", "horse": "Majd Al Kazem", "chance_pct": 5.5, "reason": "Figures 21 lb below mark, faded last time, 53 days off"},
+    {"horse_id": "hrs_30589216", "horse": "So Chic", "chance_pct": 2.3, "reason": "Best fig 39, 12 lb below field average, poor positions"},
+    {"horse_id": "hrs_55948249", "horse": "Parole Board", "chance_pct": 1.5, "reason": "Best fig 26, 25 lb below field average"}
+  ], "checks": []},
+  {"race_id": "rac_32307906189", "changes": [
+    {"horse_id": "hrs_25637906", "horse": "Cephalus", "chance_pct": 14.2, "reason": "137-day absence, winless in six with poor placings (908900), model 4.5%"},
+    {"horse_id": "hrs_41661438", "horse": "Dandy Khan", "chance_pct": 13.0, "reason": "Winless in six and inconsistent, ninth two starts back"},
+    {"horse_id": "hrs_31022481", "horse": "Way To Dubai", "chance_pct": 15.5, "reason": "Trainer 7/29 last 14 days, fit after 13 days"},
+    {"horse_id": "hrs_56406812", "horse": "Upsomdowns", "chance_pct": 16.0, "reason": "Best fig 67 10 lb above field, well handicapped by 9 lb"},
+    {"horse_id": "hrs_41938638", "horse": "Dalmally", "chance_pct": 6.0, "reason": "Won two back, fig 61 above field, finished strongly last time"},
+    {"horse_id": "hrs_412693148", "horse": "Berning Hot", "chance_pct": 3.5, "reason": "Trainer 0/8 last 14 days"},
+    {"horse_id": "hrs_64073128", "horse": "Ernie McCrew", "chance_pct": 2.5, "reason": "66 days off, faded last time, trainer 0/8"}
+  ], "checks": [
+    {"horse_id": "hrs_25637906", "horse": "Cephalus", "verdict": "SKIP", "reason": "137-day break, winless in six with poor recent placings, model only 4.5%"}
+  ]}
+]}

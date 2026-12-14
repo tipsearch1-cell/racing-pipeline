@@ -1,0 +1,6 @@
+day,off_uk,course,race_id,horse,horse_id,best_price,median,bookmaker,price,also_ok_at,bet_id,bet_type,n_lines,stake_per_line,total_stake
+2026-12-14,12:42,Lingfield (AW),rac_32307573025,Bridget's Baby,hrs_53777136,3.0,3.0,Betfred,3.0,William Hill 3,2026-12-14-Betfred-1,Lucky 15,15,0.5,7.5
+2026-12-14,1:42,Lingfield (AW),rac_32307574962,Blue Samuna,hrs_56065989,4.5,4.5,Betfred,4.5,William Hill 4.5,2026-12-14-Betfred-1,Lucky 15,15,0.5,7.5
+2026-12-14,6:30,Wolverhampton (AW),rac_32307557529,Freddie's Star,hrs_56370664,3.0,3.0,Betfred,3.0,William Hill 3,2026-12-14-Betfred-1,Lucky 15,15,0.5,7.5
+2026-12-14,7:00,Wolverhampton (AW),rac_32307559466,Macanudo,hrs_35767543,3.75,3.75,Betfred,3.75,William Hill 3.75,2026-12-14-Betfred-1,Lucky 15,15,0.5,7.5
+2026-12-14,8:30,Wolverhampton (AW),rac_32307565277,Free World,hrs_46881380,4.5,4.5,Betfred,4.5,William Hill 4.5,2026-12-14-Betfred-single,Single only (no partner leg),1,0.5,0.5

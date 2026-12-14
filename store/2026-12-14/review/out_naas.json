@@ -1,0 +1,71 @@
+{"meeting": "naas", "races": [
+  {"race_id": "rac_32307619513", "changes": [
+    {"horse_id": "hrs_40786305", "horse": "Sortudo", "chance_pct": 35.0, "reason": "278-day absence after unplaced last run, first run over fences, model only 7.5%"},
+    {"horse_id": "hrs_39296537", "horse": "Gameofinches", "chance_pct": 6.5, "reason": "Returns from 642-day break after unplaced last run"},
+    {"horse_id": "hrs_47684980", "horse": "Espresso Milan", "chance_pct": 2.0, "reason": "Fell last time, pulled up before, jumping mistakes in 3 of last 4"},
+    {"horse_id": "hrs_48886271", "horse": "Powerful", "chance_pct": 3.6, "reason": "Won last time, three wins in last five, finished strongly (+5.1%)"},
+    {"horse_id": "hrs_39996446", "horse": "Court Compliance", "chance_pct": 7.5, "reason": "Race-fit (25 days) with chase third, finished strongly, likely leader in even pace"},
+    {"horse_id": "hrs_50906345", "horse": "King Of Aces", "chance_pct": 2.2, "reason": "Won last time finishing strongly (+12.3%), model 11.1%, trainer 11/36"}
+  ], "checks": []},
+  {"race_id": "rac_32307621450", "changes": [
+    {"horse_id": "hrs_38002447", "horse": "Duce Bigalow", "chance_pct": 27.0, "reason": "Recent figures 12 lb above mark, best figure 20 lb above field, consistently placed"},
+    {"horse_id": "hrs_50622390", "horse": "Land Of Punt", "chance_pct": 21.0, "reason": "Back out after 2 days, first run over fences, 7 lb more than average"},
+    {"horse_id": "hrs_39959696", "horse": "Stily", "chance_pct": 10.5, "reason": "Consistent placed chase figures (75/77/79), carries 8 lb less than average"},
+    {"horse_id": "hrs_51766239", "horse": "Struck Oil", "chance_pct": 2.8, "reason": "Fell last time, 189-day break, trainer 0/8 in 14 days"},
+    {"horse_id": "hrs_50188600", "horse": "Arkhill", "chance_pct": 2.3, "reason": "Fallen twice in last four starts including last time"},
+    {"horse_id": "hrs_38666495", "horse": "Hickeys Hill", "chance_pct": 2.8, "reason": "Recent figures 12 lb below mark, pulled up two back, faded last time"},
+    {"horse_id": "hrs_29931657", "horse": "Get It Right", "chance_pct": 1.5, "reason": "Recent figures 16 lb below mark, first run over fences, out again after 2 days"}
+  ], "checks": [
+    {"horse_id": "hrs_38002447", "horse": "Duce Bigalow", "verdict": "BET", "reason": "Well handicapped on recent figures and consistently in the frame; no specific negative on card"}
+  ]},
+  {"race_id": "rac_32307623387", "changes": [
+    {"horse_id": "hrs_17394395431", "horse": "Noon Blu Dodville", "chance_pct": 33.0, "reason": "Hold-up style in a likely steady gallop, fell on debut"},
+    {"horse_id": "hrs_17396562785", "horse": "Zephyrus Power", "chance_pct": 12.0, "reason": "Unseated on only start, held up with slow pace expected, model 4.3%"},
+    {"horse_id": "hrs_17393732083", "horse": "Hansel The Purse", "chance_pct": 7.5, "reason": "Jumping mistakes in 2 of last 3 runs, figures 68/64 below leader"}
+  ], "checks": []},
+  {"race_id": "rac_32307625324", "changes": [
+    {"horse_id": "hrs_58033430", "horse": "Mes Chers Freres", "chance_pct": 36.0, "reason": "Returns from 422-day break, model 6.5%"},
+    {"horse_id": "hrs_17395865018", "horse": "Michael Frances", "chance_pct": 8.5, "reason": "Best figure 110 tops the field, prominent style suits steady pace"},
+    {"horse_id": "hrs_17395856674", "horse": "Old Score", "chance_pct": 3.2, "reason": "Fell on only start, held up with steady pace expected"},
+    {"horse_id": "hrs_17396961211", "horse": "Whenthesunshines", "chance_pct": 9.0, "reason": "Returns from 232-day break"},
+    {"horse_id": "hrs_7000000784", "horse": "Pit River", "chance_pct": 1.8, "reason": "Finished strongly last time (+5.1%), model 12.6%, trainer 6/57"}
+  ], "checks": []},
+  {"race_id": "rac_32307627261", "changes": [
+    {"horse_id": "hrs_17394958651", "horse": "Luxor Love", "chance_pct": 52.0, "reason": "Best figure 118, 16 lb above field, finished strongly, prominent style suits steady pace"},
+    {"horse_id": "hrs_52495415", "horse": "Tiktok Casey", "chance_pct": 13.5, "reason": "Returns from 135-day break"},
+    {"horse_id": "hrs_59928057", "horse": "Gonewild", "chance_pct": 9.5, "reason": "227-day break and first run over hurdles"},
+    {"horse_id": "hrs_64590659", "horse": "Whitepark Lady", "chance_pct": 4.0, "reason": "215-day break, hold-up style with steady pace expected"},
+    {"horse_id": "hrs_17394377700", "horse": "Don't Hold Back", "chance_pct": 3.8, "reason": "Hurdle figure 105 among the better in field, model 12.3%"}
+  ], "checks": []},
+  {"race_id": "rac_32307629198", "changes": [
+    {"horse_id": "hrs_51341675", "horse": "Ellis Redding", "chance_pct": 18.0, "reason": "Only 6th of 10 on hurdle debut, hold-up style with steady pace expected, model 8.8%"},
+    {"horse_id": "hrs_61456430", "horse": "Pros And Cons", "chance_pct": 14.5, "reason": "Best figure 101, 16 lb above field average, improving hurdle figures"},
+    {"horse_id": "hrs_59678794", "horse": "King Idaho", "chance_pct": 3.0, "reason": "Trainer 0/12 in 14 days, held up with steady pace expected"}
+  ], "checks": [
+    {"horse_id": "hrs_51341675", "horse": "Ellis Redding", "verdict": "SKIP", "reason": "Modest 6th last time with no figure, hold-up style disadvantaged by expected slow pace"}
+  ]},
+  {"race_id": "rac_32307631135", "changes": [
+    {"horse_id": "hrs_53148158", "horse": "Contorsion", "chance_pct": 15.5, "reason": "First run over hurdles; form is all on the Flat"},
+    {"horse_id": "hrs_59399697", "horse": "Coole Cafe", "chance_pct": 16.5, "reason": "Hurdle figure 108, 10 lb above field, finished strongly, has won at trip"},
+    {"horse_id": "hrs_46514664", "horse": "Kirsca De Thaix", "chance_pct": 7.5, "reason": "Returns from 1127-day break"},
+    {"horse_id": "hrs_17395474936", "horse": "Royale Walk", "chance_pct": 11.0, "reason": "Hurdle figure 105, 8 lb above field average"},
+    {"horse_id": "hrs_50875167", "horse": "Celestial Tune", "chance_pct": 8.5, "reason": "Lone habitual front-runner, may get an uncontested lead"},
+    {"horse_id": "hrs_49789600", "horse": "Royal Hillsborough", "chance_pct": 7.0, "reason": "Returns from 316-day break"},
+    {"horse_id": "hrs_45226447", "horse": "Michonne", "chance_pct": 3.2, "reason": "Jumping mistakes in 2 of last 3 runs"}
+  ], "checks": [
+    {"horse_id": "hrs_53148158", "horse": "Contorsion", "verdict": "SKIP", "reason": "First run over hurdles against rivals with proven hurdle figures (Coole Cafe 108)"}
+  ]},
+  {"race_id": "rac_32307633072", "changes": [
+    {"horse_id": "hrs_32567759", "horse": "Club Manager", "chance_pct": 13.5, "reason": "Recent figures 7 lb below mark, top weight, jumping mistakes in 2 of last 2"},
+    {"horse_id": "hrs_24115427", "horse": "Gamigin", "chance_pct": 7.5, "reason": "Won last time finishing strongly (+5.1%), model 14.2%, despite 212-day break"},
+    {"horse_id": "hrs_27428632", "horse": "Marelly", "chance_pct": 4.5, "reason": "Habitual leader likely to be taken on in strong pace, 258-day break"},
+    {"horse_id": "hrs_59058517", "horse": "Cry Before Dawn", "chance_pct": 7.5, "reason": "Pulled up last time, poor recent form, likely taken on for lead"},
+    {"horse_id": "hrs_35528612", "horse": "Jaadil", "chance_pct": 8.5, "reason": "Pulled up last time, fell or unseated in 2 of last 5"},
+    {"horse_id": "hrs_30865527", "horse": "Rockstown Girl", "chance_pct": 5.5, "reason": "Recent figures 9 lb below mark, model 1.4%"},
+    {"horse_id": "hrs_39431721", "horse": "Chef's Kiss", "chance_pct": 6.0, "reason": "Returns from 552-day break"},
+    {"horse_id": "hrs_33903989", "horse": "Jerisk Star", "chance_pct": 6.8, "reason": "206-day break with a fall and an unseat in last three"},
+    {"horse_id": "hrs_47837433", "horse": "Better Times", "chance_pct": 11.5, "reason": "First-time tongue tie, best figure 103 above field"}
+  ], "checks": [
+    {"horse_id": "hrs_32567759", "horse": "Club Manager", "verdict": "SKIP", "reason": "Looks high in the weights (figures 7 lb below mark) and jumping mistakes in both recent runs"}
+  ]}
+]}

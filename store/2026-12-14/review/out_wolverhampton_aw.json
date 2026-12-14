@@ -1,0 +1,62 @@
+{"meeting": "wolverhampton_aw", "races": [
+  {"race_id": "rac_32307551718", "changes": [
+    {"horse_id": "hrs_30123646", "horse": "Enola Grey", "chance_pct": 29.0, "reason": "Best recent figure 70 is 6 lb below field average and form model only 22.8%; back after just 2 days"},
+    {"horse_id": "hrs_45314892", "horse": "Eazy On The Eye", "chance_pct": 34.0, "reason": "Best recent figure 89 is 13 lb above field average and 16 lb above her mark; won at trip"},
+    {"horse_id": "hrs_43002505", "horse": "Handle With Care", "chance_pct": 16.0, "reason": "Lone habitual front-runner likely to get an easy lead, first-time blinkers, trainer 4/16 in 14 days"},
+    {"horse_id": "hrs_55794963", "horse": "Moonlight Mirage", "chance_pct": 9.5, "reason": "Last-run figure 80 is 4 lb above field average, finished strongly (+3.5%), trainer 4/13 in 14 days"},
+    {"horse_id": "hrs_35730002", "horse": "Ziggy's Queen", "chance_pct": 4.5, "reason": "Winless in six, returns from 119-day break, rated 6 lb below field average; model 3.6%"}
+  ], "checks": []},
+  {"race_id": "rac_32307908126", "changes": [
+    {"horse_id": "hrs_62169996", "horse": "Macau", "chance_pct": 22.0, "reason": "Returns from a 145-day break"},
+    {"horse_id": "hrs_17394799072", "horse": "Terroir", "chance_pct": 7.5, "reason": "Figure 52 is 4 lb above field average and trainer 2/6 in last 14 days"},
+    {"horse_id": "hrs_64555414", "horse": "Issy's Gift", "chance_pct": 2.5, "reason": "Best figure 41 is 6 lb below field average and faded last time (-2.8%)"}
+  ], "checks": []},
+  {"race_id": "rac_32307553655", "changes": [
+    {"horse_id": "hrs_17392818415", "horse": "Grinanbearit", "chance_pct": 37.0, "reason": "Lone front-runner likely to get an easy lead; best figure 56 is 8 lb above field average"},
+    {"horse_id": "hrs_17394895028", "horse": "Eversabi", "chance_pct": 34.0, "reason": "Debut figure 68 is 20 lb above field average, finished strongly, trainer 2/6 in 14 days"},
+    {"horse_id": "hrs_17395638687", "horse": "Star Run", "chance_pct": 18.0, "reason": "Only figure 41 is 7 lb below field average"}
+  ], "checks": []},
+  {"race_id": "rac_32307555592", "changes": [
+    {"horse_id": "hrs_17394422549", "horse": "Nando Tornado", "chance_pct": 11.5, "reason": "Best figure 72 is 19 lb above field average, top-rated OR 65, lone leader; model 28.6%"},
+    {"horse_id": "hrs_17392598342", "horse": "Sing Hallelujah", "chance_pct": 5.0, "reason": "Faded last time (-3.8%) and 65 days off"},
+    {"horse_id": "hrs_17394426721", "horse": "Valor's Call", "chance_pct": 2.8, "reason": "Best figure 41 is 12 lb below field average; hold-up horses under-perform at 6f here"}
+  ], "checks": []},
+  {"race_id": "rac_32307557529", "changes": [
+    {"horse_id": "hrs_52418205", "horse": "Azure Zain", "chance_pct": 20.0, "reason": "Hold-up horse in a likely steady pace, course hold-up bias 0.7x, winless in six; model 10%"},
+    {"horse_id": "hrs_18518801", "horse": "Aberama Gold", "chance_pct": 18.5, "reason": "Prominent racer suits steady pace; best figure 72 is 11 lb above field average, fit after 12 days"},
+    {"horse_id": "hrs_31565590", "horse": "Landlordtothestars", "chance_pct": 8.0, "reason": "Recent figures 6 lb below his mark and returns after 52 days"},
+    {"horse_id": "hrs_53081448", "horse": "King of Chaos", "chance_pct": 5.0, "reason": "Faded last time (-3.3%), held up in a steady-pace race with hold-up course bias"},
+    {"horse_id": "hrs_43418081", "horse": "Addarella", "chance_pct": 3.2, "reason": "Recent figures 36 lb below mark, last of 10 and faded (-7.0%) last time"},
+    {"horse_id": "hrs_52708880", "horse": "Here I Bow", "chance_pct": 1.3, "reason": "Winless in six, 49 days off, faded last time"}
+  ], "checks": [
+    {"horse_id": "hrs_56370664", "horse": "Freddie's Star", "verdict": "BET", "reason": "Best figure 69 is 8 lb above field average, won at trip, model 31.9% agrees; no specific negative on card"}
+  ]},
+  {"race_id": "rac_32307559466", "changes": [
+    {"horse_id": "hrs_24593625", "horse": "Showtime Mahomes", "chance_pct": 19.0, "reason": "Consistent, recent figures 7 lb above his mark, fit after 10 days"},
+    {"horse_id": "hrs_39128726", "horse": "Kipp Kelly", "chance_pct": 9.5, "reason": "Hold-up horse in steady-pace race, best figure 51 below field average; comment hard to fancy; model 6%"},
+    {"horse_id": "hrs_52054849", "horse": "Far Too Fizzy", "chance_pct": 8.0, "reason": "Recent figures 15 lb below his mark, top weight, held up in steady pace"},
+    {"horse_id": "hrs_35149072", "horse": "Brave Empire", "chance_pct": 6.0, "reason": "Returns from 146-day break, unplaced last time, held up in steady pace; model 3.5%"},
+    {"horse_id": "hrs_29748740", "horse": "Let's Go Hugo", "chance_pct": 5.0, "reason": "Last-of-8 last time, recent figures 19 lb below mark"}
+  ], "checks": [
+    {"horse_id": "hrs_35767543", "horse": "Macanudo", "verdict": "BET", "reason": "Cracking form (113233), best figure 67 is 11 lb above field average, 6 lb well handicapped; no specific doubt"}
+  ]},
+  {"race_id": "rac_32307561403", "changes": [
+    {"horse_id": "hrs_55516034", "horse": "Samra Green", "chance_pct": 21.5, "reason": "First-time cheekpieces and last-run figure 82 above field average; prominent in steady pace"},
+    {"horse_id": "hrs_55177654", "horse": "Lady Milton", "chance_pct": 15.5, "reason": "Best figure 71 is 8 lb below field average; 129 lb from draw 5"},
+    {"horse_id": "hrs_45855278", "horse": "Sahana", "chance_pct": 4.0, "reason": "110-day break, winless in five, held up in steady pace"}
+  ], "checks": []},
+  {"race_id": "rac_32307563340", "changes": [
+    {"horse_id": "hrs_49695086", "horse": "Barachiel", "chance_pct": 37.0, "reason": "Lone front-runner may get an easy lead; consistent course-and-distance form; model 43.4%"},
+    {"horse_id": "hrs_55484569", "horse": "Deep Sleep", "chance_pct": 31.0, "reason": "Two straight wins, recent figures 6 lb above mark, trainer 7/41 in 14 days"},
+    {"horse_id": "hrs_64036756", "horse": "Double Indian", "chance_pct": 4.0, "reason": "Unplaced in last four and returns from a 118-day break"}
+  ], "checks": []},
+  {"race_id": "rac_32307565277", "changes": [
+    {"horse_id": "hrs_46384100", "horse": "Crackergee", "chance_pct": 14.0, "reason": "77-day absence with 140 lb top weight; model 10%"},
+    {"horse_id": "hrs_45192602", "horse": "Naval Command", "chance_pct": 10.5, "reason": "Best figure 67 is 6 lb above field average, fit after 10 days"},
+    {"horse_id": "hrs_26849354", "horse": "Percy Jones", "chance_pct": 10.5, "reason": "Lone front-runner may get an easy lead; best figure 69 is 8 lb above field average, 4 lb well handicapped"},
+    {"horse_id": "hrs_63586355", "horse": "Sun Lord", "chance_pct": 6.0, "reason": "Poor recent positions (7th/8th last four) and 70 days off"},
+    {"horse_id": "hrs_21343007", "horse": "Galahad Threepwood", "chance_pct": 5.0, "reason": "Trainer 0/11 in 14 days, 40 days off, rated 13 lb below field average"}
+  ], "checks": [
+    {"horse_id": "hrs_46881380", "horse": "Free World", "verdict": "BET", "reason": "Placed in last two, quick return after 10 days, model 19.8% matches market; no specific doubt"}
+  ]}
+]}
