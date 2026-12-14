@@ -1,1 +1,2 @@
 {"file": "phase5/snapshots/E/20261213T210910Z.json.gz", "sha256": "8f13f16ea45c1a777baac16db4691f3c1cc40d494e5a4d13a95880d8a8a3a4b9", "bytes": 54373, "captured_at_utc": "2026-12-13T21:09:10+00:00", "prev_line_sha256": "genesis"}
+{"file": "shadow_phase4.json.gz", "sha256": "99b409873a1cac26efd2485769a3fc3293437e0868de6975dd517333151ea243", "bytes": 8809, "captured_at_utc": "2026-12-14T08:39:37+00:00", "prev_line_sha256": "1a0ab23b542e9f10b619a6307e7338fc4bcc9c98e4b9ca2d6efe9170e70bcdd8"}
