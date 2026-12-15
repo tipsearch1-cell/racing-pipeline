@@ -1,0 +1,19 @@
+{
+ "day": "2026-12-14",
+ "generated_utc": "2026-12-15T08:39:44+00:00",
+ "eligible_races_processed": 33,
+ "races_on_card": 33,
+ "model_E_predictions": 33,
+ "model_D2_predictions": 33,
+ "capture_0900": true,
+ "capture_evening_races": 33,
+ "sweep_snapshots": 4,
+ "archive_verification": "OK",
+ "model_hash_ok": true,
+ "timestamp_violations": 0,
+ "mapping_errors": 0,
+ "exclusion_reasons": {},
+ "valid_prospective_races_to_date": 882,
+ "next_look": 1000,
+ "note": "No outcome statistics are computed before a pre-registered look (spec)."
+}
