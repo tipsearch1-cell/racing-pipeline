@@ -1,0 +1,9 @@
+{
+ "wolverhampton_aw": {
+  "course": "Wolverhampton (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-15/review/in_wolverhampton_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-15/review/out_wolverhampton_aw.json",
+  "races": 9,
+  "checks": 4
+ }
+}
