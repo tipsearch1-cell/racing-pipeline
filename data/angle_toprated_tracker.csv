@@ -761,10 +761,10 @@ day,race_id,off_dt,course,horse_id,horse,mb,best,mkt,selected,pos,won,bsp
 2026-12-14,rac_32307561403,2026-12-14T19:30:00+00:00,Wolverhampton (AW),hrs_54644737,New Vega,5.3,5.3,18.44,False,5,0.0,4.5
 2026-12-14,rac_32307563340,2026-12-14T20:00:00+00:00,Wolverhampton (AW),hrs_49695086,Barachiel,2.84,2.84,33.59,False,1,1.0,2.46
 2026-12-14,rac_32307565277,2026-12-14T20:30:00+00:00,Wolverhampton (AW),hrs_45192602,Naval Command,9.8,9.8,9.71,True,9,0.0,12.79
-2026-12-15,rac_32307635009,2026-12-15T16:30:00+00:00,Wolverhampton (AW),hrs_54613713,Oratorical,9.4,9.4,10.39,True,7,0,
-2026-12-15,rac_32307640820,2026-12-15T18:00:00+00:00,Wolverhampton (AW),hrs_21743631,Abduction,4.4,4.4,21.5,False,4,0,
-2026-12-15,rac_32307972047,2026-12-15T18:30:00+00:00,Wolverhampton (AW),hrs_42803859,Searchingtheblues,7.4,7.4,13.49,False,2,0,
-2026-12-15,rac_32307642757,2026-12-15T19:00:00+00:00,Wolverhampton (AW),hrs_44417639,On Key,11.5,11.5,8.48,True,10,0,
-2026-12-15,rac_32307644694,2026-12-15T19:30:00+00:00,Wolverhampton (AW),hrs_51273173,Luna Beaux,6.0,6.4,15.09,False,2,0,
-2026-12-15,rac_32307646631,2026-12-15T20:00:00+00:00,Wolverhampton (AW),hrs_29842631,Bass Player,17.0,17.0,5.85,True,9,0,
-2026-12-15,rac_32307648568,2026-12-15T20:30:00+00:00,Wolverhampton (AW),hrs_65549918,Pseudonym,9.8,9.8,10.01,True,9,0,
+2026-12-15,rac_32307635009,2026-12-15T16:30:00+00:00,Wolverhampton (AW),hrs_54613713,Oratorical,9.4,9.4,10.39,True,7,0,7.8
+2026-12-15,rac_32307640820,2026-12-15T18:00:00+00:00,Wolverhampton (AW),hrs_21743631,Abduction,4.4,4.4,21.5,False,4,0,4.83
+2026-12-15,rac_32307972047,2026-12-15T18:30:00+00:00,Wolverhampton (AW),hrs_42803859,Searchingtheblues,7.4,7.4,13.49,False,2,0,8.13
+2026-12-15,rac_32307642757,2026-12-15T19:00:00+00:00,Wolverhampton (AW),hrs_44417639,On Key,11.5,11.5,8.48,True,10,0,11.0
+2026-12-15,rac_32307644694,2026-12-15T19:30:00+00:00,Wolverhampton (AW),hrs_51273173,Luna Beaux,6.0,6.4,15.09,False,2,0,7.05
+2026-12-15,rac_32307646631,2026-12-15T20:00:00+00:00,Wolverhampton (AW),hrs_29842631,Bass Player,17.0,17.0,5.85,True,9,0,34.0
+2026-12-15,rac_32307648568,2026-12-15T20:30:00+00:00,Wolverhampton (AW),hrs_65549918,Pseudonym,9.8,9.8,10.01,True,9,0,18.35
