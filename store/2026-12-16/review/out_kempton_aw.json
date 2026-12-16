@@ -1,0 +1,56 @@
+{"meeting": "kempton_aw", "races": [
+  {"race_id": "rac_32307712489", "changes": [
+    {"horse_id": "hrs_31966298", "horse": "Ararat", "chance_pct": 9.0, "reason": "Recent figures 9 lb below mark, best fig 46 below field average, form 666709; model 6.3%"},
+    {"horse_id": "hrs_59609830", "horse": "Two And Two", "chance_pct": 11.5, "reason": "Won two starts back (fig 57, 6 lb above field avg), back quickly; model 13.8%"},
+    {"horse_id": "hrs_43508346", "horse": "Havana Halo", "chance_pct": 2.6, "reason": "Faded last run (-2.8% finishing speed), poor recent finishes, OR 8 lb below field"},
+    {"horse_id": "hrs_35445725", "horse": "Manhattan Mirage", "chance_pct": 2.6, "reason": "Held up into a slow tactical pace, figures 11 lb below mark, 56 days off"},
+    {"horse_id": "hrs_34932730", "horse": "Balon d'Or", "chance_pct": 3.0, "reason": "Hold-up style vs steady pace; trainer 0/8 last 14 days"}
+  ], "checks": [
+    {"horse_id": "hrs_39940719", "horse": "Dashing Donkey", "verdict": "BET", "reason": "Won last time (fig 64, 13 lb above field avg), well handicapped, prominent racer suits slow pace"}
+  ]},
+  {"race_id": "rac_32307714426", "changes": [
+    {"horse_id": "hrs_17395451990", "horse": "Lucky For Baileys", "chance_pct": 19.0, "reason": "Debut fig 76 is best in field (22 lb above avg); prominent style suits slow pace; trainer 3/13"},
+    {"horse_id": "hrs_17395026446", "horse": "Rhythm Runner", "chance_pct": 4.5, "reason": "Debut fig 40, 14 lb below field avg; hold-up style vs steady pace"}
+  ], "checks": []},
+  {"race_id": "rac_32307716363", "changes": [
+    {"horse_id": "hrs_64325583", "horse": "Wosta", "chance_pct": 26.0, "reason": "Best fig 58 below field avg; hold-up style vs steady pace, hold-up horses 0.7x share at 12f here"},
+    {"horse_id": "hrs_64812951", "horse": "Danseuse", "chance_pct": 40.0, "reason": "Best fig 78, 15 lb above field avg, consistent placings at the trip"}
+  ], "checks": []},
+  {"race_id": "rac_32307718300", "changes": [
+    {"horse_id": "hrs_52236177", "horse": "Champion Lawman", "chance_pct": 21.0, "reason": "Lone habitual front-runner may get an easy lead; won last time over 12f here; trainer 3/13"},
+    {"horse_id": "hrs_41596786", "horse": "Forest Gate", "chance_pct": 12.5, "reason": "Returns from a 418-day break after a seventh last time"}
+  ], "checks": [
+    {"horse_id": "hrs_51557709", "horse": "Dust Cover", "verdict": "BET", "reason": "Won last time over C&D at fig 78, above his OR 75; inconsistency noted but no specific negative"}
+  ]},
+  {"race_id": "rac_32307720237", "changes": [
+    {"horse_id": "hrs_64488109", "horse": "Steamroller", "chance_pct": 3.0, "reason": "Best fig 58, 36 lb below field avg; OR 85 is 13 lb below field"}
+  ], "checks": []},
+  {"race_id": "rac_32308018535", "changes": [
+    {"horse_id": "hrs_45759490", "horse": "Tremolo", "chance_pct": 19.0, "reason": "Two sixths since, figures 7 lb below mark, top weight 140 lb from draw 8"},
+    {"horse_id": "hrs_36022721", "horse": "Cogitate", "chance_pct": 13.5, "reason": "Winless in last six (544455); model 8.4%"},
+    {"horse_id": "hrs_22111432", "horse": "Mister Bluebird", "chance_pct": 3.5, "reason": "Lone front-runner may get uncontested lead; recent figures 6 lb above mark"}
+  ], "checks": []},
+  {"race_id": "rac_32307722174", "changes": [
+    {"horse_id": "hrs_45314822", "horse": "Enacting", "chance_pct": 16.5, "reason": "Held up into a steady pace; last fig 73 behind field's best"},
+    {"horse_id": "hrs_35938462", "horse": "Havana Touch", "chance_pct": 9.0, "reason": "Won two and three starts back incl. over C&D; model 20.8%"},
+    {"horse_id": "hrs_29227870", "horse": "Metal Merchant", "chance_pct": 6.0, "reason": "Form 499777, poor recent finishes, trainer 0/17 last 14 days"}
+  ], "checks": [
+    {"horse_id": "hrs_52054387", "verdict": "BET", "horse": "Comic Hero", "reason": "Best fig 82 tops field, prominent style suits slow pace, trainer 8/33"}
+  ]},
+  {"race_id": "rac_32307724111", "changes": [
+    {"horse_id": "hrs_25443425", "horse": "Mitbaahy", "chance_pct": 20.0, "reason": "Recent figures 21 lb below mark, 60 days off after unplaced run, held up vs steady pace"},
+    {"horse_id": "hrs_54525541", "horse": "Dandana", "chance_pct": 14.0, "reason": "Won last time (fig 92), prominent racer suits slow pace; model 24.7%"},
+    {"horse_id": "hrs_29227072", "horse": "Ferrous", "chance_pct": 8.5, "reason": "Returns from 102-day break after an eighth, winless in last six"},
+    {"horse_id": "hrs_39960207", "horse": "Berkshire Whisper", "chance_pct": 5.0, "reason": "Faded last run (-4.9%), ninth last time, poor recent finishes"},
+    {"horse_id": "hrs_42846748", "horse": "Lakers", "chance_pct": 7.0, "reason": "Figures 14 lb below mark, unplaced last time, held up vs steady pace"}
+  ], "checks": []},
+  {"race_id": "rac_32307726048", "changes": [
+    {"horse_id": "hrs_25263357", "horse": "Chifa", "chance_pct": 8.5, "reason": "Form 076907, poor recent finishes, aged 9; model 4.5%"},
+    {"horse_id": "hrs_55764464", "horse": "Station Bar", "chance_pct": 10.5, "reason": "Two eighths most recently, last fig 53; model 6.9% (first-time hood only offset)"},
+    {"horse_id": "hrs_60250176", "horse": "Preferred", "chance_pct": 11.0, "reason": "Best fig 71, 15 lb above field avg; figures 13 lb above mark"},
+    {"horse_id": "hrs_54712280", "horse": "Tie Fighter", "chance_pct": 10.0, "reason": "Best fig 68, figures 10 lb above mark; model 18.0%"},
+    {"horse_id": "hrs_51123674", "horse": "Maury", "chance_pct": 4.5, "reason": "Lone front-runner may get an uncontested lead, carries 7 lb less than average"}
+  ], "checks": [
+    {"horse_id": "hrs_39960977", "horse": "Middleton View", "verdict": "BET", "reason": "Second last time over C&D; best fig 70, figures 13 lb above mark; trainer 2/10"}
+  ]}
+]}

@@ -1,0 +1,76 @@
+{"meeting": "southwell_aw", "races": [
+  {"race_id": "rac_32307727985", "changes": [
+    {"horse_id": "hrs_17390793952", "horse": "North Coates", "chance_pct": 14.5, "reason": "Held-up type (hold-up horses win 0.6x fair share at 5f here), OR 7 lb below field average, model only 6.2%"},
+    {"horse_id": "hrs_17390110787", "horse": "Mystic Unicorn", "chance_pct": 8.0, "reason": "Lone leader in pace map, won last time with figures 5 lb above mark, trainer 3/18 in 14 days"},
+    {"horse_id": "hrs_64135001", "horse": "C'Est Lui", "chance_pct": 8.0, "reason": "First-time blinkers and recent figures 4 lb above current mark"},
+    {"horse_id": "hrs_17392199916", "horse": "Muve On", "chance_pct": 5.5, "reason": "Recent figures 9 lb below current mark, seventh last time and 50 days off"},
+    {"horse_id": "hrs_66586072", "horse": "Debutante", "chance_pct": 2.8, "reason": "Recent figures 13 lb below mark and trainer 0/13 in 14 days"},
+    {"horse_id": "hrs_64294881", "horse": "Mr Darling", "chance_pct": 2.0, "reason": "161-day break, poor recent finishes, hold-up style at a course that punishes it"},
+    {"horse_id": "hrs_65380539", "horse": "Lucky Larry", "chance_pct": 1.3, "reason": "Best figure 22 lb below field, faded last time (fig 3)"}
+  ], "checks": [
+    {"horse_id": "hrs_17390793952", "horse": "North Coates", "verdict": "SKIP", "reason": "Hold-up horse on a 5f course bias against that style, low OR and model 6.2% vs 17.9% market"}
+  ]},
+  {"race_id": "rac_32307729922", "changes": [
+    {"horse_id": "hrs_36921388", "horse": "Fletcher's Flight", "chance_pct": 15.0, "reason": "Won last time with best fig 74 (8 lb above field), 9 lb well handicapped, prominent style suits slow pace"},
+    {"horse_id": "hrs_24686389", "horse": "Mattice", "chance_pct": 8.0, "reason": "Recent figures 10 lb below mark, unplaced last time, trainer 0/14"},
+    {"horse_id": "hrs_32568480", "horse": "Herakles", "chance_pct": 5.5, "reason": "Held up into a steady pace on hold-up-unfriendly course, figures 6 lb below mark"},
+    {"horse_id": "hrs_52897201", "horse": "Sir Alfie", "chance_pct": 5.0, "reason": "88-day break, held up into steady pace, trainer 0/8"},
+    {"horse_id": "hrs_56094843", "horse": "Fordham Flyer", "chance_pct": 5.5, "reason": "Recent figures 10 lb above current mark and carries 6 lb less than average"}
+  ], "checks": []},
+  {"race_id": "rac_32307731859", "changes": [
+    {"horse_id": "hrs_32401810", "horse": "Dance Time", "chance_pct": 15.5, "reason": "Trainer 3/13 in 14 days, best fig 74, prominent racer in a slow-pace race"},
+    {"horse_id": "hrs_31550491", "horse": "Bint Al Daar", "chance_pct": 8.0, "reason": "Held up into steady pace, trainer 0/11, OR 7 lb below field"},
+    {"horse_id": "hrs_25427731", "horse": "Appier", "chance_pct": 6.5, "reason": "Held up into a steady gallop and top weight 135 lb"},
+    {"horse_id": "hrs_42261212", "horse": "Star Time", "chance_pct": 5.5, "reason": "Recent figures 8 lb below mark, eighth last time, trainer 0/19"},
+    {"horse_id": "hrs_44015888", "horse": "Something Splendid", "chance_pct": 6.5, "reason": "Recent figures 10 lb below mark, eighth last time, 55 days off"},
+    {"horse_id": "hrs_44450553", "horse": "Fitzroy Gardens", "chance_pct": 1.2, "reason": "254-day break and faded last time"}
+  ], "checks": [
+    {"horse_id": "hrs_53116294", "horse": "Sigliosa", "verdict": "BET", "reason": "Consistent placed form, finished strongly last time over course and trip; no specific negative on the card"}
+  ]},
+  {"race_id": "rac_32307733796", "changes": [
+    {"horse_id": "hrs_36515612", "horse": "Lohengrin", "chance_pct": 13.5, "reason": "Returns from 92 days off after being unplaced last time, model only 8.0%"},
+    {"horse_id": "hrs_46077934", "horse": "Habari", "chance_pct": 9.5, "reason": "Poor recent finishes, 50 days off, model 5.9%"},
+    {"horse_id": "hrs_17390409085", "horse": "Metallic", "chance_pct": 9.0, "reason": "Unplaced in last six, best fig 6 lb below field, wide draw 14"},
+    {"horse_id": "hrs_56338548", "horse": "Cameclose", "chance_pct": 7.0, "reason": "Faded badly last time (-5.4% finishing speed, fig 27)"},
+    {"horse_id": "hrs_28707154", "horse": "Lednikov", "chance_pct": 5.5, "reason": "Lone leader in pace map, may get an easy lead"},
+    {"horse_id": "hrs_51523864", "horse": "Six Blue", "chance_pct": 5.0, "reason": "Second last time, recent figures 5 lb above mark"},
+    {"horse_id": "hrs_54149893", "horse": "Venturing", "chance_pct": 5.0, "reason": "Recent figures 4 lb above mark, trainer 4/48 in form"},
+    {"horse_id": "hrs_28637623", "horse": "Neddies Boy", "chance_pct": 3.3, "reason": "Best fig 10 lb below field, two sevenths last two"}
+  ], "checks": [
+    {"horse_id": "hrs_36515612", "horse": "Lohengrin", "verdict": "SKIP", "reason": "92-day absence after an unplaced run and model 8.0% vs 16.5% market"}
+  ]},
+  {"race_id": "rac_32307735733", "changes": [
+    {"horse_id": "hrs_36454103", "horse": "Danehill Star", "chance_pct": 15.0, "reason": "Lone leader likely to get uncontested lead, best fig 72 (7 lb above field)"},
+    {"horse_id": "hrs_50339828", "horse": "Captain Parma", "chance_pct": 9.5, "reason": "Winless in six with poor recent finishes, best fig 4 lb below field"},
+    {"horse_id": "hrs_34472004", "horse": "Yaajooz", "chance_pct": 9.5, "reason": "Best fig 71 (6 lb above field), recent figures 4 lb above mark"},
+    {"horse_id": "hrs_36329006", "horse": "Bowood", "chance_pct": 1.2, "reason": "Refused last time, figures 18 lb below mark"}
+  ], "checks": []},
+  {"race_id": "rac_32307737670", "changes": [
+    {"horse_id": "hrs_17395819126", "horse": "El Mutamaken", "chance_pct": 27.0, "reason": "Only debut run was 7th of 12 with fig 43, below Two of A Kind's 51"},
+    {"horse_id": "hrs_17395812868", "horse": "Two of A Kind", "chance_pct": 27.0, "reason": "Best fig 51 (9 lb above field), finished strongly, trainer 3/14"},
+    {"horse_id": "hrs_64712956", "horse": "State of War", "chance_pct": 13.0, "reason": "215-day break after finishing last and fading on debut"}
+  ], "checks": []},
+  {"race_id": "rac_32308020472", "changes": [
+    {"horse_id": "hrs_52117331", "horse": "Boy Named Sioux", "chance_pct": 7.0, "reason": "Ninth last time, winless in six, pace contested by Shaw Park"},
+    {"horse_id": "hrs_57160131", "horse": "Master of Entropy", "chance_pct": 6.5, "reason": "Best fig 72 (11 lb above field), recent figures 8 lb above mark"},
+    {"horse_id": "hrs_42615916", "horse": "Dream Illusion", "chance_pct": 3.8, "reason": "71 days off after eighth and two ninths"}
+  ], "checks": []},
+  {"race_id": "rac_32307739607", "changes": [
+    {"horse_id": "hrs_37316097", "horse": "Qazaq", "chance_pct": 14.0, "reason": "163-day absence and held up into a steady pace, model 6.8%"},
+    {"horse_id": "hrs_35714399", "horse": "Newsreader", "chance_pct": 19.0, "reason": "Best fig 68 (9 lb above field), well handicapped, finished strongly"},
+    {"horse_id": "hrs_19208154", "horse": "Beauty Choice", "chance_pct": 10.0, "reason": "Best fig 77 (18 lb above field), recent figures 12 lb above mark"},
+    {"horse_id": "hrs_63618744", "horse": "Santiago Boy", "chance_pct": 5.0, "reason": "Poor recent finishes, held up into steady pace, 53 days off"},
+    {"horse_id": "hrs_35796656", "horse": "Electric Avenue", "chance_pct": 3.8, "reason": "Trainer 0/14, poor finishes, held up into steady pace"},
+    {"horse_id": "hrs_57590533", "horse": "Mollstar", "chance_pct": 2.8, "reason": "Trainer 0/13, eighth last time"}
+  ], "checks": [
+    {"horse_id": "hrs_37316097", "horse": "Qazaq", "verdict": "SKIP", "reason": "Fitness doubt after 163 days and hold-up style against a steady pace; model 6.8%"}
+  ]},
+  {"race_id": "rac_32307741544", "changes": [
+    {"horse_id": "hrs_35336448", "horse": "Kodi Lion", "chance_pct": 16.0, "reason": "19th of 22 last time (fig 72), carries 6 lb more than average, model 10.0%"},
+    {"horse_id": "hrs_36416485", "horse": "Buzz Box", "chance_pct": 20.0, "reason": "Won last time over course and trip with fig 88, 6 lb well handicapped, finished strongly"},
+    {"horse_id": "hrs_51766582", "horse": "Evening Blues", "chance_pct": 9.5, "reason": "Best fig 8 lb below field, recent figures 6 lb below mark"},
+    {"horse_id": "hrs_34470982", "horse": "Irish Nectar", "chance_pct": 3.0, "reason": "Best fig 96 (13 lb above field), recent figures 16 lb above mark"}
+  ], "checks": [
+    {"horse_id": "hrs_35336448", "horse": "Kodi Lion", "verdict": "SKIP", "reason": "Well beaten last time, top weight and model 10.0% vs 20.6% market"}
+  ]}
+]}

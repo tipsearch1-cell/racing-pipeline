@@ -1,0 +1,49 @@
+{"meeting": "newbury", "races": [
+  {"race_id": "rac_32307685371", "changes": [
+    {"horse_id": "hrs_54875436", "horse": "Spyce", "chance_pct": 27.0, "reason": "Trainer 0/19 last 14 days and first run over hurdles after 68 days off"},
+    {"horse_id": "hrs_58065532", "horse": "Pass The Buck", "chance_pct": 15.0, "reason": "Consistent form 3252 with hurdle figs, trainer 3/15, has run over trip and going, first-time tongue tie"},
+    {"horse_id": "hrs_55061972", "horse": "Accelereight", "chance_pct": 2.0, "reason": "Lone habitual front-runner may get an uncontested lead; trainer 3/15"}
+  ], "checks": []},
+  {"race_id": "rac_32307687308", "changes": [
+    {"horse_id": "hrs_42880796", "horse": "Windbeneathmywings", "chance_pct": 17.0, "reason": "Returns from a 726-day break with no runs in data"},
+    {"horse_id": "hrs_62101592", "horse": "Friendly Glance", "chance_pct": 18.0, "reason": "Best fig 119 (11 lb above field) and finished strongly when second at Warwick"},
+    {"horse_id": "hrs_58099447", "horse": "Tally Ho Back", "chance_pct": 8.5, "reason": "Unseated last time and poor recent finishing positions"},
+    {"horse_id": "hrs_58565521", "horse": "Ma Wang des Bois", "chance_pct": 9.5, "reason": "Best fig 122, 14 lb above field average, won last time"},
+    {"horse_id": "hrs_40205508", "horse": "Realco", "chance_pct": 4.5, "reason": "Returns from a 676-day break"}
+  ], "checks": [
+    {"horse_id": "hrs_42880796", "horse": "Windbeneathmywings", "verdict": "SKIP", "reason": "726-day absence and no form in data to support favouritism"}
+  ]},
+  {"race_id": "rac_32307689245", "changes": [
+    {"horse_id": "hrs_46013737", "horse": "Reckless Spending", "chance_pct": 40.0, "reason": "Lone leader likely to get an easy lead; OR 8 lb above field average"},
+    {"horse_id": "hrs_34373724", "horse": "Lieutenant Mayne", "chance_pct": 13.0, "reason": "567-day absence flagged as the big risk"},
+    {"horse_id": "hrs_40473559", "horse": "Yellow Car", "chance_pct": 5.5, "reason": "642-day break and trainer 0/10 last 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32307691182", "changes": [
+    {"horse_id": "hrs_58033395", "horse": "Moulins Rouge", "chance_pct": 42.0, "reason": "Returns from a 214-day break under top weight 164 lb"}
+  ], "checks": []},
+  {"race_id": "rac_32307693119", "changes": [
+    {"horse_id": "hrs_34073179", "horse": "David's Well", "chance_pct": 25.0, "reason": "368-day absence and 163 lb off 135 flagged as risks"},
+    {"horse_id": "hrs_41325242", "horse": "Stencil", "chance_pct": 10.0, "reason": "Recent figures 10 lb below current mark; poor recent finishing positions"},
+    {"horse_id": "hrs_31965738", "horse": "Tour Ovalie", "chance_pct": 8.5, "reason": "Trainer 0/29 last 14 days; held-up runner in a likely steady pace"},
+    {"horse_id": "hrs_24638887", "horse": "Teddy Blue", "chance_pct": 10.5, "reason": "Best fig 138, 12 lb above field average; trainer 3/15"}
+  ], "checks": []},
+  {"race_id": "rac_32307695056", "changes": [
+    {"horse_id": "hrs_40473482", "horse": "Chuggy", "chance_pct": 20.0, "reason": "Comment flags seventh last time out and 166 lb; model only 5.5%"},
+    {"horse_id": "hrs_35150290", "horse": "Captain Bellamy", "chance_pct": 15.0, "reason": "Returns from 271-day break carrying 168 lb"},
+    {"horse_id": "hrs_57942031", "horse": "Nice One Eric", "chance_pct": 15.0, "reason": "Pulled up in 2 of last 5; OR 9 lb below field average"},
+    {"horse_id": "hrs_35054775", "horse": "Duffry Trixs", "chance_pct": 15.0, "reason": "Won last time at Uttoxeter, best fig 4 lb above field average, good recent positions"},
+    {"horse_id": "hrs_29509004", "horse": "Issar d'Airy", "chance_pct": 6.0, "reason": "Recent figures 16 lb below current mark and faded last time"},
+    {"horse_id": "hrs_29816619", "horse": "Rath Gaul Hill", "chance_pct": 5.0, "reason": "274-day absence flagged as the risk"},
+    {"horse_id": "hrs_32653754", "horse": "Soldierofthestorm", "chance_pct": 4.8, "reason": "229-day break, faded last time, jumping mistakes in 2 of last 4"}
+  ], "checks": [
+    {"horse_id": "hrs_40473482", "horse": "Chuggy", "verdict": "SKIP", "reason": "Seventh last time out under a big weight, model 5.5%"}
+  ]},
+  {"race_id": "rac_32307696993", "changes": [
+    {"horse_id": "hrs_17395266336", "horse": "Katies Turn", "chance_pct": 18.0, "reason": "Best fig 113, 10 lb above field average, finished strongly"},
+    {"horse_id": "hrs_17396174789", "horse": "Karalee's Legacy", "chance_pct": 8.5, "reason": "Last-time winner with fig 110, 7 lb above field average"},
+    {"horse_id": "hrs_17395798266", "horse": "Fohlly", "chance_pct": 6.0, "reason": "Best fig 94, 9 lb below field average"},
+    {"horse_id": "hrs_17396987286", "horse": "Amphibia", "chance_pct": 6.3, "reason": "Trainer 0/19 last 14 days on debut"}
+  ], "checks": [
+    {"horse_id": "hrs_17394599859", "horse": "And So It Begins", "verdict": "BET", "reason": "Last-time winner with best fig 108 and strong finish; 48-day break only a minor concern"}
+  ]}
+]}

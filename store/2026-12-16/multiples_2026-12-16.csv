@@ -1,0 +1,10 @@
+day,off_uk,course,race_id,horse,horse_id,best_price,median,bookmaker,price,also_ok_at,bet_id,bet_type,n_lines,stake_per_line,total_stake
+2026-12-16,2:35,Southwell (AW),rac_32307731859,Sigliosa,hrs_53116294,3.25,3.25,Betfred,3.25,,2026-12-16-Betfred-1,Lucky 15,15,0.5,7.5
+2026-12-16,4:15,Kempton (AW),rac_32307712489,Dashing Donkey,hrs_39940719,3.0,3.0,Betfred,3.0,William Hill 3,2026-12-16-Betfred-1,Lucky 15,15,0.5,7.5
+2026-12-16,4:30,Dundalk (AW),rac_32307698930,Collective Power,hrs_21714882,3.0,3.0,Betfred,3.0,William Hill 3,2026-12-16-Betfred-1,Lucky 15,15,0.5,7.5
+2026-12-16,5:45,Kempton (AW),rac_32307718300,Dust Cover,hrs_51557709,3.25,3.25,Betfred,3.25,William Hill 3.25,2026-12-16-Betfred-1,Lucky 15,15,0.5,7.5
+2026-12-16,6:00,Dundalk (AW),rac_32308016598,One Cool Bear,hrs_53960053,5.5,5.5,Betfred,5.5,,2026-12-16-Betfred-2,Lucky 15,15,0.5,7.5
+2026-12-16,6:30,Dundalk (AW),rac_32307704741,Sedro Woolley,hrs_52205090,3.0,3.0,Betfred,3.0,William Hill 3,2026-12-16-Betfred-2,Lucky 15,15,0.5,7.5
+2026-12-16,7:15,Kempton (AW),rac_32307722174,Comic Hero,hrs_52054387,3.25,3.25,Betfred,3.25,William Hill 3.25,2026-12-16-Betfred-2,Lucky 15,15,0.5,7.5
+2026-12-16,8:15,Kempton (AW),rac_32307726048,Middleton View,hrs_39960977,3.75,3.75,Betfred,3.75,William Hill 3.75,2026-12-16-Betfred-2,Lucky 15,15,0.5,7.5
+2026-12-16,8:00,Dundalk (AW),rac_32307710552,Movin And Groovin,hrs_42451878,4.0,3.75,William Hill,4.0,Betfred 3.75,2026-12-16-William Hill-single,Single only (no partner leg),1,0.5,0.5

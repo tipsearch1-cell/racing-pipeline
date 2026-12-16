@@ -1,0 +1,55 @@
+{"meeting": "ayr", "races": [
+  {"race_id": "rac_32307743481", "changes": [
+    {"horse_id": "hrs_17395269465", "horse": "Agafay", "chance_pct": 7.5, "reason": "Last of 7 last time and faded (-4.0% finishing speed); trainer 3/13 only partly offsets"}
+  ], "checks": []},
+  {"race_id": "rac_32307745418", "changes": [
+    {"horse_id": "hrs_17393558945", "horse": "Watery Borren", "chance_pct": 50.0, "reason": "Best recent figure 126 is 21 lb above field average; won over trip"},
+    {"horse_id": "hrs_59710784", "horse": "Stroke Play", "chance_pct": 20.0, "reason": "Returns from a 364-day break with no runs in data"},
+    {"horse_id": "hrs_17396719235", "horse": "Fiyero", "chance_pct": 9.5, "reason": "570-day break and trainer 0/12 in last 14 days"},
+    {"horse_id": "hrs_52056543", "horse": "Kingsman Mail", "chance_pct": 4.3, "reason": "Best recent figure 97 is 8 lb below field average"}
+  ], "checks": []},
+  {"race_id": "rac_32307747355", "changes": [
+    {"horse_id": "hrs_38884657", "horse": "Lance Les Des", "chance_pct": 17.0, "reason": "First run over fences, 243-day absence and top weight 168 lb"},
+    {"horse_id": "hrs_45855404", "horse": "Buzz Iceclear", "chance_pct": 14.0, "reason": "Recent figures 11 lb below mark, faded last time, poor recent positions, fences debut"},
+    {"horse_id": "hrs_40786410", "horse": "Society Soldier", "chance_pct": 14.0, "reason": "Unseated last time on chase debut"},
+    {"horse_id": "hrs_39699310", "horse": "Minella Mission", "chance_pct": 6.5, "reason": "Seventh last time, 277-day break and first run over fences"},
+    {"horse_id": "hrs_21652799", "horse": "Super Gino", "chance_pct": 5.0, "reason": "1180-day absence and fell in two of last three"},
+    {"horse_id": "hrs_38884650", "horse": "Jirko", "chance_pct": 4.5, "reason": "Jumping mistakes in 5 of last 5 runs, fell/unseated in 3 of 5"},
+    {"horse_id": "hrs_24277253", "horse": "Nights In Venice", "chance_pct": 5.5, "reason": "Held up in a likely steady pace; ninth last time"},
+    {"horse_id": "hrs_25026316", "horse": "Carcaci Castle", "chance_pct": 7.0, "reason": "First-time visor, fit after third 19 days ago, best figure 8 lb above average"}
+  ], "checks": [
+    {"horse_id": "hrs_38884657", "horse": "Lance Les Des", "verdict": "SKIP", "reason": "First run over fences after a 243-day break under top weight"}
+  ]},
+  {"race_id": "rac_32307749292", "changes": [
+    {"horse_id": "hrs_60787685", "horse": "Galatrona", "chance_pct": 88.0, "reason": "Lone leader likely to get an uncontested lead; trainer 5/14"},
+    {"horse_id": "hrs_47985651", "horse": "Loveatfirstglance", "chance_pct": 7.0, "reason": "Returns from a 585-day break"},
+    {"horse_id": "hrs_48953156", "horse": "Miss Mac", "chance_pct": 3.5, "reason": "Returns from a 611-day break"}
+  ], "checks": []},
+  {"race_id": "rac_32307751229", "changes": [
+    {"horse_id": "hrs_32780083", "horse": "Captain Butler", "chance_pct": 15.5, "reason": "Pulled up last time, 243-day break, carries 15 lb more than average"},
+    {"horse_id": "hrs_51341493", "horse": "Allfor", "chance_pct": 17.5, "reason": "Only habitual front-runner, may get an uncontested lead"},
+    {"horse_id": "hrs_33478865", "horse": "Fox's Fancy", "chance_pct": 12.0, "reason": "Best recent figure 110, 8 lb above field average; won at this trip"},
+    {"horse_id": "hrs_39392073", "horse": "Heart Over Head", "chance_pct": 6.5, "reason": "Form tailed off (17/18 last time), faded -3.8%"},
+    {"horse_id": "hrs_48644561", "horse": "Coylton King", "chance_pct": 4.8, "reason": "Faded -8.4% last time, jumping errors, 238-day break"},
+    {"horse_id": "hrs_39827214", "horse": "Hay Meadow", "chance_pct": 3.8, "reason": "367-day absence carrying 167 lb"}
+  ], "checks": [
+    {"horse_id": "hrs_32780083", "horse": "Captain Butler", "verdict": "SKIP", "reason": "Pulled up last time and returns from 243 days off under top weight"}
+  ]},
+  {"race_id": "rac_32307753166", "changes": [
+    {"horse_id": "hrs_48323296", "horse": "Platin Moon", "chance_pct": 25.0, "reason": "Likely taken on for the lead in a strong pace; rated 11 lb below field average"},
+    {"horse_id": "hrs_24568775", "horse": "Soft Risk", "chance_pct": 22.0, "reason": "Contested lead suits hold-up style; trainer 3/14"},
+    {"horse_id": "hrs_54494734", "horse": "Westoftignes", "chance_pct": 14.0, "reason": "Seventh last time, 71-day break, yard 2/44"},
+    {"horse_id": "hrs_24028746", "horse": "Netywell", "chance_pct": 8.5, "reason": "284-day absence and likely taken on for the lead"},
+    {"horse_id": "hrs_28903798", "horse": "From The Clouds", "chance_pct": 7.0, "reason": "Recent figures 10 lb below mark; likely taken on for the lead"},
+    {"horse_id": "hrs_47161331", "horse": "Ninna Collina", "chance_pct": 7.0, "reason": "Fell last time out on only chase run in data"},
+    {"horse_id": "hrs_28903756", "horse": "Shillanavogy", "chance_pct": 5.5, "reason": "Returns from a 530-day break"}
+  ], "checks": [
+    {"horse_id": "hrs_48323296", "horse": "Platin Moon", "verdict": "SKIP", "reason": "Pace data says he will be taken on for the lead by two other front-runners"}
+  ]},
+  {"race_id": "rac_32307755103", "changes": [
+    {"horse_id": "hrs_17394679127", "horse": "Contain Yourself", "chance_pct": 42.0, "reason": "Won last time (fig 114); trainer 5/14 last 14 days"},
+    {"horse_id": "hrs_17396444926", "horse": "Dennehys Cross", "chance_pct": 19.0, "reason": "Returns from a 262-day break"},
+    {"horse_id": "hrs_17396993544", "horse": "Ardamine Park", "chance_pct": 12.5, "reason": "Returns from a 248-day break"},
+    {"horse_id": "hrs_17396219638", "horse": "Baz And Stokes", "chance_pct": 5.8, "reason": "269-day break and trainer 0/9 last 14 days"}
+  ], "checks": []}
+]}

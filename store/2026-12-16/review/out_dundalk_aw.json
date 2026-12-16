@@ -1,0 +1,80 @@
+{"meeting": "dundalk_aw", "races": [
+  {"race_id": "rac_32307698930", "changes": [
+    {"horse_id": "hrs_66198846", "horse": "Saint Acclaim", "chance_pct": 13.0, "reason": "First-time tongue tie; best recent fig 84 is top of field and 13 lb above his mark."},
+    {"horse_id": "hrs_55211184", "horse": "My Cubby Bear", "chance_pct": 7.5, "reason": "First-time tongue tie and trainer 5/36 in 14 days; model 24.4% well above market."},
+    {"horse_id": "hrs_28533918", "horse": "Cuban Grey", "chance_pct": 13.5, "reason": "Winless in six with last two figs 60 and 55 trending down; model 8.8%."},
+    {"horse_id": "hrs_53390176", "horse": "Jordan Breeze", "chance_pct": 17.0, "reason": "Recent figs 60-63 well short of the leading form; 7th last time; model 13.7%."},
+    {"horse_id": "hrs_22250802", "horse": "Harry's Hill", "chance_pct": 4.0, "reason": "Poor recent spell (figs 53, 51) and wide draw 11."},
+    {"horse_id": "hrs_54998111", "horse": "Shadow Of The Moon", "chance_pct": 3.0, "reason": "Recent figures 14 lb below her mark; 9th last time."},
+    {"horse_id": "hrs_30208199", "horse": "Ballysax Lil' Mick", "chance_pct": 1.8, "reason": "Last fig 15, 30 lb below his mark; off 56 days."},
+    {"horse_id": "hrs_59862453", "horse": "Luminessa", "chance_pct": 1.4, "reason": "Returns from 133 days, OR 36 well below field, faded last time."},
+    {"horse_id": "hrs_10782394", "horse": "Art Of Unity", "chance_pct": 1.2, "reason": "211-day absence and aged 11."}
+  ], "checks": [
+    {"horse_id": "hrs_21714882", "horse": "Collective Power", "verdict": "BET", "reason": "Consistent (3rd last two at C&D), best figs 77-78 lead the field; no specific negative beyond weight."}
+  ]},
+  {"race_id": "rac_32307700867", "changes": [
+    {"horse_id": "hrs_17392264582", "horse": "Maxims Of Equity", "chance_pct": 9.0, "reason": "Winless in five, best fig 54 below field average, OR 8 lb below average; model only 3.8%."},
+    {"horse_id": "hrs_65869559", "horse": "Closefield Beau", "chance_pct": 15.0, "reason": "Best recent fig 73 tops the field, 4 lb well handicapped, C&D winner with good recent placings."},
+    {"horse_id": "hrs_17391307108", "horse": "Elzante", "chance_pct": 6.0, "reason": "Winless, figs 44-57 and drawn wide in 15; model 3.3%."},
+    {"horse_id": "hrs_17393393108", "horse": "Sevengrandchildren", "chance_pct": 4.5, "reason": "Poor recent finishes, best fig 52 below field average."},
+    {"horse_id": "hrs_17389196076", "horse": "Armarone's Girl", "chance_pct": 4.2, "reason": "Returns from 90 days after poor recent finishes."},
+    {"horse_id": "hrs_65287152", "horse": "Littlepacer", "chance_pct": 6.5, "reason": "First-time blinkers, won two back (fig 65) and has won at the trip; model 11.5%."},
+    {"horse_id": "hrs_64294783", "horse": "Shafters Legacy", "chance_pct": 2.2, "reason": "Lone habitual leader may get an uncontested lead; trainer 2/10 in 14 days."},
+    {"horse_id": "hrs_17391407236", "horse": "Evie's Delight", "chance_pct": 1.3, "reason": "Unplaced in all three, best fig 41 well below field."},
+    {"horse_id": "hrs_17392277098", "horse": "Silent Promise", "chance_pct": 2.0, "reason": "Recent figures 13 lb below her mark, poor finishes."}
+  ], "checks": [
+    {"horse_id": "hrs_17392264582", "horse": "Maxims Of Equity", "verdict": "SKIP", "reason": "Winless in five with figs (44-54) below the field and OR 8 lb below average; model 3.8%."}
+  ]},
+  {"race_id": "rac_32307702804", "changes": [
+    {"horse_id": "hrs_37110857", "horse": "Chicago Critic", "chance_pct": 17.0, "reason": "132-day absence, trainer 0/8 in 14 days, hold-up style in a likely steady pace, winless in six."},
+    {"horse_id": "hrs_20085702", "horse": "Big Gossey", "chance_pct": 17.0, "reason": "Good recent placings, finished strongly last time, has won at the trip; model 30.3%."},
+    {"horse_id": "hrs_54463682", "horse": "Go Just Do It", "chance_pct": 11.5, "reason": "Ninth of nine in last two, figures 16 lb below his mark; drawn 9."},
+    {"horse_id": "hrs_46013667", "horse": "Send Harry", "chance_pct": 15.0, "reason": "Prominent racer suits steady pace; C&D winner and 2nd last time (fig 74) with weight advantage."},
+    {"horse_id": "hrs_35895608", "horse": "City House", "chance_pct": 9.0, "reason": "Held up in a likely steady pace and declining (2-5-8) per comment."},
+    {"horse_id": "hrs_54178453", "horse": "She's A Nation", "chance_pct": 4.5, "reason": "225-day absence and faded badly last time."},
+    {"horse_id": "hrs_30540783", "horse": "Wiltshire", "chance_pct": 1.6, "reason": "Six straight unplaced runs, figures 30 lb below his mark, held up."}
+  ], "checks": [
+    {"horse_id": "hrs_37110857", "horse": "Chicago Critic", "verdict": "SKIP", "reason": "Off 132 days, trainer 0/8, winless in six and a hold-up horse in a steady-pace race."}
+  ]},
+  {"race_id": "rac_32308016598", "changes": [
+    {"horse_id": "hrs_46013611", "horse": "Desert Of The Sea", "chance_pct": 15.0, "reason": "Lone habitual leader likely uncontested; won two back and 8 lb well handicapped."},
+    {"horse_id": "hrs_36036714", "horse": "Roman Harry", "chance_pct": 8.5, "reason": "C&D winner two back, OR 11 lb above field; model 16.5%."},
+    {"horse_id": "hrs_54712406", "horse": "Push Harder", "chance_pct": 3.0, "reason": "Returns from 157 days off."},
+    {"horse_id": "hrs_31451448", "horse": "Spirit Of Eagles", "chance_pct": 1.8, "reason": "Best recent fig 34, 18 lb below field; poor recent finishes."},
+    {"horse_id": "hrs_62583115", "horse": "Pure Valour", "chance_pct": 0.8, "reason": "Best recent fig 26, 26 lb below field average."}
+  ], "checks": [
+    {"horse_id": "hrs_53960053", "verdict": "BET", "horse": "One Cool Bear", "reason": "Placed in four of six, best fig 63 and OR top of field; good draw 1, only weight against."}
+  ]},
+  {"race_id": "rac_32307704741", "changes": [
+    {"horse_id": "hrs_55453965", "horse": "Whistling Jamesie", "chance_pct": 7.0, "reason": "Hold-up horse in a likely steady pace; winless in six; model 4.3%."},
+    {"horse_id": "hrs_36809577", "horse": "Liamo", "chance_pct": 6.3, "reason": "Best recent fig 43, 7 lb below field average; OR 8 lb below average."},
+    {"horse_id": "hrs_36387379", "horse": "Four Blondes", "chance_pct": 7.5, "reason": "Trainer 3/14 in 14 days, 4 lb well handicapped, draw 1."},
+    {"horse_id": "hrs_37701258", "horse": "Una Matata", "chance_pct": 6.5, "reason": "Best fig 65 tops field, 9 lb well handicapped, prominent style suits steady pace."},
+    {"horse_id": "hrs_56559216", "horse": "Leannespour", "chance_pct": 3.5, "reason": "Last fig 24, held up in a steady-pace race."},
+    {"horse_id": "hrs_22939973", "horse": "River Derwent", "chance_pct": 1.8, "reason": "Held up in steady pace, aged 8, best fig 11 lb below field."},
+    {"horse_id": "hrs_37890405", "horse": "Never Mind Me", "chance_pct": 1.0, "reason": "Off 82 days, faded last time, 13th twice."}
+  ], "checks": [
+    {"horse_id": "hrs_52205090", "horse": "Sedro Woolley", "verdict": "BET", "reason": "C&D winner two back, 2nd last time finishing strongly, 4 lb well handicapped."}
+  ]},
+  {"race_id": "rac_32307706678", "changes": [
+    {"horse_id": "hrs_64555743", "horse": "Tosca No Candis", "chance_pct": 14.0, "reason": "Modest recent finishes (7-6-4) and faded last time."}
+  ], "checks": []},
+  {"race_id": "rac_32307708615", "changes": [
+    {"horse_id": "hrs_17391711792", "horse": "Testaverde", "chance_pct": 21.0, "reason": "Form 665 with no placing, off 54 days, trainer 0/5; model 9.8%."},
+    {"horse_id": "hrs_17391323796", "horse": "Seventh Sea", "chance_pct": 9.5, "reason": "4th over C&D last time with fig 73, best in the field."},
+    {"horse_id": "hrs_17391396806", "horse": "Kigalienne", "chance_pct": 5.8, "reason": "First-time tongue tie and blinkers; fig 71 at C&D last time."},
+    {"horse_id": "hrs_61078766", "horse": "Donna Time", "chance_pct": 6.0, "reason": "Lone habitual leader may get an uncontested lead."},
+    {"horse_id": "hrs_17393613181", "horse": "Cool Steel", "chance_pct": 3.0, "reason": "Only run fig 41, 20 lb below field average."}
+  ], "checks": []},
+  {"race_id": "rac_32307710552", "changes": [
+    {"horse_id": "hrs_59025295", "horse": "Pocket Jacks", "chance_pct": 12.0, "reason": "Hold-up style in a likely steady pace; untried at this trip (wins at 7f-1m)."},
+    {"horse_id": "hrs_35337617", "horse": "Tachos", "chance_pct": 8.0, "reason": "Best recent fig 73 tops the field, prominent style suits steady pace."},
+    {"horse_id": "hrs_54555557", "horse": "Eleanor Shelby", "chance_pct": 3.5, "reason": "Figures 10 lb below mark, held up in steady pace, off 54 days."},
+    {"horse_id": "hrs_52176572", "horse": "Flame Of Forest", "chance_pct": 4.0, "reason": "Poor recent finishes and held up in a steady pace."},
+    {"horse_id": "hrs_62360851", "horse": "Mendez", "chance_pct": 1.8, "reason": "Figures 18 lb below his mark, 13th last time."},
+    {"horse_id": "hrs_41189764", "horse": "Shamacid", "chance_pct": 1.5, "reason": "Figures 19 lb below his mark, unplaced last time."},
+    {"horse_id": "hrs_17390260979", "horse": "Michinaga", "chance_pct": 1.5, "reason": "Figures 23 lb below his mark, winless in five."}
+  ], "checks": [
+    {"horse_id": "hrs_42451878", "horse": "Movin And Groovin", "verdict": "BET", "reason": "C&D winner two back and 2nd last time with improving figs 64-67."}
+  ]}
+]}
