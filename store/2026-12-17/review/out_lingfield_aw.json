@@ -1,0 +1,64 @@
+{"meeting": "lingfield_aw", "races": [
+  {"race_id": "rac_32307828709", "changes": [
+    {"horse_id": "hrs_55484569", "horse": "Deep Sleep", "chance_pct": 19.5, "reason": "Best recent fig 70 (9 lb above field) and 6 lb above mark; prominent runner suits slow pace"},
+    {"horse_id": "hrs_66655393", "horse": "Aiteall", "chance_pct": 6.0, "reason": "Recent figures 17 lb above current mark, best fig 71 top of field; tempered by 62 days off and trainer 0/7"},
+    {"horse_id": "hrs_32371423", "horse": "Raintown", "chance_pct": 8.5, "reason": "Held-up runner in slow tactical pace, carries 6 lb more than average"},
+    {"horse_id": "hrs_31996104", "horse": "Blue Universe", "chance_pct": 1.6, "reason": "148-day absence, eighth last time and trainer 0/15 in 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32308177369", "changes": [
+    {"horse_id": "hrs_60819150", "horse": "Clear Code", "chance_pct": 24.0, "reason": "Best fig 66 is 11 lb above field average; trainer 8/34 in 14 days"},
+    {"horse_id": "hrs_62169709", "horse": "Marquis de Sade", "chance_pct": 3.4, "reason": "Lone habitual leader, may get an uncontested lead"},
+    {"horse_id": "hrs_17396584688", "horse": "Minzaal Euthenia", "chance_pct": 3.0, "reason": "Trainer 3/7 (43%) in last 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32307830646", "changes": [
+    {"horse_id": "hrs_17396208165", "horse": "Carry You Home", "chance_pct": 40.0, "reason": "Best fig 51 is 14 lb above field; finished strongly (+4.7%) when second last time"},
+    {"horse_id": "hrs_17394165971", "horse": "St Peter's Cross", "chance_pct": 17.5, "reason": "Hold-up runner in slow tactical pace; modest best fig 41, model only 6.5%"},
+    {"horse_id": "hrs_17394844964", "horse": "Victory Max", "chance_pct": 1.2, "reason": "Best fig 26 (11 lb below field) and faded last time"}
+  ], "checks": []},
+  {"race_id": "rac_32307832583", "changes": [
+    {"horse_id": "hrs_17392761050", "horse": "Palms Oasis", "chance_pct": 46.0, "reason": "Last fig 83 is 17 lb above field and 10 lb above mark; trainer 2/9"},
+    {"horse_id": "hrs_60819409", "horse": "Yellow Mission", "chance_pct": 19.5, "reason": "Recent figures 10 lb below current mark; hold-up style disadvantaged at 7f here"},
+    {"horse_id": "hrs_17390467493", "horse": "Tredegar Square", "chance_pct": 7.5, "reason": "Recent figures 16 lb below current mark after two fifths"},
+    {"horse_id": "hrs_17390462278", "horse": "Huwa Baree", "chance_pct": 8.5, "reason": "Lone leader likely to get an uncontested lead; trainer 4/16; offset partly by 66 days off"},
+    {"horse_id": "hrs_65322341", "horse": "Potters Margot", "chance_pct": 7.5, "reason": "Best fig 75 is 8 lb above mark; finished strongly last time; course-and-distance winner"},
+    {"horse_id": "hrs_17389573642", "horse": "Friendly Force", "chance_pct": 3.5, "reason": "Figures 16 lb below mark, 57 days off, held up at a course favouring prominent runners"}
+  ], "checks": []},
+  {"race_id": "rac_32307834520", "changes": [
+    {"horse_id": "hrs_63357497", "horse": "Crimson Blaze", "chance_pct": 17.0, "reason": "Most experienced, best fig 49 11 lb above field, trainer 3/7; model 30%"},
+    {"horse_id": "hrs_62168267", "horse": "The Honey Thief", "chance_pct": 18.0, "reason": "Course fig 54 is 16 lb above field average; trainer 2/8"},
+    {"horse_id": "hrs_17397024834", "horse": "Time To Try", "chance_pct": 12.0, "reason": "Debutant for trainer 0/8 in last 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32307836457", "changes": [
+    {"horse_id": "hrs_46077346", "horse": "Rogue Empire", "chance_pct": 13.5, "reason": "67 days off and 133 lb noted on card; hold-up runner"},
+    {"horse_id": "hrs_41596905", "horse": "Viyanni", "chance_pct": 11.5, "reason": "Returns from 77-day break after a seventh last time"},
+    {"horse_id": "hrs_53808902", "horse": "Division Day", "chance_pct": 13.5, "reason": "First-time visor; prominent racers win 1.3x fair share at this trip here; won 3 of last 6"},
+    {"horse_id": "hrs_26299189", "horse": "Youthful King", "chance_pct": 3.8, "reason": "Poor recent finishing positions (7th, 6th, 6th)"}
+  ], "checks": [
+    {"horse_id": "hrs_46265527", "horse": "Digger One", "verdict": "BET", "reason": "Hat-trick of wins at the trip, finished strongly last time; model 23.3% agrees with market despite the 91-day break"}
+  ]},
+  {"race_id": "rac_32307838394", "changes": [
+    {"horse_id": "hrs_53294423", "horse": "Dark Mandate", "chance_pct": 30.0, "reason": "Hold-up runner in slow tactical pace at a course where hold-up horses underperform at 7f"},
+    {"horse_id": "hrs_49143612", "horse": "Credit Forgedd It", "chance_pct": 27.0, "reason": "Hold-up runner in slow tactical pace; course bias against hold-up horses at 7f"},
+    {"horse_id": "hrs_53269237", "horse": "Musical Soldier", "chance_pct": 30.0, "reason": "Only prominent runner of the market principals in a slow tactical race; best fig 68"},
+    {"horse_id": "hrs_53960291", "horse": "Up The Agenda", "chance_pct": 5.5, "reason": "71 days off and winless in last six"},
+    {"horse_id": "hrs_49141001", "horse": "London Is Blue", "chance_pct": 3.3, "reason": "Recent figures 8 lb below current mark; eighth last time"}
+  ], "checks": []},
+  {"race_id": "rac_32307840331", "changes": [
+    {"horse_id": "hrs_65225195", "horse": "Veil of Clouds", "chance_pct": 29.0, "reason": "Returns from a 103-day break carrying top weight"},
+    {"horse_id": "hrs_35336917", "horse": "Seven Questions", "chance_pct": 21.0, "reason": "Last-time fig 80 is the best recent figure in the field, at this course 8 days ago"},
+    {"horse_id": "hrs_49142688", "horse": "Romeo Montague", "chance_pct": 7.5, "reason": "105-day absence, only partly offset by first-time tongue tie and wind surgery"},
+    {"horse_id": "hrs_37505181", "horse": "Combustion", "chance_pct": 6.0, "reason": "173-day break after a ninth and unplaced run"},
+    {"horse_id": "hrs_45887737", "horse": "Star Chorus", "chance_pct": 5.8, "reason": "Poor recent finishing positions; figures 8 lb below current mark"}
+  ], "checks": []},
+  {"race_id": "rac_32307842268", "changes": [
+    {"horse_id": "hrs_52897138", "horse": "Stock Market", "chance_pct": 20.0, "reason": "Won last time with fig 62, 8 lb above mark, finished strongly; tempered by 141 lb"},
+    {"horse_id": "hrs_53420332", "horse": "Henry Tudor", "chance_pct": 17.0, "reason": "Recent figures 11 lb above current mark; consistent placings"},
+    {"horse_id": "hrs_37702378", "horse": "Barnsnape Boy", "chance_pct": 13.0, "reason": "Best fig 44 is 9 lb below field average; winless in six"},
+    {"horse_id": "hrs_25040610", "horse": "Bungle Bay", "chance_pct": 9.5, "reason": "Best fig 45 is 8 lb below field; 44 days off; aged 7"},
+    {"horse_id": "hrs_29761347", "horse": "Mintana", "chance_pct": 8.0, "reason": "Figures 7 lb above mark and finished strongly last time"},
+    {"horse_id": "hrs_56746410", "horse": "Canderelly", "chance_pct": 2.0, "reason": "Returns from 393 days off, fitness a real question"},
+    {"horse_id": "hrs_40669111", "horse": "Bluesy Moon", "chance_pct": 0.7, "reason": "95 days off, poor positions, trainer 0/15"}
+  ], "checks": [
+    {"horse_id": "hrs_31069234", "horse": "Roman Spring", "verdict": "BET", "reason": "Second last time with fig 59, 5 lb above mark; course-and-distance experienced prominent racer in an even pace"}
+  ]}
+]}

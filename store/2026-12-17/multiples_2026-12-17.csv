@@ -1,0 +1,4 @@
+day,off_uk,course,race_id,horse,horse_id,best_price,median,bookmaker,price,also_ok_at,bet_id,bet_type,n_lines,stake_per_line,total_stake
+2026-12-17,1:40,Lingfield (AW),rac_32307836457,Digger One,hrs_46265527,3.5,3.5,Betfred,3.5,William Hill 3.5,2026-12-17-Betfred-1,Trixie (3 doubles + treble),4,0.5,2.0
+2026-12-17,3:10,Lingfield (AW),rac_32307842268,Roman Spring,hrs_31069234,3.75,3.75,Betfred,3.75,,2026-12-17-Betfred-1,Trixie (3 doubles + treble),4,0.5,2.0
+2026-12-17,7:30,Chelmsford (AW),rac_32307809339,Red Hat Eagle,hrs_32613483,3.0,3.0,Betfred,3.0,William Hill 3,2026-12-17-Betfred-1,Trixie (3 doubles + treble),4,0.5,2.0

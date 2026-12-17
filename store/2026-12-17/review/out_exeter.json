@@ -1,0 +1,51 @@
+{"meeting": "exeter", "races": [
+  {"race_id": "rac_32307819024", "changes": [
+    {"horse_id": "hrs_48499402", "horse": "A Path To Ronda", "chance_pct": 48.0, "reason": "Returns from 256-day break, first run over fences, and a held-up style in a slow tactical pace; partly offset by yard 6/20 and first-time cheekpieces"}
+  ], "checks": []},
+  {"race_id": "rac_32307815150", "changes": [
+    {"horse_id": "hrs_49578214", "horse": "Quickkick", "chance_pct": 56.0, "reason": "Best recent figure 114 is 16 lb above field average, with two recent hurdle seconds"},
+    {"horse_id": "hrs_63103593", "horse": "Mr Tambourine", "chance_pct": 1.5, "reason": "Trainer 0/12 in 14 days and returns from a 228-day break"}
+  ], "checks": []},
+  {"race_id": "rac_32307817087", "changes": [
+    {"horse_id": "hrs_17397012318", "horse": "Hotissimo", "chance_pct": 22.0, "reason": "No form in data at all and returns from a 202-day break; model only 10.8%"},
+    {"horse_id": "hrs_65938537", "horse": "Electric Gambler", "chance_pct": 21.5, "reason": "Hurdle figure 89 when 4th of 11 at Market Rasen 14 days ago; midfield style suits a steady pace"},
+    {"horse_id": "hrs_63422576", "horse": "Diligo", "chance_pct": 12.0, "reason": "Trainer 0/21 in 14 days, 223-day break and first run over hurdles"},
+    {"horse_id": "hrs_54304586", "horse": "Mathoura", "chance_pct": 14.5, "reason": "Trainer 0/8 in 14 days and a hold-up style in a slow, tactical pace"}
+  ], "checks": [
+    {"horse_id": "hrs_17397012318", "horse": "Hotissimo", "verdict": "SKIP", "reason": "Unraced in our data after a 202-day break, so nothing on the card backs the favouritism"}
+  ]},
+  {"race_id": "rac_32307820961", "changes": [
+    {"horse_id": "hrs_22641969", "horse": "Gyenyame", "chance_pct": 25.0, "reason": "Jumping mistakes in 2 of last 4 runs, and last-time figure 111 (3rd of 3) is below his mark of 118"},
+    {"horse_id": "hrs_33229329", "horse": "Muskoka", "chance_pct": 22.0, "reason": "A front-runner likely to be taken on in a strong pace; has fallen or pulled up in 3 of last 5"},
+    {"horse_id": "hrs_23274083", "horse": "Charles Ritz", "chance_pct": 23.0, "reason": "Best recent figure 126 is the top in the field, a winner last time, and a midfield style suits the contested lead"},
+    {"horse_id": "hrs_34789825", "horse": "Ede'iffs Rock", "chance_pct": 14.0, "reason": "Returns from a 268-day break and a front-runner likely to be taken on"},
+    {"horse_id": "hrs_20749792", "horse": "Tommie Beau", "chance_pct": 6.0, "reason": "Recent figures 8 lb below mark, aged 11, pulled up last time, and likely to be taken on for the lead"}
+  ], "checks": [
+    {"horse_id": "hrs_22641969", "horse": "Gyenyame", "verdict": "SKIP", "reason": "Jumping errors flagged in 2 of last 4 runs, and last figure 111 is 7 lb below his mark"}
+  ]},
+  {"race_id": "rac_32307822898", "changes": [
+    {"horse_id": "hrs_25040813", "horse": "Universal Secret", "chance_pct": 29.0, "reason": "Hold-up style suits the contested strong pace; good recent finishing positions and has won at the trip"},
+    {"horse_id": "hrs_34637981", "horse": "Rangatira Jack", "chance_pct": 13.5, "reason": "Recent figures 18 lb below mark, faded last time, and likely to be taken on for the lead"},
+    {"horse_id": "hrs_51341724", "horse": "Georges Street", "chance_pct": 14.0, "reason": "Pulled up last time with jumping mistakes in 2 of last 5"},
+    {"horse_id": "hrs_22856050", "horse": "Kingcormac", "chance_pct": 12.0, "reason": "260-day absence, trainer 0/8 in 14 days, and top weight of 168 lb"},
+    {"horse_id": "hrs_37757881", "horse": "L'Empire Vert", "chance_pct": 5.5, "reason": "Pulled up last time and a front-runner likely to be taken on, with 167 lb"},
+    {"horse_id": "hrs_33303865", "horse": "Lelant", "chance_pct": 4.0, "reason": "Yard 0/28 in 14 days and a 73-day absence"}
+  ], "checks": [
+    {"horse_id": "hrs_25040813", "horse": "Universal Secret", "verdict": "BET", "reason": "Consistent recent form, proven at the trip and going, and the strong pace suits his hold-up style"}
+  ]},
+  {"race_id": "rac_32307824835", "changes": [
+    {"horse_id": "hrs_50187872", "horse": "Livingonaprayer", "chance_pct": 24.0, "reason": "Pulled up in 2 of last 3 including last time, with poor recent finishing positions; partly offset by yard 6/20 and first-time cheekpieces"},
+    {"horse_id": "hrs_45007396", "horse": "Made U Blush", "chance_pct": 21.0, "reason": "Recent figures 13 lb below mark and a held-up style in a slow, tactical pace"},
+    {"horse_id": "hrs_39827088", "horse": "Queens Venture", "chance_pct": 16.0, "reason": "Faded last time (-3.4% finishing speed), when 6th of 6"}
+  ], "checks": []},
+  {"race_id": "rac_32307826772", "changes": [
+    {"horse_id": "hrs_38499293", "horse": "Bredon Hill Dart", "chance_pct": 16.0, "reason": "Winning figure 88 is below his mark of 90 after the rise; two pull-ups before that, with 161 lb"},
+    {"horse_id": "hrs_43385377", "horse": "The Padster", "chance_pct": 15.0, "reason": "Trainer 0/8 in 14 days and winless in last five"},
+    {"horse_id": "hrs_51618973", "horse": "Poet's Muse", "chance_pct": 14.0, "reason": "Lone leader in the race, and recent figure 110 is 32 lb above her mark; tempered by jumping errors"},
+    {"horse_id": "hrs_22626219", "horse": "Berry Edge", "chance_pct": 14.5, "reason": "Best recent figure 95 is 8 lb above field average, consistent form, and yard 19/95 in 14 days"},
+    {"horse_id": "hrs_48244560", "horse": "Deauville Lady", "chance_pct": 11.0, "reason": "Best figure 72 is 15 lb below field average and recent figures are below her mark"},
+    {"horse_id": "hrs_24141278", "horse": "Henry Box Brown", "chance_pct": 2.3, "reason": "Yard 0/28 in 14 days"}
+  ], "checks": [
+    {"horse_id": "hrs_38499293", "horse": "Bredon Hill Dart", "verdict": "SKIP", "reason": "The card's comment tempers enthusiasm: two pull-ups before the win and 161 lb off a mark of 90"}
+  ]}
+]}

@@ -1,0 +1,65 @@
+{"meeting": "chelmsford_aw", "races": [
+  {"race_id": "rac_32307799654", "changes": [
+    {"horse_id": "hrs_17391345699", "horse": "Urumita", "chance_pct": 46.0, "reason": "Lone habitual front-runner likely to get an uncontested lead; best recent figure 73, 4 lb above field average"},
+    {"horse_id": "hrs_63809487", "horse": "Terry O", "chance_pct": 19.5, "reason": "Comment says vulnerable carrying 130 lb; trainer 0/7 in last 14 days"},
+    {"horse_id": "hrs_63422723", "horse": "Quantum Swift", "chance_pct": 15.0, "reason": "Returns from a 155-day absence; comment questions fitness"}
+  ], "checks": []},
+  {"race_id": "rac_32307801591", "changes": [
+    {"horse_id": "hrs_64938048", "horse": "Shiyam", "chance_pct": 43.0, "reason": "Returns from a 203-day break with only one run in data"},
+    {"horse_id": "hrs_17392038251", "horse": "Berkshire Dream", "chance_pct": 22.0, "reason": "Best recent figure 60, 13 lb above field average; trainer 8/34 last 14 days; won at this trip"},
+    {"horse_id": "hrs_17396215466", "horse": "Synchronistic", "chance_pct": 7.5, "reason": "Best recent figure 53, 6 lb above field average; prominent style suits expected slow pace"},
+    {"horse_id": "hrs_17395548989", "horse": "Global Twilight", "chance_pct": 0.6, "reason": "Held up and steady gallop likely, hard to come from off the pace"}
+  ], "checks": []},
+  {"race_id": "rac_32307803528", "changes": [
+    {"horse_id": "hrs_17396122639", "horse": "Ezz Al Leith", "chance_pct": 57.0, "reason": "Best recent figure 69, 16 lb above field average; finished strongly when winning over this trip"},
+    {"horse_id": "hrs_17390465407", "horse": "Solar Major", "chance_pct": 14.0, "reason": "Returns from a 91-day break"},
+    {"horse_id": "hrs_17396639967", "horse": "Rosewood Boy", "chance_pct": 0.5, "reason": "Faded badly last time (finishing speed -10.9%)"}
+  ], "checks": []},
+  {"race_id": "rac_32307805465", "changes": [
+    {"horse_id": "hrs_65451645", "horse": "El Presidente", "chance_pct": 18.0, "reason": "Recent figures 16 lb below current mark and best figure 6 lb below field average"},
+    {"horse_id": "hrs_52054254", "horse": "Reciprocated", "chance_pct": 20.5, "reason": "Comment: winless in last six, fifth in each of last two"},
+    {"horse_id": "hrs_35625674", "horse": "Commander of Life", "chance_pct": 22.0, "reason": "Best recent figure 77, 6 lb above field average; second over course and trip 14 days ago"},
+    {"horse_id": "hrs_25263273", "horse": "Bell Shot", "chance_pct": 6.0, "reason": "Figures 11 lb below mark and faded last time, despite likely uncontested lead"},
+    {"horse_id": "hrs_35554687", "horse": "Metaverse", "chance_pct": 5.0, "reason": "Returns from a 104-day break"},
+    {"horse_id": "hrs_50435098", "horse": "Kanishka", "chance_pct": 4.0, "reason": "Best figure 8 lb below field average, figures below mark, poor recent finishes"},
+    {"horse_id": "hrs_17391594976", "horse": "Missmisfortune", "chance_pct": 4.5, "reason": "Trainer 0/9 in last 14 days"}
+  ], "checks": [
+    {"horse_id": "hrs_65451645", "horse": "El Presidente", "verdict": "SKIP", "reason": "DATA: recent figures 16 lb below his current mark, looks high in the weights"}
+  ]},
+  {"race_id": "rac_32307807402", "changes": [
+    {"horse_id": "hrs_58251522", "horse": "Stellar Vision", "chance_pct": 25.0, "reason": "Poor recent finishing positions (form 006807)"},
+    {"horse_id": "hrs_56278257", "horse": "Numero Vingt", "chance_pct": 7.0, "reason": "First-time blinkers; best recent figure 66, 6 lb above field average"},
+    {"horse_id": "hrs_53476024", "horse": "Carefree Dream", "chance_pct": 4.5, "reason": "Winless in last six, sixth in last two, 48 days off"},
+    {"horse_id": "hrs_66463362", "horse": "Cosmic Bond", "chance_pct": 1.6, "reason": "Returns from a 123-day break; OR 11 lb below field average"}
+  ], "checks": []},
+  {"race_id": "rac_32307809339", "changes": [
+    {"horse_id": "hrs_32613483", "horse": "Red Hat Eagle", "chance_pct": 31.0, "reason": "Recent figures 6 lb above mark, finished strongly last time, consistent form 523212"},
+    {"horse_id": "hrs_40669167", "horse": "Royal Accord", "chance_pct": 11.5, "reason": "Recent figures 15 lb below mark; 57-day break"},
+    {"horse_id": "hrs_29052989", "horse": "Dark Side Thunder", "chance_pct": 13.0, "reason": "Held up and steady gallop likely, hard to come from off the pace"},
+    {"horse_id": "hrs_35714406", "horse": "Merrimack", "chance_pct": 16.0, "reason": "Best recent figure 74, prominent style suits expected slow pace"},
+    {"horse_id": "hrs_36386875", "horse": "Flag Carrier", "chance_pct": 16.0, "reason": "Recent figures 5 lb above mark (well handicapped); carries 5 lb less than average"},
+    {"horse_id": "hrs_39191166", "horse": "Alondra", "chance_pct": 9.0, "reason": "Best recent figure 74; trainer 5/20 in last 14 days"},
+    {"horse_id": "hrs_30469600", "horse": "Alpine Girl", "chance_pct": 2.8, "reason": "167-day absence and held up in a likely steady gallop"}
+  ], "checks": [
+    {"horse_id": "hrs_32613483", "horse": "Red Hat Eagle", "verdict": "BET", "reason": "Well handicapped on recent figures, finished strongly, in-form; no specific reason to doubt"}
+  ]},
+  {"race_id": "rac_32307811276", "changes": [
+    {"horse_id": "hrs_22241317", "horse": "Shalaa Asker", "chance_pct": 27.0, "reason": "Trainer 0/6 in last 14 days"},
+    {"horse_id": "hrs_31369247", "horse": "Albert Cee", "chance_pct": 6.5, "reason": "Recent figures 30 lb below mark, faded last time, 59 days off"},
+    {"horse_id": "hrs_25810869", "horse": "Level Up", "chance_pct": 7.0, "reason": "Recent figures 6 lb below mark, poor recent finishes"},
+    {"horse_id": "hrs_22034474", "horse": "Mick's Spirit", "chance_pct": 5.5, "reason": "Recent figures 22 lb below mark, faded last time"},
+    {"horse_id": "hrs_53960256", "horse": "Keskon", "chance_pct": 3.5, "reason": "Best figure 12, 32 lb below field average"},
+    {"horse_id": "hrs_24456208", "horse": "Man On A Mission", "chance_pct": 3.0, "reason": "Returns from a 210-day break"},
+    {"horse_id": "hrs_25121453", "horse": "Buraback", "chance_pct": 2.5, "reason": "Returns from a 268-day break"},
+    {"horse_id": "hrs_29577100", "horse": "Global Effort", "chance_pct": 1.2, "reason": "Eighth in last three and 107 days off"}
+  ], "checks": []},
+  {"race_id": "rac_32307813213", "changes": [
+    {"horse_id": "hrs_56219436", "horse": "Exotic Baby", "chance_pct": 32.0, "reason": "Top weight 139 lb and held up in a likely steady gallop"},
+    {"horse_id": "hrs_17392002789", "horse": "Train In Vain", "chance_pct": 24.5, "reason": "Comment flags 133 lb from draw 9"},
+    {"horse_id": "hrs_25412338", "horse": "Solanna", "chance_pct": 10.0, "reason": "Seventh last time; trainer 1/20 in last 14 days"},
+    {"horse_id": "hrs_57718710", "horse": "Romance Spirit", "chance_pct": 2.8, "reason": "Unplaced and faded last time (-4.0%)"},
+    {"horse_id": "hrs_36386861", "horse": "Meet Me In Meraki", "chance_pct": 1.7, "reason": "Figures 11 lb below mark; held up in a likely steady gallop"},
+    {"horse_id": "hrs_31421628", "horse": "City of Kings", "chance_pct": 2.1, "reason": "Poor recent finishes, 71 days off, held up in a likely steady gallop"},
+    {"horse_id": "hrs_26718496", "horse": "Marhaba The Champ", "chance_pct": 2.0, "reason": "Poor recent finishes; held up in a likely steady gallop"}
+  ], "checks": []}
+]}

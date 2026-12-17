@@ -1,0 +1,44 @@
+{
+ "lingfield_aw": {
+  "course": "Lingfield (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-17/review/in_lingfield_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-17/review/out_lingfield_aw.json",
+  "races": 9,
+  "checks": 2
+ },
+ "catterick": {
+  "course": "Catterick",
+  "in": "/home/claude/racing-pipeline/store/2026-12-17/review/in_catterick.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-17/review/out_catterick.json",
+  "races": 7,
+  "checks": 3
+ },
+ "ffos_las": {
+  "course": "Ffos Las",
+  "in": "/home/claude/racing-pipeline/store/2026-12-17/review/in_ffos_las.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-17/review/out_ffos_las.json",
+  "races": 7,
+  "checks": 5
+ },
+ "punchestown": {
+  "course": "Punchestown",
+  "in": "/home/claude/racing-pipeline/store/2026-12-17/review/in_punchestown.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-17/review/out_punchestown.json",
+  "races": 7,
+  "checks": 3
+ },
+ "exeter": {
+  "course": "Exeter",
+  "in": "/home/claude/racing-pipeline/store/2026-12-17/review/in_exeter.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-17/review/out_exeter.json",
+  "races": 7,
+  "checks": 4
+ },
+ "chelmsford_aw": {
+  "course": "Chelmsford (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-17/review/in_chelmsford_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-17/review/out_chelmsford_aw.json",
+  "races": 8,
+  "checks": 2
+ }
+}

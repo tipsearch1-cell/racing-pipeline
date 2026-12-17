@@ -1,0 +1,57 @@
+{"meeting": "ffos_las", "races": [
+  {"race_id": "rac_32307844205", "changes": [
+    {"horse_id": "hrs_48617324", "horse": "Necronaut", "chance_pct": 11.0, "reason": "Returns from a 372-day absence carrying 158 lb."},
+    {"horse_id": "hrs_47807151", "horse": "Five Quarters", "chance_pct": 9.5, "reason": "637-day absence and trainer 0/21 in last 14 days."},
+    {"horse_id": "hrs_35243341", "horse": "Face d'Music", "chance_pct": 7.2, "reason": "Lone habitual leader likely to get an easy lead, top-rated OR 110, has won at this trip; model 26.6%."},
+    {"horse_id": "hrs_17392704728", "horse": "Its A Vibe", "chance_pct": 7.0, "reason": "Recent figures 8 lb below current mark (looks high in the weights)."},
+    {"horse_id": "hrs_34166811", "horse": "Bold Recruit", "chance_pct": 4.5, "reason": "Returns from a 607-day layoff under 166 lb."}
+  ], "checks": [
+    {"horse_id": "hrs_53181128", "horse": "Mister des Places", "verdict": "BET", "reason": "Placed in four of last five, best recent figure 105 is 6 lb above field average; no specific negative on the card."}
+  ]},
+  {"race_id": "rac_32307846142", "changes": [
+    {"horse_id": "hrs_50842008", "horse": "Gidge", "chance_pct": 8.5, "reason": "Returns from a 285-day break and faded (-2.2% finishing speed) last time."},
+    {"horse_id": "hrs_17397011275", "horse": "Miskia", "chance_pct": 8.0, "reason": "228-day break and trainer 0/8 in last 14 days."},
+    {"horse_id": "hrs_17394677041", "horse": "Crazy Alice", "chance_pct": 2.5, "reason": "Trainer 20% (2/10) last 14 days and improving figures 86 to 94; model 8.9%."}
+  ], "checks": [
+    {"horse_id": "hrs_49974358", "horse": "Port And Brandy", "verdict": "BET", "reason": "Best recent figure 103 is 9 lb above field average, consistent placings, first-time tongue tie; trainer 0/12 is only a minor concern."}
+  ]},
+  {"race_id": "rac_32307848079", "changes": [
+    {"horse_id": "hrs_50433096", "horse": "Moments In Time", "chance_pct": 25.0, "reason": "Trainer 19/95 last 14 days, figure 109 and finished strongly (+5.6%) when winning last time."},
+    {"horse_id": "hrs_39996663", "horse": "Walk of Faith", "chance_pct": 8.0, "reason": "Won last time with figure 109, 9 lb above field average, and has won at the trip."},
+    {"horse_id": "hrs_51558206", "horse": "Bande Organisee", "chance_pct": 15.0, "reason": "Trainer 0/10 in last 14 days; best figure 101 trails the principals."},
+    {"horse_id": "hrs_40920397", "horse": "Bygone Era", "chance_pct": 1.8, "reason": "Returns from a 970-day break."}
+  ], "checks": []},
+  {"race_id": "rac_32307850016", "changes": [
+    {"horse_id": "hrs_39959262", "horse": "Tommy Pickles", "chance_pct": 15.0, "reason": "Recent figures 16 lb below current mark, top weight 170 lb, and first run over fences."},
+    {"horse_id": "hrs_37520952", "horse": "Kap Boy", "chance_pct": 7.5, "reason": "244-day break, faded last time, first run over fences."},
+    {"horse_id": "hrs_35232085", "horse": "Prophesea", "chance_pct": 5.5, "reason": "Recent figures 7 lb below current mark; model 3.7%."},
+    {"horse_id": "hrs_28824530", "horse": "Willmount", "chance_pct": 1.5, "reason": "Pulled up in both recent chase runs and trainer 0/10."},
+    {"horse_id": "hrs_50906338", "horse": "Minella Apprentice", "chance_pct": 1.4, "reason": "403-day absence and yard 0/28 lately."}
+  ], "checks": [
+    {"horse_id": "hrs_45314990", "horse": "Catch On Me", "verdict": "BET", "reason": "Cracking form, best recent figure 117 is 14 lb above field average and already ran well over fences here."}
+  ]},
+  {"race_id": "rac_32307851953", "changes": [
+    {"horse_id": "hrs_40786634", "horse": "Ted The Thief", "chance_pct": 6.5, "reason": "Best recent figure 78 is 14 lb below field average and 9 lb below mark; trainer 0/21."},
+    {"horse_id": "hrs_28677026", "horse": "The Scorpion King", "chance_pct": 5.5, "reason": "Returns from a 261-day break after modest form."},
+    {"horse_id": "hrs_48644036", "horse": "Back On Track", "chance_pct": 4.0, "reason": "303-day break, faded last time, first run over fences; model 0.8%."},
+    {"horse_id": "hrs_34860217", "horse": "Skin Full", "chance_pct": 2.4, "reason": "647-day layoff is a huge fitness test."},
+    {"horse_id": "hrs_23643305", "horse": "Valirann Gold", "chance_pct": 2.3, "reason": "Best recent figure 72 is 20 lb below field average."},
+    {"horse_id": "hrs_25606189", "horse": "Astronomic View", "chance_pct": 1.4, "reason": "Two pulled-up efforts and a 225-day absence."}
+  ], "checks": [
+    {"horse_id": "hrs_29907157", "horse": "River Voyage", "verdict": "BET", "reason": "Won last time, best recent figure 104 is 12 lb above field average; trainer 0/10 is the only minor negative."}
+  ]},
+  {"race_id": "rac_32307853890", "changes": [
+    {"horse_id": "hrs_48499241", "horse": "Seventeenothree", "chance_pct": 28.0, "reason": "Recent figure 113 is 31 lb above her mark and 27 lb above field average after winning last time."},
+    {"horse_id": "hrs_34652562", "horse": "Sweet Honey B", "chance_pct": 13.0, "reason": "67-day absence and four sixth-or-worse finishes in last five under 162 lb."},
+    {"horse_id": "hrs_58132662", "horse": "Good Girl Rachel", "chance_pct": 8.0, "reason": "Best recent figure 68 is 18 lb below field average and below her mark; faded last time."},
+    {"horse_id": "hrs_49389172", "horse": "Dawn's Desire", "chance_pct": 5.5, "reason": "254-day absence and yard 0/21 lately."},
+    {"horse_id": "hrs_40959247", "horse": "Paradise Park", "chance_pct": 6.0, "reason": "249-day absence raises fitness questions."}
+  ], "checks": [
+    {"horse_id": "hrs_48499241", "horse": "Seventeenothree", "verdict": "BET", "reason": "In cracking form and looks very well handicapped on her latest figure."}
+  ]},
+  {"race_id": "rac_32307855827", "changes": [
+    {"horse_id": "hrs_17397029006", "horse": "Baby Rhino", "chance_pct": 3.0, "reason": "Debutant from a yard 0/10 in last 14 days."},
+    {"horse_id": "hrs_17397037350", "horse": "Remco's Friend", "chance_pct": 1.9, "reason": "Debutant from a yard 0/11 in last 14 days."},
+    {"horse_id": "hrs_17396032941", "horse": "Past Midnight", "chance_pct": 1.9, "reason": "Debutant from a yard 0/10 in last 14 days."}
+  ], "checks": []}
+]}

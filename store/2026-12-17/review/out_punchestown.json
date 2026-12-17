@@ -1,0 +1,66 @@
+{"meeting": "punchestown", "races": [
+  {"race_id": "rac_32307757040", "changes": [
+    {"horse_id": "hrs_62645443", "horse": "Rum Tum Tiger", "chance_pct": 42.0, "reason": "Returns from a 236-day break with no runs in our data; trimmed despite trainer's 8/39 14-day record"},
+    {"horse_id": "hrs_63104671", "horse": "Sir Benji", "chance_pct": 14.5, "reason": "Hurdle fig 106 is 18 lb above field average, finished strongly last time (+4.8%), first-time hood"},
+    {"horse_id": "hrs_63908761", "horse": "Tsunawatari", "chance_pct": 13.5, "reason": "Returns from a 242-day break with no runs in our data"},
+    {"horse_id": "hrs_66494225", "horse": "Storzando", "chance_pct": 3.5, "reason": "Good recent Flat placings (2/8, 2/19); model 12.7% well above market, tempered by first run over hurdles"},
+    {"horse_id": "hrs_57255184", "horse": "Tanzanite Diamond", "chance_pct": 1.3, "reason": "Hurdle fig 93 is 5 lb above field average; likely leader in even pace"},
+    {"horse_id": "hrs_63422506", "horse": "Moon Aura", "chance_pct": 0.3, "reason": "Best fig 66 is 22 lb below field average; poor recent placings and a pull-up"},
+    {"horse_id": "hrs_54998048", "horse": "Captain Con", "chance_pct": 0.6, "reason": "Faded last time (-3.5% finishing speed) with poor recent placings"}
+  ], "checks": []},
+  {"race_id": "rac_32307758977", "changes": [
+    {"horse_id": "hrs_34760250", "horse": "Petit Secret", "chance_pct": 19.5, "reason": "Returns from a 194-day break, fell last time and jumping mistakes in 2 of last 3 runs"},
+    {"horse_id": "hrs_50433124", "horse": "Bulgaden Castle", "chance_pct": 25.5, "reason": "Fig 101 is 7 lb above field average with good recent placings (2,2); model 23.8%"},
+    {"horse_id": "hrs_51341507", "horse": "Kill Vanhowe", "chance_pct": 7.0, "reason": "Returns from a 237-day break, faded last time, first run over hurdles"},
+    {"horse_id": "hrs_63388801", "horse": "Kinbara Fiftyfifty", "chance_pct": 3.4, "reason": "Hurdle fig 105 on last run is 11 lb above field average; prominent style suits slow pace"},
+    {"horse_id": "hrs_61456150", "horse": "Way With Words", "chance_pct": 5.0, "reason": "Good recent finishing positions (2,2); model 10.4%"}
+  ], "checks": []},
+  {"race_id": "rac_32307760914", "changes": [
+    {"horse_id": "hrs_57654569", "horse": "Powerful Rosie", "chance_pct": 14.0, "reason": "Comment: fell last time, winless in last five, hard to fancy; OR 89 is 10 lb below field average; model 7.2%"},
+    {"horse_id": "hrs_412712069", "horse": "Galileo Springs", "chance_pct": 22.0, "reason": "Won last time with fig 111, 15 lb above field average; OR 10 lb above average; has won at this trip"},
+    {"horse_id": "hrs_40786669", "horse": "Cathryns Ruby", "chance_pct": 11.0, "reason": "Comment: solid recent form (won two back, fourth last); fig 106 is 10 lb above field average"},
+    {"horse_id": "hrs_46450201", "horse": "Maxios Prime", "chance_pct": 10.5, "reason": "First-time cheekpieces and hold-up style suits expected contested lead"},
+    {"horse_id": "hrs_56655144", "horse": "Louve D'Irlande", "chance_pct": 5.5, "reason": "Recent figures 20 lb below current mark, 53 days off and 166 lb per comment"},
+    {"horse_id": "hrs_17394784470", "horse": "Potters Queen", "chance_pct": 5.2, "reason": "Habitual leader likely to be taken on in a strong pace"},
+    {"horse_id": "hrs_29212813", "horse": "Tingarran Express", "chance_pct": 3.0, "reason": "Recent figures 13 lb below mark and likely to be taken on for the lead"},
+    {"horse_id": "hrs_23828336", "horse": "Chosen Shant", "chance_pct": 5.2, "reason": "Recent figures 8 lb above current mark (well handicapped), fig 104"},
+    {"horse_id": "hrs_36035454", "horse": "Mo Ghille Mar", "chance_pct": 4.2, "reason": "Second last time, fig 108 is 12 lb above field average, good recent placings"},
+    {"horse_id": "hrs_51186051", "horse": "Foxy Footprints", "chance_pct": 5.0, "reason": "Comment: winless in last four, hard to fancy; OR 9 lb below field average"}
+  ], "checks": [
+    {"horse_id": "hrs_57654569", "horse": "Powerful Rosie", "verdict": "SKIP", "reason": "Fell last time, winless in five, OR 10 lb below field average; model 7.2% vs market 19.8%"}
+  ]},
+  {"race_id": "rac_32307762851", "changes": [
+    {"horse_id": "hrs_58596650", "horse": "Lizzymac", "chance_pct": 7.5, "reason": "Comment: hard to fancy, winless in five with poor placings; OR 5 lb below average; model 3.8%"},
+    {"horse_id": "hrs_57942066", "horse": "Jack's Sister", "chance_pct": 8.5, "reason": "Fig 95 is 13 lb above field average, looks 5 lb well handicapped, first-time cheekpieces"},
+    {"horse_id": "hrs_45855292", "horse": "Lakota Blue", "chance_pct": 7.0, "reason": "167-day break, ninth last time, hold-up style in a slow-pace race"},
+    {"horse_id": "hrs_34774978", "horse": "Rough And Tough", "chance_pct": 3.5, "reason": "Comment: hard to fancy; recent figures 13 lb below current mark"},
+    {"horse_id": "hrs_37890776", "horse": "Diamond Dollar", "chance_pct": 9.5, "reason": "Fell and pulled up in last two, hold-up style in a slow-pace race, 52 days off"},
+    {"horse_id": "hrs_58565416", "horse": "Banphrionsa Alainn", "chance_pct": 2.4, "reason": "Best fig 65 is 17 lb below field average; figures 8 lb below mark"}
+  ], "checks": [
+    {"horse_id": "hrs_51650025", "horse": "Wild Wild Wind", "verdict": "BET", "reason": "No specific negative on the card; consistent placings (2,4) and model 15.4% close to market"}
+  ]},
+  {"race_id": "rac_32307764788", "changes": [
+    {"horse_id": "hrs_52055283", "horse": "Love Sign d'Aunou", "chance_pct": 44.0, "reason": "Returns from a 232-day break, faded last time, first run over hurdles"},
+    {"horse_id": "hrs_47345249", "horse": "Sine Qua Non", "chance_pct": 35.0, "reason": "Fig 114 when second last time and may get an uncontested lead as lone front-runner (jumping errors noted)"},
+    {"horse_id": "hrs_48853826", "horse": "Powerful Paddy", "chance_pct": 10.5, "reason": "Good recent placings (2,2) and model 23.4%, tempered by a 275-day break"}
+  ], "checks": []},
+  {"race_id": "rac_32307766725", "changes": [
+    {"horse_id": "hrs_40553555", "horse": "Jonzac", "chance_pct": 5.3, "reason": "Pulled up in last two and 3 of last 5; comment says little to recommend; model 0.7%"},
+    {"horse_id": "hrs_54494755", "horse": "Tudorista", "chance_pct": 10.0, "reason": "Won last time with fig 91, finished strongly (+7.3%), has won at this trip; model 16.3%"},
+    {"horse_id": "hrs_51341787", "horse": "Lady Cosmo", "chance_pct": 4.4, "reason": "Fig 92 looks 5 lb well handicapped, finished strongly last time, first-time tongue tie"},
+    {"horse_id": "hrs_17392714115", "horse": "Menez Are", "chance_pct": 3.6, "reason": "Recent fig 95 is 10 lb above current mark (looks well handicapped)"},
+    {"horse_id": "hrs_26767713", "horse": "Toor Moon", "chance_pct": 4.5, "reason": "Best fig 73 is 14 lb below field average; aged 9"},
+    {"horse_id": "hrs_35123536", "horse": "Bumble Bee Bet", "chance_pct": 2.3, "reason": "Returns from a 1191-day break carrying 11 lb above average"},
+    {"horse_id": "hrs_40606013", "horse": "Shanroe Nelson", "chance_pct": 4.5, "reason": "Comment: hard to fancy, pulled up last time and back from 245 days off"},
+    {"horse_id": "hrs_40646921", "horse": "Walkmethroughit", "chance_pct": 2.2, "reason": "Pulled up in 3 of last 5 and jumping mistakes in 5 of 5 runs"},
+    {"horse_id": "hrs_48853973", "horse": "The Ducks Walk", "chance_pct": 6.2, "reason": "Recent figs 91 and 90 (2nd, 3rd) above field average; has won at this trip"}
+  ], "checks": [
+    {"horse_id": "hrs_41090917", "horse": "Comanche Moon", "verdict": "BET", "reason": "Rising form (2nd, 3rd) with figs 94 twice, 7 lb above field average; jumping errors noted but no strong case against"}
+  ]},
+  {"race_id": "rac_32307768662", "changes": [
+    {"horse_id": "hrs_17393783190", "horse": "Airforce Marshal", "chance_pct": 36.0, "reason": "Fig 107 is 14 lb above field average and finished strongly last time"},
+    {"horse_id": "hrs_17393010327", "horse": "The Gloves Are Off", "chance_pct": 19.0, "reason": "Finished strongly (+6.6%) when second last time, first-time tongue tie; model 38.4%"},
+    {"horse_id": "hrs_17394961780", "horse": "Order Of The King", "chance_pct": 4.2, "reason": "Comment: hard to fancy; best fig 75 is 18 lb below field average"},
+    {"horse_id": "hrs_17390837758", "horse": "Moot Hall", "chance_pct": 3.0, "reason": "Comment: hard to fancy; best fig 83 is 10 lb below field average"}
+  ], "checks": []}
+]}

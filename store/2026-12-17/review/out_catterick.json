@@ -1,0 +1,39 @@
+{"meeting": "catterick", "races": [
+  {"race_id": "rac_32307786095", "changes": [
+    {"horse_id": "hrs_17394663482", "horse": "Lipati", "chance_pct": 15.0, "reason": "Trainer 0/7 in 14 days, top weight (12 lb above average) and four straight non-winning placings (3-444); model only 7.4%"},
+    {"horse_id": "hrs_28220220", "horse": "Copper Beach", "chance_pct": 14.0, "reason": "Ninth last time and returns from a 165-day break under 166 lb; comment raises fitness questions"},
+    {"horse_id": "hrs_27846609", "horse": "Rebel Intentions", "chance_pct": 10.5, "reason": "Winless in last five, OR 78 is 6 lb below field average, pulled up in 1 of last 5; model 6.5%"},
+    {"horse_id": "hrs_51244347", "horse": "Dartmouth Star", "chance_pct": 7.0, "reason": "Best figure 61 is 17 lb below field average and recent figures 9 lb below her mark; comment says hard to fancy"},
+    {"horse_id": "hrs_35148960", "horse": "Cave Article", "chance_pct": 6.5, "reason": "Pulled up last time, 220 days off and first run over hurdles"},
+    {"horse_id": "hrs_35176043", "horse": "Simiyann", "chance_pct": 8.5, "reason": "Third in two of last three with steady figures 76-79 around his mark of 79; model 10.7%"}
+  ], "checks": [
+    {"horse_id": "hrs_17394663482", "horse": "Lipati", "verdict": "SKIP", "reason": "Trainer 0/7 in last 14 days, carries 12 lb more than average and keeps finishing fourth; form model only 7.4%"}
+  ]},
+  {"race_id": "rac_32307788032", "changes": [], "checks": []},
+  {"race_id": "rac_32307789969", "changes": [
+    {"horse_id": "hrs_17394658267", "horse": "Hang Out", "chance_pct": 39.0, "reason": "Lone leader in the pace map with best figure 119 (16 lb above field) and finished strongly last time"}
+  ], "checks": []},
+  {"race_id": "rac_32307791906", "changes": [
+    {"horse_id": "hrs_51988888", "horse": "Golly Gosh", "chance_pct": 18.0, "reason": "Recent figures 6 lb below his mark and trainer 0/16 in last 14 days"},
+    {"horse_id": "hrs_38131359", "horse": "Brave Move", "chance_pct": 15.0, "reason": "Best figure 6 lb below field average, OR 8 lb below average and pulled up in 2 of last 5; model 7.3%"},
+    {"horse_id": "hrs_34746264", "horse": "Walk In The Valley", "chance_pct": 21.0, "reason": "Best figure 95 (7 lb above field), prominent racer suited by slow-pace forecast, first-time hood"}
+  ], "checks": [
+    {"horse_id": "hrs_37701517", "horse": "Rule Me In", "verdict": "BET", "reason": "Form 4213 with a win at the trip, trainer 3/15 in 14 days and model 37% above market; jumping mistakes noted but not enough to oppose"}
+  ]},
+  {"race_id": "rac_32307793843", "changes": [
+    {"horse_id": "hrs_17392897683", "horse": "Poets Pearl", "chance_pct": 17.0, "reason": "Best figure 71 is 13 lb below field average, recent figures 8 lb below her mark, winless in five; model 4.3%"},
+    {"horse_id": "hrs_28592487", "horse": "Lone Star", "chance_pct": 19.5, "reason": "Won last two starts with best figure 92 (8 lb above field) and a prominent racer in a slow-pace race"},
+    {"horse_id": "hrs_57654534", "horse": "Kenny's Jewel", "chance_pct": 13.0, "reason": "Best figure 95 is 11 lb above field average and has won at the trip; model 18.6%"},
+    {"horse_id": "hrs_40553849", "horse": "Riviera Walk", "chance_pct": 12.5, "reason": "Recent figures 8 lb below her mark, jumping mistakes and pulled up in 2 of last 5"},
+    {"horse_id": "hrs_50936039", "horse": "Eremenko", "chance_pct": 7.5, "reason": "Best figure 91 (7 lb above field) and has won at the trip; model 13.4%"}
+  ], "checks": [
+    {"horse_id": "hrs_17392897683", "horse": "Poets Pearl", "verdict": "SKIP", "reason": "Comment says hard to fancy; best figure 13 lb below field and figures 8 lb below her mark, form model only 4.3%"}
+  ]},
+  {"race_id": "rac_32307795780", "changes": [
+    {"horse_id": "hrs_29880011", "horse": "Prospect House", "chance_pct": 12.0, "reason": "Back-to-back fifths, recent figures 8 lb below his mark, 44 days off"}
+  ], "checks": []},
+  {"race_id": "rac_32307797717", "changes": [
+    {"horse_id": "hrs_17396720278", "horse": "Twilight Veil", "chance_pct": 15.0, "reason": "Returns from a 585-day break"},
+    {"horse_id": "hrs_17395020188", "horse": "Knowonelikesus", "chance_pct": 25.0, "reason": "Best figure 106 is 7 lb above field average from an Ascot bumper"}
+  ], "checks": []}
+]}
