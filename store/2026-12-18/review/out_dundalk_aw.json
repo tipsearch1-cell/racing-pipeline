@@ -1,0 +1,87 @@
+{"meeting": "dundalk_aw", "races": [
+  {"race_id": "rac_32308022409", "changes": [
+    {"horse_id": "hrs_17394528935", "horse": "National Debate", "chance_pct": 16.5, "reason": "Only one run (4th) and best fig 63 is below There's A Starman (65) and Marcescence (67); model 9.8%"},
+    {"horse_id": "hrs_66655358", "horse": "Marcescence", "chance_pct": 7.0, "reason": "Best recent figure in field, 67, 9 lb above field average"},
+    {"horse_id": "hrs_62168043", "horse": "Bull Shark", "chance_pct": 14.0, "reason": "Lone habitual leader, may get uncontested lead; trainer 3/6 last 14 days"},
+    {"horse_id": "hrs_17393234572", "horse": "Scrap The Lot", "chance_pct": 9.5, "reason": "Trainer 0 wins from 8 runs last 14 days"},
+    {"horse_id": "hrs_17396168531", "horse": "Swietenia", "chance_pct": 1.2, "reason": "Only figure 44, 14 lb below field average"},
+    {"horse_id": "hrs_17391408279", "horse": "Ferronniere", "chance_pct": 1.0, "reason": "Returns from 92-day break and faded last run"}
+  ], "checks": [
+    {"horse_id": "hrs_17394528935", "horse": "National Debate", "verdict": "SKIP", "reason": "One run only (4th, fig 63) and two rivals have posted higher figures"}
+  ]},
+  {"race_id": "rac_32308024346", "changes": [
+    {"horse_id": "hrs_25825562", "horse": "Zoffman", "chance_pct": 16.0, "reason": "Winless in last six; best fig 74 beaten by Delta 84, The Mediator 82, Palmezzano 78, Gallo Dell Cielo 76; model 7.5%"},
+    {"horse_id": "hrs_46697357", "horse": "Palmezzano", "chance_pct": 8.5, "reason": "Fig 78 when 2nd 9 days ago, 8 lb above current mark"},
+    {"horse_id": "hrs_43797138", "horse": "Delta", "chance_pct": 6.5, "reason": "Best recent figure in field 84, 16 lb above field average"},
+    {"horse_id": "hrs_23921618", "horse": "The Mediator", "chance_pct": 5.5, "reason": "Fig 82, recent figures 5 lb above mark"},
+    {"horse_id": "hrs_35650216", "horse": "Gallo Dell Cielo", "chance_pct": 14.0, "reason": "Won last start with fig 76, 8 lb above field average; won at trip"},
+    {"horse_id": "hrs_19207909", "horse": "Tyson Fury", "chance_pct": 4.5, "reason": "Recent figures 9 lb below mark under 142 lb"},
+    {"horse_id": "hrs_65068675", "horse": "Yogini", "chance_pct": 9.0, "reason": "Sixth last time and returns from 71-day break"},
+    {"horse_id": "hrs_41091155", "horse": "Black Gem", "chance_pct": 3.5, "reason": "Returns from 310-day break"},
+    {"horse_id": "hrs_27427876", "horse": "Eskimo Komet", "chance_pct": 2.5, "reason": "Recent figures 13 lb below mark"},
+    {"horse_id": "hrs_50875293", "horse": "Echinacea", "chance_pct": 1.5, "reason": "Recent figures 23 lb below mark, poor recent finishes"},
+    {"horse_id": "hrs_36665132", "horse": "Tribal Moon", "chance_pct": 2.8, "reason": "Declining figures 59-53-48, poor recent finishes"}
+  ], "checks": [
+    {"horse_id": "hrs_25825562", "horse": "Zoffman", "verdict": "SKIP", "reason": "Winless in six and four rivals have higher recent figures"}
+  ]},
+  {"race_id": "rac_32308289715", "changes": [
+    {"horse_id": "hrs_37890356", "horse": "I Bid You Ajou", "chance_pct": 14.5, "reason": "Trainer 0 wins from 8 runs last 14 days"},
+    {"horse_id": "hrs_55061650", "horse": "Chicago Pope", "chance_pct": 8.5, "reason": "Trainer 0/10 last 14 days and poor recent finishes"},
+    {"horse_id": "hrs_19208000", "horse": "Shoot To Kill", "chance_pct": 6.0, "reason": "Recent figures 5 lb above mark, consistent placings at track"},
+    {"horse_id": "hrs_38999975", "horse": "Little Empire", "chance_pct": 5.5, "reason": "Returns from 105-day break"},
+    {"horse_id": "hrs_53572610", "horse": "Ninth Crusade", "chance_pct": 4.2, "reason": "Returns from 108-day break"},
+    {"horse_id": "hrs_35306768", "horse": "Nikki Swango", "chance_pct": 2.5, "reason": "Returns from 266-day break"},
+    {"horse_id": "hrs_52054205", "horse": "Isambard Kingdom", "chance_pct": 1.2, "reason": "Returns from 457-day break"}
+  ], "checks": [
+    {"horse_id": "hrs_46013667", "horse": "Send Harry", "verdict": "BET", "reason": "Best recent figure 84, 4 lb above mark, two straight seconds; no specific negative"}
+  ]},
+  {"race_id": "rac_32308026283", "changes": [
+    {"horse_id": "hrs_36387393", "horse": "Goal Exceeded", "chance_pct": 13.0, "reason": "Comment flags quick 2-day return and one win in six; fig 78 below Bishopton 83, Time Bender 82, Mehman 81"},
+    {"horse_id": "hrs_54842592", "horse": "Time Bender", "chance_pct": 3.8, "reason": "Fig 82 last time, 12 lb above current mark"},
+    {"horse_id": "hrs_24287914", "horse": "Mehman", "chance_pct": 12.0, "reason": "Fig 81 when 2nd last time, 5 lb above mark"},
+    {"horse_id": "hrs_43826930", "horse": "Bishopton", "chance_pct": 13.5, "reason": "Best figure 83, 6 lb above mark"},
+    {"horse_id": "hrs_42912933", "horse": "Carrigans Grove", "chance_pct": 5.2, "reason": "Recent figures 5 lb above mark, good recent placings"},
+    {"horse_id": "hrs_57622159", "horse": "Jungle Ruler", "chance_pct": 2.0, "reason": "Recent figures 22 lb below mark, faded last run"},
+    {"horse_id": "hrs_40918633", "horse": "Alfred Tennyson", "chance_pct": 2.3, "reason": "Recent figures 8 lb below mark"},
+    {"horse_id": "hrs_32597908", "horse": "Brewing", "chance_pct": 4.5, "reason": "Poor recent finishes, best fig 64 9 lb below average"},
+    {"horse_id": "hrs_55061706", "horse": "Watch Tower", "chance_pct": 7.0, "reason": "Returns from 149-day break after 8th of 8"}
+  ], "checks": [
+    {"horse_id": "hrs_36387393", "horse": "Goal Exceeded", "verdict": "SKIP", "reason": "Quick 2-day turnaround flagged and three rivals have higher recent figures"}
+  ]},
+  {"race_id": "rac_32308028220", "changes": [
+    {"horse_id": "hrs_56218596", "horse": "Poker", "chance_pct": 10.5, "reason": "132-day break, beaten 13/13 and 8/8 last two and faded last run; model 4.2%"},
+    {"horse_id": "hrs_65869468", "horse": "My Shayla", "chance_pct": 15.0, "reason": "Best figure in field 68 when 3rd 9 days ago, good placings"},
+    {"horse_id": "hrs_54463640", "horse": "Wedding", "chance_pct": 11.5, "reason": "Finished strongly (+2.1%) when 2nd last time"},
+    {"horse_id": "hrs_17394892942", "horse": "Transatlantico", "chance_pct": 6.8, "reason": "Fig 66, 7 lb above field average"},
+    {"horse_id": "hrs_17395281981", "horse": "Ferreshana", "chance_pct": 0.8, "reason": "Best figure 39, 20 lb below field average"}
+  ], "checks": [
+    {"horse_id": "hrs_56218596", "horse": "Poker", "verdict": "SKIP", "reason": "Off 132 days after two well-beaten runs, faded last time"}
+  ]},
+  {"race_id": "rac_32308030157", "changes": [
+    {"horse_id": "hrs_37505048", "horse": "Pink Oxalis", "chance_pct": 9.5, "reason": "Best recent figure in field 86"},
+    {"horse_id": "hrs_54178432", "horse": "Venosa", "chance_pct": 5.5, "reason": "Returns from 137-day break after 6th and 7th"},
+    {"horse_id": "hrs_36823990", "horse": "Nakasero", "chance_pct": 2.6, "reason": "84 days off, faded last run, poor recent form"},
+    {"horse_id": "hrs_23119621", "horse": "Howyoulikethat", "chance_pct": 5.0, "reason": "Best figure 4 lb below average, aged 9, winless in six"},
+    {"horse_id": "hrs_51056362", "horse": "Spodo Komodo", "chance_pct": 3.3, "reason": "Figures and rating below field average, poor recent finishes"}
+  ], "checks": []},
+  {"race_id": "rac_32308032094", "changes": [
+    {"horse_id": "hrs_27027315", "horse": "Spy", "chance_pct": 13.0, "reason": "Trainer 0/10 last 14 days, 59 days off, carries 10 lb more than average"},
+    {"horse_id": "hrs_44450707", "horse": "Syosset", "chance_pct": 9.5, "reason": "Won 9 days ago with fig 57, 12 lb above field average"},
+    {"horse_id": "hrs_31188206", "horse": "Doctor Grace", "chance_pct": 4.2, "reason": "Best figure 57, 12 lb above field average, has won at trip"},
+    {"horse_id": "hrs_57654135", "horse": "Without Love", "chance_pct": 5.5, "reason": "Returns from 91-day break, poor recent finishes"},
+    {"horse_id": "hrs_41565545", "horse": "Ms Messi", "chance_pct": 2.8, "reason": "71 days off and faded last run"},
+    {"horse_id": "hrs_64073205", "horse": "Tintinabulla", "chance_pct": 1.6, "reason": "Last figure 26, 20 lb below mark, faded"},
+    {"horse_id": "hrs_15441307", "horse": "Desert Friend", "chance_pct": 1.5, "reason": "Recent figures 12 lb below mark, aged 10"},
+    {"horse_id": "hrs_63069671", "horse": "Sir Trancealot", "chance_pct": 1.5, "reason": "Recent figures 8 lb below mark, poor finishes"}
+  ], "checks": [
+    {"horse_id": "hrs_27027315", "horse": "Spy", "verdict": "SKIP", "reason": "Cold stable (0/10), 59-day absence and top-weight burden"}
+  ]},
+  {"race_id": "rac_32308034031", "changes": [
+    {"horse_id": "hrs_30300004", "horse": "Unterberg", "chance_pct": 7.0, "reason": "Hold-up horse in a race expected to be steadily run"},
+    {"horse_id": "hrs_36137262", "horse": "Thyer", "chance_pct": 7.5, "reason": "Won last start with fig 88, 6 lb above field average (61-day break tempers)"},
+    {"horse_id": "hrs_43951047", "horse": "Flying Fortress", "chance_pct": 8.5, "reason": "Yard 1/45 last 14 days; best figure 4 lb below average"},
+    {"horse_id": "hrs_38632832", "horse": "Ohailbhic", "chance_pct": 8.5, "reason": "Best figure 73, 9 lb below field average"}
+  ], "checks": [
+    {"horse_id": "hrs_46295816", "horse": "Serenity Blue", "verdict": "BET", "reason": "Won last time, best figure 89 and highest rated; prominent in slowly run race"}
+  ]}
+]}

@@ -1,0 +1,74 @@
+{"meeting": "newcastle_aw", "races": [
+  {"race_id": "rac_32307910063", "changes": [
+    {"horse_id": "hrs_55978580", "horse": "Saahir", "chance_pct": 17.5, "reason": "Comment: 136lb from stall ten makes him hard to fancy; model 11.8% well below market"},
+    {"horse_id": "hrs_47065046", "horse": "Rory's Gold", "chance_pct": 21.0, "reason": "DATA pace: lone leader, may get an uncontested lead; solid recent form"},
+    {"horse_id": "hrs_31451378", "horse": "Light Speed", "chance_pct": 9.0, "reason": "Trainer 0/11 in 14 days, faded last run, no finish better than fourth recently; model 5.6%"},
+    {"horse_id": "hrs_66160934", "horse": "Gallant Pioneer", "chance_pct": 11.0, "reason": "Recent fig 68 is 8lb above mark and field average (well handicapped)"},
+    {"horse_id": "hrs_54644730", "horse": "Darkwing", "chance_pct": 4.3, "reason": "Recent figures 9lb below mark, draw 13, four straight fifths"},
+    {"horse_id": "hrs_17391997574", "horse": "Casement Park", "chance_pct": 2.8, "reason": "Best fig 49, 11lb below field average; figures 9lb below mark; model 1.3%"},
+    {"horse_id": "hrs_35881223", "horse": "Naturalia", "chance_pct": 4.2, "reason": "Recent figures 9lb above mark (well handicapped), best fig 64 above field; model 7.3%"}
+  ], "checks": [
+    {"horse_id": "hrs_55978580", "horse": "Saahir", "verdict": "SKIP", "reason": "Comment flags 136lb from stall ten as a negative and model rates him at about half the market chance"}
+  ]},
+  {"race_id": "rac_32307921685", "changes": [
+    {"horse_id": "hrs_62583087", "horse": "Keogie", "chance_pct": 27.0, "reason": "DATA pace: lone leader with an easy lead likely; model 29.5%, fig 70 last time"},
+    {"horse_id": "hrs_55030073", "horse": "Aqua Bear", "chance_pct": 18.0, "reason": "Poor recent finishing positions, figures 8lb below mark; model 6.4% (first-time cheekpieces the only plus)"},
+    {"horse_id": "hrs_58196719", "horse": "Arishka's Dream", "chance_pct": 22.0, "reason": "Runner-up last two, trainer 6/29 in 14 days, best fig 72 above field"},
+    {"horse_id": "hrs_51866318", "horse": "Kilfrush Desert", "chance_pct": 6.2, "reason": "78-day absence after fifth and two eighths; rated 6lb below field"}
+  ], "checks": [
+    {"horse_id": "hrs_62583087", "horse": "Keogie", "verdict": "BET", "reason": "Lone leader in a small field with model support; winless run is the only knock"}
+  ]},
+  {"race_id": "rac_32307913937", "changes": [
+    {"horse_id": "hrs_17394079402", "horse": "Kings Medal", "chance_pct": 29.0, "reason": "Best fig 61 is 10lb below field, figures 11lb below mark; lightly raced; model 18%"},
+    {"horse_id": "hrs_17389956423", "horse": "Eagle Storm", "chance_pct": 18.5, "reason": "Three wins in last four, trainer 5/25 in 14 days, won at trip"},
+    {"horse_id": "hrs_65101897", "horse": "Kaito", "chance_pct": 17.5, "reason": "Back-to-back wins then second, best fig 75 above field; model 31.6%"},
+    {"horse_id": "hrs_7000000392", "horse": "Longshanks Luke", "chance_pct": 6.5, "reason": "Seventh last time and a hold-up horse in a likely steady pace"}
+  ], "checks": []},
+  {"race_id": "rac_32307915874", "changes": [
+    {"horse_id": "hrs_17395553161", "horse": "My Amanah", "chance_pct": 36.0, "reason": "Debut winner with fig 56, 11lb above field, finished strongly"},
+    {"horse_id": "hrs_17395547946", "horse": "Edith The Fair", "chance_pct": 20.0, "reason": "Trainer 0/15 in 14 days; hold-up type in a likely steady pace"},
+    {"horse_id": "hrs_17390347548", "horse": "Estella Havisham", "chance_pct": 9.0, "reason": "Returns from 133-day break; hold-up type in a steady pace"}
+  ], "checks": []},
+  {"race_id": "rac_32307912000", "changes": [
+    {"horse_id": "hrs_35446243", "horse": "Mythical Phoenix", "chance_pct": 19.5, "reason": "Won last time, finished strongly, trainer 2/10; model 23.8%"},
+    {"horse_id": "hrs_54494279", "horse": "Generous Rascal", "chance_pct": 19.0, "reason": "Trainer 0/15 in 14 days; hold-up type in a steady pace"},
+    {"horse_id": "hrs_30980789", "horse": "Harry's Halo", "chance_pct": 11.5, "reason": "Trainer 0/11 in 14 days, fifth last time"},
+    {"horse_id": "hrs_37807098", "horse": "Lumenbourg", "chance_pct": 9.5, "reason": "Comment: hard to fancy from stall one; best fig 63, 8lb below field"},
+    {"horse_id": "hrs_41597045", "horse": "Big Cyril", "chance_pct": 8.0, "reason": "Nothing better than sixth in last five, best fig 5lb below field; model 5.7%"},
+    {"horse_id": "hrs_412694709", "horse": "Native Honey", "chance_pct": 5.0, "reason": "First-time cheekpieces, won two starts back; model 9.1%"}
+  ], "checks": [
+    {"horse_id": "hrs_43508451", "horse": "Prosperitas", "verdict": "BET", "reason": "Best fig 81, 10lb above field and 6lb above mark, trainer 2/7; pace concern is minor"}
+  ]},
+  {"race_id": "rac_32307917811", "changes": [
+    {"horse_id": "hrs_55882449", "horse": "Moving Shadow", "chance_pct": 14.0, "reason": "Figures 8lb below mark, ninth last time; model 9.1%"},
+    {"horse_id": "hrs_40433974", "horse": "Anthropologist", "chance_pct": 12.5, "reason": "Best fig 91, 14lb above field, finished strongly last time; model 22.9%"},
+    {"horse_id": "hrs_31395399", "horse": "Midnight Lion", "chance_pct": 3.2, "reason": "Figures 26lb below mark, unplaced last two, trainer 0/8"},
+    {"horse_id": "hrs_30941141", "horse": "Walsingham", "chance_pct": 2.0, "reason": "Figures 23lb below mark, faded last run, 60 days off"},
+    {"horse_id": "hrs_24948525", "horse": "Tolstoy", "chance_pct": 5.2, "reason": "Figures 9lb above mark (well handicapped), placed three of previous four"}
+  ], "checks": []},
+  {"race_id": "rac_32307919748", "changes": [
+    {"horse_id": "hrs_42326529", "horse": "Kinross Claret", "chance_pct": 16.0, "reason": "Comment: patchy record makes him hard to trust; hold-up type in steady pace; model 10.3%"},
+    {"horse_id": "hrs_40225906", "horse": "Just Typical", "chance_pct": 10.0, "reason": "56 days off, figures 8lb below mark, hold-up type in steady pace"},
+    {"horse_id": "hrs_25637815", "horse": "The Cookstown Cafu", "chance_pct": 4.5, "reason": "Figures 17lb below mark, poor recent positions"},
+    {"horse_id": "hrs_40919424", "horse": "Far Ahead", "chance_pct": 5.5, "reason": "Poor recent positions, best fig 6lb below field; model 4.0%"}
+  ], "checks": [
+    {"horse_id": "hrs_30567817", "horse": "Barleybrown", "verdict": "BET", "reason": "Won last time, best fig 15lb above field and 9lb above mark, finished strongly"}
+  ]},
+  {"race_id": "rac_32308283904", "changes": [
+    {"horse_id": "hrs_29917818", "horse": "Concert Boy", "chance_pct": 16.0, "reason": "Comment: unplaced last time carrying 131lb; model 9.9%"},
+    {"horse_id": "hrs_24651375", "horse": "Pallas Lord", "chance_pct": 16.0, "reason": "Lone leader with uncontested lead likely, first-time tongue-tie/cheekpieces, well handicapped"},
+    {"horse_id": "hrs_55916231", "horse": "Dawn Flame", "chance_pct": 12.0, "reason": "Returns from 101-day break"},
+    {"horse_id": "hrs_30614059", "horse": "Berkshire Phantom", "chance_pct": 8.0, "reason": "Returns from 249-day break"},
+    {"horse_id": "hrs_51766743", "horse": "Folkene", "chance_pct": 3.0, "reason": "Figures 10lb below mark, faded last run, three eighths in four"}
+  ], "checks": [
+    {"horse_id": "hrs_29917818", "verdict": "SKIP", "horse": "Concert Boy", "reason": "Comment flags unplaced last run under 131lb and model rates him near half the market"}
+  ]},
+  {"race_id": "rac_32307923622", "changes": [
+    {"horse_id": "hrs_37659006", "horse": "Sports Coach", "chance_pct": 14.0, "reason": "Winless in six, best fig 5lb below field, draw 13; model 6.7%"},
+    {"horse_id": "hrs_29227226", "horse": "Paddy's Day", "chance_pct": 10.5, "reason": "Best fig 83, 7lb above field, well handicapped"},
+    {"horse_id": "hrs_19797358", "horse": "Juan Les Pins", "chance_pct": 9.0, "reason": "Best fig 85, 9lb above field, trainer 6/29 in 14 days"},
+    {"horse_id": "hrs_22372525", "horse": "Tees Spirit", "chance_pct": 7.5, "reason": "Won last time with fig 78, likely leader; model 12.4%"}
+  ], "checks": [
+    {"horse_id": "hrs_37659006", "horse": "Sports Coach", "verdict": "SKIP", "reason": "Winless in six, best fig below field average, wide draw 13 and model at 6.7%"}
+  ]}
+]}

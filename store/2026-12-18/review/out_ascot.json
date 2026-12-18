@@ -1,0 +1,40 @@
+{"meeting": "ascot", "races": [
+  {"race_id": "rac_32307973984", "changes": [
+    {"horse_id": "hrs_49821576", "horse": "Zarakerjack", "chance_pct": 17.0, "reason": "Recent figures 103 are 8 lb below current mark and field average; pulled up in 1 of last 4; model only 6.0%"},
+    {"horse_id": "hrs_47192117", "horse": "Burano Murano", "chance_pct": 13.5, "reason": "Recent figures 5 lb above current mark (well handicapped), good recent form, 7 lb less than average"},
+    {"horse_id": "hrs_51618854", "horse": "Idaho Fire", "chance_pct": 8.0, "reason": "First-time cheekpieces, has won at this trip or further, stable 7/36 last 14 days"},
+    {"horse_id": "hrs_38339770", "horse": "Grenadier Jed", "chance_pct": 9.0, "reason": "Returns from a 300-day break with 164 lb"},
+    {"horse_id": "hrs_32290839", "horse": "St Faz", "chance_pct": 4.5, "reason": "Jumping mistakes in 3 of last 3 runs and pulled up two starts back"},
+    {"horse_id": "hrs_32554151", "horse": "Gooloogong", "chance_pct": 4.8, "reason": "69-day absence, two unplaced runs and top weight of 164 lb"}
+  ], "checks": [
+    {"horse_id": "hrs_49821576", "horse": "Zarakerjack", "verdict": "SKIP", "reason": "Figures 8 lb below mark and field average, plus a recent pull-up, undermine the favourite"}
+  ]},
+  {"race_id": "rac_32307975921", "changes": [
+    {"horse_id": "hrs_40859462", "horse": "Not So Woolly", "chance_pct": 11.0, "reason": "Hold-up style against a slow, tactical pace projection"}
+  ], "checks": []},
+  {"race_id": "rac_32307977858", "changes": [
+    {"horse_id": "hrs_48258917", "horse": "Fountains Blenhein", "chance_pct": 32.5, "reason": "Lone habitual front-runner, may get an uncontested lead"},
+    {"horse_id": "hrs_41171844", "horse": "The Gray Ghost", "chance_pct": 22.0, "reason": "Jumping mistakes in 3 of last 5 runs"},
+    {"horse_id": "hrs_46295844", "horse": "Cinquenta", "chance_pct": 30.0, "reason": "Recent figures 8 lb below current mark, 163 lb, unseated in 1 of last 5"}
+  ], "checks": []},
+  {"race_id": "rac_32307979795", "changes": [
+    {"horse_id": "hrs_32075428", "horse": "Excello", "chance_pct": 7.0, "reason": "Poor recent form (0F90-P) and 190-day break with 163 lb"},
+    {"horse_id": "hrs_40899782", "horse": "Calimystic", "chance_pct": 9.5, "reason": "217-day absence leaves fitness the question"},
+    {"horse_id": "hrs_46450180", "horse": "Le Tiep's Sacre", "chance_pct": 10.5, "reason": "Returns from a 279-day break, only one run in data"}
+  ], "checks": [
+    {"horse_id": "hrs_50906142", "horse": "Dig Deep", "verdict": "BET", "reason": "Won last two, best recent figure 124 (5 lb above field), strong finisher, trainer 4/17; negatives (weight, mistakes) outweighed"}
+  ]},
+  {"race_id": "rac_32307981732", "changes": [
+    {"horse_id": "hrs_37889761", "horse": "The Hardest Geezer", "chance_pct": 14.0, "reason": "Slipped up last time, fell/unseated in 2 of last 4, carries 9 lb more than average; model 8.2%"},
+    {"horse_id": "hrs_54304502", "horse": "Governors Rock", "chance_pct": 13.5, "reason": "Likely to be taken on for the lead in a strong pace; figures 7 lb below mark"},
+    {"horse_id": "hrs_39392031", "horse": "Lord Chamberlain", "chance_pct": 12.5, "reason": "Hold-up style suited by contested lead, finished strongly last time"},
+    {"horse_id": "hrs_47685022", "horse": "Kapitein Kool", "chance_pct": 11.5, "reason": "Best recent figure 118, 10 lb above field average; course favours midfield runners"},
+    {"horse_id": "hrs_32882276", "horse": "Jaminska", "chance_pct": 5.5, "reason": "Trainer 0/11 last 14 days and likely to be taken on for the lead"}
+  ], "checks": [
+    {"horse_id": "hrs_37889761", "horse": "The Hardest Geezer", "verdict": "SKIP", "reason": "Fell or unseated in 2 of last 4 runs, including slipping up last time, with 9 lb more than average"}
+  ]},
+  {"race_id": "rac_32307983669", "changes": [
+    {"horse_id": "hrs_17394940920", "horse": "Don't Panic", "chance_pct": 20.0, "reason": "Last-run finishing speed +16.3% vs that field on winning debut"},
+    {"horse_id": "hrs_17395021231", "horse": "Orderly Watch", "chance_pct": 6.5, "reason": "Returns from 228 days off and may need the run"}
+  ], "checks": []}
+]}

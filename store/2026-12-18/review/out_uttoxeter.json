@@ -1,0 +1,48 @@
+{"meeting": "uttoxeter", "races": [
+  {"race_id": "rac_32307941055", "changes": [
+    {"horse_id": "hrs_51897545", "horse": "Rainbow Tara", "chance_pct": 28.0, "reason": "Lone habitual leader, may get uncontested lead; best recent figure 112, 9 lb above field average"},
+    {"horse_id": "hrs_17395103628", "horse": "Espiritu Park", "chance_pct": 3.2, "reason": "Best recent figure 94, 9 lb below field average; only one run in data"}
+  ], "checks": []},
+  {"race_id": "rac_32307942992", "changes": [
+    {"horse_id": "hrs_57653547", "horse": "Sea The Day", "chance_pct": 42.0, "reason": "Hold-up runner in a race expected to be steadily run, hard to come from off the pace; only one run in data"},
+    {"horse_id": "hrs_17395399840", "horse": "Keeptheflagflying", "chance_pct": 7.5, "reason": "Figure 111, 7 lb above field average; trainer 4/17 (24%) last 14 days"},
+    {"horse_id": "hrs_17395794094", "horse": "Dream On Max", "chance_pct": 2.2, "reason": "Best recent figure 93, 11 lb below field average"}
+  ], "checks": []},
+  {"race_id": "rac_32308285841", "changes": [
+    {"horse_id": "hrs_38231319", "horse": "Molto Bene", "chance_pct": 2.5, "reason": "Comment: 41-day break plus 154 lb makes her hard to fancy; OR 7 lb below field average, first run over hurdles"},
+    {"horse_id": "hrs_37631853", "horse": "Park Princess", "chance_pct": 10.5, "reason": "Comment flags 156 lb off 135 after 41 days off as main risk"},
+    {"horse_id": "hrs_35417116", "horse": "Lavida Adiva", "chance_pct": 10.0, "reason": "Best recent figure 142, 10 lb above field average"}
+  ], "checks": []},
+  {"race_id": "rac_32307944929", "changes": [
+    {"horse_id": "hrs_60492404", "horse": "I Heard A Rumour", "chance_pct": 23.0, "reason": "Best recent figure 97, 6 lb below field average; jumping mistakes noted in 2 of last 5 runs"},
+    {"horse_id": "hrs_62170871", "horse": "Dylans Moon", "chance_pct": 6.0, "reason": "Recent figures 20 lb below current mark, carries 8 lb more than average; fell in 1 of last 3"},
+    {"horse_id": "hrs_38580605", "horse": "Staff Sergeant Len", "chance_pct": 6.5, "reason": "Returns from 273-day break; comment says hard to fancy, pulled up 1 of last 2"},
+    {"horse_id": "hrs_62779458", "horse": "Longmoor", "chance_pct": 8.5, "reason": "Won last time; figure 108, 6 lb above field average, finished strongly"}
+  ], "checks": [
+    {"horse_id": "hrs_60492404", "horse": "I Heard A Rumour", "verdict": "SKIP", "reason": "Figures 6 lb below field average and jumping mistakes in 2 of last 5 runs give specific doubt"}
+  ]},
+  {"race_id": "rac_32307946866", "changes": [
+    {"horse_id": "hrs_49974407", "horse": "Best Trump", "chance_pct": 14.0, "reason": "Comment: winless in four, eighth last time, hard to fancy off 158 lb; figures declining 92 to 83"},
+    {"horse_id": "hrs_17393567289", "horse": "Skibidirizz", "chance_pct": 11.0, "reason": "Poor recent finishing positions (6/6, 6/11, 7/12); comment says 160 lb hefty off 95"},
+    {"horse_id": "hrs_412694086", "horse": "Taymount", "chance_pct": 6.0, "reason": "Returns from 422-day break; comment says fitness the big risk"},
+    {"horse_id": "hrs_49578137", "horse": "Rumi Rock", "chance_pct": 5.5, "reason": "Pulled up last time; recent figures 8 lb below current mark"}
+  ], "checks": [
+    {"horse_id": "hrs_49974407", "horse": "Best Trump", "verdict": "SKIP", "reason": "Card comment calls him hard to fancy; eighth last time with a falling figure of 83"}
+  ]},
+  {"race_id": "rac_32307948803", "changes": [
+    {"horse_id": "hrs_50187830", "horse": "Eaststone Buck's", "chance_pct": 14.5, "reason": "First run over fences; best figure 75, 10 lb below field average"},
+    {"horse_id": "hrs_53052363", "horse": "Ker d'Oudairies", "chance_pct": 5.5, "reason": "Pulled up in 2 of last 4; comment says hard to fancy; hold-up style in steady-pace race"},
+    {"horse_id": "hrs_37889656", "horse": "Honey Jack", "chance_pct": 6.8, "reason": "Recent figures 6 lb below current mark"}
+  ], "checks": [
+    {"horse_id": "hrs_50187830", "horse": "Eaststone Buck's", "verdict": "SKIP", "reason": "Chasing debut with figures 10 lb below field average"}
+  ]},
+  {"race_id": "rac_32307950740", "changes": [
+    {"horse_id": "hrs_17394618633", "horse": "Kimai", "chance_pct": 35.0, "reason": "Recent figures 12 lb above mark (well handicapped); best figure 14 lb above field; prominent in steady-pace race"},
+    {"horse_id": "hrs_45759504", "horse": "Whatsgoingonmarvin", "chance_pct": 3.6, "reason": "Eighth last time and faded (-11.1% finishing speed)"}
+  ], "checks": []},
+  {"race_id": "rac_32307952677", "changes": [
+    {"horse_id": "hrs_37520952", "horse": "Kap Boy", "chance_pct": 14.0, "reason": "Returns from 245-day break, first run over fences, faded last time"},
+    {"horse_id": "hrs_34665197", "horse": "De Kingpin", "chance_pct": 11.0, "reason": "Lone leader may get uncontested lead; trainer 4/17 (24%) last 14 days; won at trip"},
+    {"horse_id": "hrs_22906905", "horse": "Genois", "chance_pct": 1.2, "reason": "Pulled up in 3 of last 5, fell/unseated once; comment says has to prove he can finish"}
+  ], "checks": []}
+]}

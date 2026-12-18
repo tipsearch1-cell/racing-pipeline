@@ -1,0 +1,10 @@
+day,off_uk,course,race_id,horse,horse_id,best_price,median,bookmaker,price,also_ok_at,bet_id,bet_type,n_lines,stake_per_line,total_stake
+2026-12-18,1:58,Southwell (AW),rac_32307927496,Brave Leader,hrs_57255660,3.5,3.5,William Hill,3.5,Betfred 3.5,2026-12-18-William Hill-1,Lucky 15,15,0.5,7.5
+2026-12-18,3:08,Southwell (AW),rac_32307929433,Double Time,hrs_29906261,4.5,4.33,William Hill,4.5,Betfred 4.5,2026-12-18-William Hill-1,Lucky 15,15,0.5,7.5
+2026-12-18,3:55,Newcastle (AW),rac_32307921685,Keogie,hrs_62583087,3.5,3.5,William Hill,3.5,,2026-12-18-William Hill-1,Lucky 15,15,0.5,7.5
+2026-12-18,4:40,Southwell (AW),rac_32307935244,Mini Mac,hrs_45193456,3.0,3.0,William Hill,3.0,Betfred 3,2026-12-18-William Hill-1,Lucky 15,15,0.5,7.5
+2026-12-18,5:20,Dundalk (AW),rac_32308289715,Send Harry,hrs_46013667,3.0,3.0,William Hill,3.0,Betfred 3,2026-12-18-William Hill-2,Lucky 15,15,0.5,7.5
+2026-12-18,5:30,Newcastle (AW),rac_32307912000,Prosperitas,hrs_43508451,3.75,3.75,William Hill,3.75,Betfred 3.75,2026-12-18-William Hill-2,Lucky 15,15,0.5,7.5
+2026-12-18,5:40,Southwell (AW),rac_32307939118,Insuspense,hrs_45950660,4.5,4.5,William Hill,4.5,Betfred 4.5,2026-12-18-William Hill-2,Lucky 15,15,0.5,7.5
+2026-12-18,6:30,Newcastle (AW),rac_32307919748,Barleybrown,hrs_30567817,3.75,3.5,William Hill,3.75,Betfred 3.75,2026-12-18-William Hill-2,Lucky 15,15,0.5,7.5
+2026-12-18,8:00,Dundalk (AW),rac_32308034031,Serenity Blue,hrs_46295816,4.0,3.75,William Hill,4.0,Betfred 4,2026-12-18-William Hill-single,Single only (no partner leg),1,0.5,0.5
