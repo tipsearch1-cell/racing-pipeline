@@ -1,0 +1,65 @@
+{"meeting": "newcastle_aw", "races": [
+  {"race_id": "rac_32308068897", "changes": [
+    {"horse_id": "hrs_55764443", "horse": "Maneuver", "chance_pct": 16.0, "reason": "Recent figures 11 lb below her mark and best figure 8 lb below field average; comment flags 137 lb and an unseat."},
+    {"horse_id": "hrs_50435133", "horse": "Suddenly I See", "chance_pct": 21.0, "reason": "Prominent racer in a slow/tactical pace, finished strongly last time (+2.2%), trainer 4/18 in 14 days."},
+    {"horse_id": "hrs_35123662", "horse": "Golspie", "chance_pct": 18.5, "reason": "Consistent recent form (2-1-4) with improving figure of 72 last time; trainer 3/12 in 14 days."},
+    {"horse_id": "hrs_56778358", "horse": "Eddaari", "chance_pct": 10.5, "reason": "Poor recent finishing positions: 8th, 6th, 6th in last three."},
+    {"horse_id": "hrs_22033340", "horse": "Dhahabi", "chance_pct": 13.0, "reason": "Best recent figure 84, 10 lb above field average, and recent figures 5 lb above his mark."},
+    {"horse_id": "hrs_52709783", "horse": "Phantom Shadow", "chance_pct": 1.8, "reason": "Pulled up last time and trainer 0 wins from 10 runs in 14 days."}
+  ], "checks": [
+    {"horse_id": "hrs_55764443", "horse": "Maneuver", "verdict": "SKIP", "reason": "Recent figures 11 lb below her current mark and best figure 8 lb below field average; looks high in the weights."}
+  ]},
+  {"race_id": "rac_32308070834", "changes": [
+    {"horse_id": "hrs_65224838", "horse": "Asander", "chance_pct": 9.5, "reason": "Returns from a 147-day break and is a hold-up horse facing a steady pace."}
+  ], "checks": []},
+  {"race_id": "rac_32308072771", "changes": [
+    {"horse_id": "hrs_17389882370", "horse": "True Heart", "chance_pct": 30.0, "reason": "Best figure 78, 26 lb above field average, and a front-runner where front-runners win 1.3x their share at 6f here."}
+  ], "checks": [
+    {"horse_id": "hrs_60820137", "horse": "Snorlax", "verdict": "BET", "reason": "Debutant with no negative on the card; trainer 2/9 in the last 14 days."}
+  ]},
+  {"race_id": "rac_32308074708", "changes": [
+    {"horse_id": "hrs_64487948", "horse": "Valdoro", "chance_pct": 23.0, "reason": "Lone habitual front-runner likely to get an uncontested lead; front-runners win 1.3x their share at 6f here."},
+    {"horse_id": "hrs_64847062", "horse": "Divine Whisper", "chance_pct": 16.0, "reason": "Best recent figure 84, 10 lb above field average, with recent figures 84 and 81; model 21.2%."},
+    {"horse_id": "hrs_63650314", "horse": "Lady Blanche", "chance_pct": 14.5, "reason": "Trainer 5/11 (45%) in the last 14 days."},
+    {"horse_id": "hrs_17390700082", "horse": "Knightbolt", "chance_pct": 3.5, "reason": "Recent figures 16 lb below his mark and best figure 20 lb below field average."}
+  ], "checks": []},
+  {"race_id": "rac_32308076645", "changes": [
+    {"horse_id": "hrs_43287741", "horse": "Dragonflame", "chance_pct": 23.5, "reason": "Won his last two at Newcastle over this trip with figures 60 and 64, 6 lb above his mark."},
+    {"horse_id": "hrs_30330090", "horse": "Mount King", "chance_pct": 5.5, "reason": "Hold-up horse in a race expected to be steadily run."},
+    {"horse_id": "hrs_37027032", "horse": "Made All", "chance_pct": 4.8, "reason": "Hold-up horse in a steady pace, best figure 5 lb below field average."}
+  ], "checks": []},
+  {"race_id": "rac_32308078582", "changes": [
+    {"horse_id": "hrs_64072988", "horse": "Little Roy", "chance_pct": 18.0, "reason": "Best recent figure 41, 7 lb below field average, OR 8 lb below field average; model only 8.1%."},
+    {"horse_id": "hrs_58469243", "horse": "Liquid Cooled", "chance_pct": 19.0, "reason": "Held-up style with a steady gallop expected makes it hard to close."},
+    {"horse_id": "hrs_55978566", "horse": "Chapman's Peak", "chance_pct": 17.0, "reason": "Last-time-out winner 10 days ago, trainer 3/6 in 14 days, best figure 12 lb above field average."},
+    {"horse_id": "hrs_61242069", "horse": "Henry Halflight", "chance_pct": 11.5, "reason": "Best recent figure 64, 16 lb above field average, and recent figures 4 lb above his mark."},
+    {"horse_id": "hrs_54965519", "horse": "Danrana", "chance_pct": 5.8, "reason": "First-time tongue tie and recent figures 6 lb above her mark."}
+  ], "checks": [
+    {"horse_id": "hrs_64072988", "horse": "Little Roy", "verdict": "SKIP", "reason": "Form figures 7 lb below field average and rated 8 lb below field average; only a first-time hood in his favour."}
+  ]},
+  {"race_id": "rac_32308080519", "changes": [
+    {"horse_id": "hrs_36454159", "horse": "Habrdi", "chance_pct": 13.0, "reason": "Trainer 0 wins from 14 runs in the last 14 days."},
+    {"horse_id": "hrs_19681459", "horse": "Raatea", "chance_pct": 10.5, "reason": "Poor recent finishing positions with figures 57 and 61 below his mark of 65; aged 9."},
+    {"horse_id": "hrs_23566452", "horse": "Brazen Idol", "chance_pct": 14.5, "reason": "Best recent figure 68, 10 lb above field average, second last time; model 20.3%."},
+    {"horse_id": "hrs_27166524", "horse": "Lord Abama", "chance_pct": 10.0, "reason": "Lone habitual front-runner likely to get an easy lead; front-runners win 1.3x their share at 6f here."},
+    {"horse_id": "hrs_33177837", "horse": "Too Much", "chance_pct": 9.0, "reason": "Figure 68 last time, recent figures 6 lb above her mark."},
+    {"horse_id": "hrs_29227212", "horse": "Operation Gimcrack", "chance_pct": 5.0, "reason": "Recent figures 9 lb below his mark and well beaten (8th) last time."}
+  ], "checks": [
+    {"horse_id": "hrs_36454159", "horse": "Habrdi", "verdict": "SKIP", "reason": "Trainer 0 wins from 14 runs in the last 14 days."}
+  ]},
+  {"race_id": "rac_32308363321", "changes": [
+    {"horse_id": "hrs_37807098", "horse": "Lumenbourg", "chance_pct": 17.0, "reason": "Back after just 1 day off a 4th (fig 58), and lead likely contested by Water of Leith."},
+    {"horse_id": "hrs_54712217", "horse": "Woolridge", "chance_pct": 16.0, "reason": "Last-time-out winner (fig 64) and trainer 5/21 in the last 14 days."},
+    {"horse_id": "hrs_29761508", "horse": "The Green Man", "chance_pct": 12.0, "reason": "Trainer 0 wins from 12 runs in the last 14 days; 7th last time."},
+    {"horse_id": "hrs_21648984", "horse": "Blazing Son", "chance_pct": 13.5, "reason": "Best recent figure 66, 9 lb above field average; model 20.5%."},
+    {"horse_id": "hrs_42615867", "horse": "Ay Gee Ell", "chance_pct": 5.0, "reason": "Poor recent finishing positions and returns from a 140-day break."}
+  ], "checks": [
+    {"horse_id": "hrs_37807098", "horse": "Lumenbourg", "verdict": "SKIP", "reason": "Quick turnaround after 1 day, faces a contested lead, and is winless in his last six."}
+  ]},
+  {"race_id": "rac_32308082456", "changes": [
+    {"horse_id": "hrs_42451892", "horse": "Until Dawn", "chance_pct": 10.0, "reason": "Lone habitual leader with a likely uncontested lead, first-time cheekpieces, figures 4 lb above her mark."},
+    {"horse_id": "hrs_35730023", "horse": "Knicks", "chance_pct": 8.5, "reason": "Best recent figure 65, 13 lb above field average, and recent figures 10 lb above his mark."},
+    {"horse_id": "hrs_35624883", "horse": "Ganesha", "chance_pct": 6.5, "reason": "Winless in last six and never closer than fifth; model only 4.2%."},
+    {"horse_id": "hrs_34473257", "horse": "Pinpoint", "chance_pct": 2.0, "reason": "Returns after 53 days and recent figures 8 lb below his mark."}
+  ], "checks": []}
+]}

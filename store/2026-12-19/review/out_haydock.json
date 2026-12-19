@@ -1,0 +1,53 @@
+{"meeting": "haydock", "races": [
+  {"race_id": "rac_32308041779", "changes": [
+    {"horse_id": "hrs_47773922", "horse": "El Gavilan", "chance_pct": 12.5, "reason": "Recent figures 104/110/100, winless in last four (5th, 5th, 6th) and 158lb off 108 a stiff burden."},
+    {"horse_id": "hrs_17394719804", "horse": "St Michael's Well", "chance_pct": 14.5, "reason": "Only habitual front-runner and may get an uncontested lead; wind surgery and second last time (fig 110)."},
+    {"horse_id": "hrs_28903588", "horse": "Bertie's Ballet", "chance_pct": 11.0, "reason": "Eighth of nine last time and faded (-5.1% finishing speed)."},
+    {"horse_id": "hrs_53052398", "horse": "Kaskad Noe", "chance_pct": 10.0, "reason": "Returns from a 413-day break carrying 164lb."},
+    {"horse_id": "hrs_38338895", "horse": "Mandarb", "chance_pct": 6.5, "reason": "Best recent figure 96, 14lb below field average and 13lb below mark; jumping mistakes in both last two runs."}
+  ], "checks": [
+    {"horse_id": "hrs_34542627", "horse": "Double Oban", "verdict": "BET", "reason": "Best recent figure 121 is 12lb above field average and OR highest; eighth last time came in an 18-runner Cheltenham race (fig 116)."}
+  ]},
+  {"race_id": "rac_32308043716", "changes": [
+    {"horse_id": "hrs_48289759", "horse": "Ubatuba", "chance_pct": 34.0, "reason": "Unseated on his only chase start last time, so jumping fences is unproven."},
+    {"horse_id": "hrs_47837139", "horse": "Gee Force Flyer", "chance_pct": 12.5, "reason": "Already has chase experience (4th, fig 117), has won at the trip, good recent positions and trainer 6/39."},
+    {"horse_id": "hrs_47250952", "horse": "Just Golden", "chance_pct": 8.5, "reason": "Second over fences two back with fig 122, best chase figure in the field; trainer 18/87 in 14 days."},
+    {"horse_id": "hrs_40095853", "horse": "Gentleman Toboot", "chance_pct": 9.5, "reason": "Ninth of 17 and faded (-4.7%) last time; first run over fences."},
+    {"horse_id": "hrs_34975549", "horse": "Authodidacte", "chance_pct": 9.0, "reason": "Returns from a 252-day absence; comment flags fitness as main question."}
+  ], "checks": []},
+  {"race_id": "rac_32308045653", "changes": [
+    {"horse_id": "hrs_49850451", "horse": "Japetus", "chance_pct": 22.0, "reason": "336-day absence with 162lb; comment calls it a stiff ask on his return."},
+    {"horse_id": "hrs_48499283", "horse": "Our Boy Stan", "chance_pct": 14.0, "reason": "Best recent figure 110 is 9lb below field average and 8lb below his mark."},
+    {"horse_id": "hrs_31518466", "horse": "Manuelito", "chance_pct": 18.5, "reason": "Best recent figure 134, 15lb above field average and 4lb above mark; second last time and trainer 4/13."},
+    {"horse_id": "hrs_27343379", "horse": "Virtual Rock", "chance_pct": 16.0, "reason": "Won last hurdle start (fig 128, 9lb above field average) and a prominent racer suited by the expected steady pace."},
+    {"horse_id": "hrs_53081168", "horse": "The Cistercian", "chance_pct": 9.0, "reason": "Figures 8lb below mark, unseated twice in last five, and hold-up style is against a steady pace."}
+  ], "checks": [
+    {"horse_id": "hrs_49850451", "horse": "Japetus", "verdict": "SKIP", "reason": "Returns from a 336-day break under 162lb, with only one run in data (4th of 6)."}
+  ]},
+  {"race_id": "rac_32308047590", "changes": [
+    {"horse_id": "hrs_37476579", "horse": "Billytherealbigred", "chance_pct": 22.0, "reason": "Fell last time and carries top weight of 168lb, 10lb more than average."},
+    {"horse_id": "hrs_37381309", "horse": "Falco des Pins", "chance_pct": 15.0, "reason": "Best recent figure 100, 15lb below field average; sixth of eight last time."}
+  ], "checks": [
+    {"horse_id": "hrs_47685050", "horse": "Crest of Stars", "verdict": "BET", "reason": "Consistent form (2nd, 2nd, fig 116), has won at trip, carries 5lb less than average; model agrees (24.1%)."}
+  ]},
+  {"race_id": "rac_32308049527", "changes": [
+    {"horse_id": "hrs_56559398", "horse": "Lune Brillante", "chance_pct": 29.0, "reason": "Won last two, including over 22f (fig 115); trainer 18/87 in 14 days."},
+    {"horse_id": "hrs_17394657224", "horse": "Highbourne Karisma", "chance_pct": 3.2, "reason": "Best figure 97 is 14lb below field average and hold-up style is against the expected steady pace."}
+  ], "checks": []},
+  {"race_id": "rac_32308051464", "changes": [
+    {"horse_id": "hrs_39431483", "horse": "Chasingouttheblues", "chance_pct": 24.0, "reason": "Won last time at Haydock (fig 125, best in field) and finished strongly (+3.4%)."},
+    {"horse_id": "hrs_27997151", "horse": "Thomas Mor", "chance_pct": 16.0, "reason": "283-day break, 170lb (18lb more than average) and hold-up style against a steady pace."},
+    {"horse_id": "hrs_24568712", "horse": "Tanganyika", "chance_pct": 13.0, "reason": "Fell last time after pulling up in the two runs before that."},
+    {"horse_id": "hrs_34361614", "horse": "Jasmin de Grugy", "chance_pct": 9.0, "reason": "Figures 6lb below mark, faded last time, and held up into a likely steady pace."},
+    {"horse_id": "hrs_29326878", "horse": "Howaya Now", "chance_pct": 6.8, "reason": "Returns from a 387-day break; OR 116 is 12lb below field average."}
+  ], "checks": [
+    {"horse_id": "hrs_39431483", "horse": "Chasingouttheblues", "verdict": "BET", "reason": "Won last time, three wins in last five, best recent figure in field and has won at the trip."}
+  ]},
+  {"race_id": "rac_32308053401", "changes": [
+    {"horse_id": "hrs_38580591", "horse": "Western Monkey", "chance_pct": 23.0, "reason": "7th and 5th since his wins, 162lb off 124, and hold-up style is against the expected steady pace."},
+    {"horse_id": "hrs_45759602", "horse": "Blue Carpet", "chance_pct": 18.0, "reason": "Fall came over fences; back to hurdles where form reads 1-2, highest OR in field and trainer 18/87."},
+    {"horse_id": "hrs_21387261", "horse": "Saint Palais", "chance_pct": 6.5, "reason": "Figures 10lb below mark, winless in last five, and held up into a steady pace."}
+  ], "checks": [
+    {"horse_id": "hrs_38580591", "horse": "Western Monkey", "verdict": "SKIP", "reason": "Beaten in last two (7th, 5th) and a hold-up horse in a race expected to be steadily run."}
+  ]}
+]}

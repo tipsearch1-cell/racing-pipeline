@@ -1,0 +1,44 @@
+{
+ "thurles": {
+  "course": "Thurles",
+  "in": "/home/claude/racing-pipeline/store/2026-12-19/review/in_thurles.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-19/review/out_thurles.json",
+  "races": 8,
+  "checks": 4
+ },
+ "haydock": {
+  "course": "Haydock",
+  "in": "/home/claude/racing-pipeline/store/2026-12-19/review/in_haydock.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-19/review/out_haydock.json",
+  "races": 7,
+  "checks": 5
+ },
+ "hereford": {
+  "course": "Hereford",
+  "in": "/home/claude/racing-pipeline/store/2026-12-19/review/in_hereford.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-19/review/out_hereford.json",
+  "races": 7,
+  "checks": 4
+ },
+ "ascot": {
+  "course": "Ascot",
+  "in": "/home/claude/racing-pipeline/store/2026-12-19/review/in_ascot.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-19/review/out_ascot.json",
+  "races": 6,
+  "checks": 5
+ },
+ "wolverhampton_aw": {
+  "course": "Wolverhampton (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-19/review/in_wolverhampton_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-19/review/out_wolverhampton_aw.json",
+  "races": 9,
+  "checks": 6
+ },
+ "newcastle_aw": {
+  "course": "Newcastle (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-19/review/in_newcastle_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-19/review/out_newcastle_aw.json",
+  "races": 9,
+  "checks": 5
+ }
+}

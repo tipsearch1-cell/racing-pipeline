@@ -1,0 +1,6 @@
+day,off_uk,course,race_id,horse,horse_id,best_price,median,bookmaker,price,also_ok_at,bet_id,bet_type,n_lines,stake_per_line,total_stake
+2026-12-19,3:55,Wolverhampton (AW),rac_32308092141,Partisan Hero,hrs_32499964,3.0,3.0,Betfred,3.0,,2026-12-19-Betfred-single,Single only (no partner leg),1,0.5,0.5
+2026-12-19,4:30,Wolverhampton (AW),rac_32308094078,Khaleejy,hrs_47192166,3.25,3.25,William Hill,3.25,Betfred 3.25,2026-12-19-William Hill-1,Lucky 15,15,0.5,7.5
+2026-12-19,5:00,Wolverhampton (AW),rac_32308096015,Blue Hill,hrs_50435315,4.33,4.33,William Hill,4.33,Betfred 4.33,2026-12-19-William Hill-1,Lucky 15,15,0.5,7.5
+2026-12-19,5:30,Wolverhampton (AW),rac_32308097952,Aspire To Glory,hrs_35336273,4.5,4.5,William Hill,4.5,,2026-12-19-William Hill-1,Lucky 15,15,0.5,7.5
+2026-12-19,6:00,Wolverhampton (AW),rac_32308365258,Ardaddy,hrs_41189645,3.25,3.25,William Hill,3.25,Betfred 3.25,2026-12-19-William Hill-1,Lucky 15,15,0.5,7.5

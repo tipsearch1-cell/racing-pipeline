@@ -1,0 +1,56 @@
+{"meeting": "hereford", "races": [
+  {"race_id": "rac_32308055338", "changes": [
+    {"horse_id": "hrs_62908475", "horse": "Legend d'Airy", "chance_pct": 28.0, "reason": "Won last time with best figure 108 (6 lb above field) and trainer 5/19 in last 14 days"},
+    {"horse_id": "hrs_17394320335", "horse": "Soviet Sailor", "chance_pct": 29.0, "reason": "Best hurdle figure 104 trails Legend d'Airy's 108 and only 2 runs in data"},
+    {"horse_id": "hrs_59710777", "horse": "Stars Align", "chance_pct": 13.0, "reason": "Returns from a 338-day break with only one run"},
+    {"horse_id": "hrs_60250064", "horse": "Moscow Star", "chance_pct": 13.5, "reason": "Best figure 107 (5 lb above field) and two recent seconds, finished strongly last time"}
+  ], "checks": []},
+  {"race_id": "rac_32308057275", "changes": [
+    {"horse_id": "hrs_29647457", "horse": "I Love You Sivola", "chance_pct": 23.0, "reason": "Quick back after 6 days, trainer 0/24 in last 14 days, jumping mistakes in 2 of last 5"},
+    {"horse_id": "hrs_49974435", "horse": "Could Be You", "chance_pct": 18.0, "reason": "Best figure 76 is 4 lb below field average; jumping mistakes in 3 of last 5 and a fall"},
+    {"horse_id": "hrs_38580577", "horse": "Johnny Boy", "chance_pct": 11.5, "reason": "Comment flags 311-day absence and 159 lb"},
+    {"horse_id": "hrs_48953170", "horse": "Constantinian", "chance_pct": 9.0, "reason": "Winless in last five, 164 lb after 43 days off, faded last time"},
+    {"horse_id": "hrs_37701461", "horse": "Tommys Charm", "chance_pct": 6.5, "reason": "Ninth and faded last time, jumping mistakes in 3 of last 5, top weight 168 lb"},
+    {"horse_id": "hrs_19902526", "horse": "Pawpaw", "chance_pct": 5.0, "reason": "Comment: form on a slide (7th, 6th, 6th since last win)"}
+  ], "checks": [
+    {"horse_id": "hrs_29647457", "horse": "I Love You Sivola", "verdict": "SKIP", "reason": "Quick 6-day turnaround, yard 0/24 in 14 days and jumping errors give specific doubt"}
+  ]},
+  {"race_id": "rac_32308059212", "changes": [
+    {"horse_id": "hrs_40942090", "horse": "Wistmans Prince", "chance_pct": 21.0, "reason": "Comment: winless in last five, 149 lb off 83 and an eighth two back hold him back; last figure only 84"},
+    {"horse_id": "hrs_27040510", "horse": "Of Corse I Can", "chance_pct": 14.0, "reason": "Recent figures 6 lb below current mark; best figure 75 is 10 lb below field"},
+    {"horse_id": "hrs_51957101", "horse": "No Panic", "chance_pct": 8.0, "reason": "Pulled up last time and returns from 249 days off carrying 160 lb"},
+    {"horse_id": "hrs_30454494", "horse": "Definite Call", "chance_pct": 5.5, "reason": "Pulled up on last two outings and carries 164 lb"}
+  ], "checks": [
+    {"horse_id": "hrs_40942090", "horse": "Wistmans Prince", "verdict": "SKIP", "reason": "Card says winless in last five and the weight holds him back; lightly raced in data with modest figure 84"}
+  ]},
+  {"race_id": "rac_32308061149", "changes": [
+    {"horse_id": "hrs_58566018", "horse": "Saxons Pride", "chance_pct": 21.5, "reason": "Winless in last five under top weight 167 lb; midfield runner in a slow, tactical pace"},
+    {"horse_id": "hrs_61911752", "horse": "Thetype Istitle", "chance_pct": 21.0, "reason": "Won last time with figure 99 and races prominently, suited by the expected steady pace"},
+    {"horse_id": "hrs_41051962", "horse": "Postponed Legacy", "chance_pct": 14.5, "reason": "Returns from a 285-day break carrying 165 lb"},
+    {"horse_id": "hrs_27343834", "horse": "In This World", "chance_pct": 11.5, "reason": "Held up in a slow-pace race, 46-day break and 160 lb"},
+    {"horse_id": "hrs_37489739", "horse": "No Guarantee", "chance_pct": 5.0, "reason": "251-day absence and held-up style against a steady pace"},
+    {"horse_id": "hrs_45921631", "horse": "Amalfina", "chance_pct": 2.0, "reason": "Recent figures 14 lb below current mark"}
+  ], "checks": [
+    {"horse_id": "hrs_58566018", "horse": "Saxons Pride", "verdict": "SKIP", "reason": "Comment says winless in five and 167 lb tempers enthusiasm; midfield style vs slow pace"}
+  ]},
+  {"race_id": "rac_32308063086", "changes": [
+    {"horse_id": "hrs_34789832", "horse": "The Kemble Brewery", "chance_pct": 15.0, "reason": "Lone habitual front-runner, may get an uncontested lead"},
+    {"horse_id": "hrs_49609042", "horse": "Good To Be Alive", "chance_pct": 13.0, "reason": "Recent figures 6 lb below current mark; pulled up two starts back"},
+    {"horse_id": "hrs_31149062", "horse": "Serious Challenge", "chance_pct": 6.5, "reason": "Unplaced in last two (16th and 11th)"},
+    {"horse_id": "hrs_24592827", "horse": "Gris Majeur", "chance_pct": 1.8, "reason": "174-day break and first run over hurdles in data"}
+  ], "checks": []},
+  {"race_id": "rac_32308065023", "changes": [
+    {"horse_id": "hrs_35243348", "horse": "Mountain Mike", "chance_pct": 33.0, "reason": "Lone leader likely uncontested; best figure 118 is 9 lb above field"},
+    {"horse_id": "hrs_46384233", "horse": "Jupiter des Bordes", "chance_pct": 14.5, "reason": "Winless in last five, recent figures 6 lb below mark, best figure 9 lb below field"},
+    {"horse_id": "hrs_33165153", "horse": "Mumford's Magic", "chance_pct": 15.5, "reason": "Fell last time, jumping mistakes in 3 of last 5, figures 8 lb below mark"},
+    {"horse_id": "hrs_21035721", "horse": "Now Where Or When", "chance_pct": 3.0, "reason": "225-day break, pulled up last time, aged 11"}
+  ], "checks": []},
+  {"race_id": "rac_32308066960", "changes": [
+    {"horse_id": "hrs_17394434022", "horse": "Lady Loki", "chance_pct": 25.0, "reason": "Two seconds, best figure 112 is 15 lb above field average"},
+    {"horse_id": "hrs_17395094241", "horse": "Will Adam", "chance_pct": 11.5, "reason": "Trainer 5/18 in last 14 days; figure 102 above field average"},
+    {"horse_id": "hrs_17393316969", "horse": "Harbour Music", "chance_pct": 10.5, "reason": "Comment flags 74-day break and fitness"},
+    {"horse_id": "hrs_17393319055", "horse": "Logical Dreamer", "chance_pct": 4.5, "reason": "Only sixth last time, figure 80 is 17 lb below field"}
+  ], "checks": [
+    {"horse_id": "hrs_17394434022", "horse": "Lady Loki", "verdict": "BET", "reason": "Consistent seconds with clear best figure in field (112), no specific negative on card"}
+  ]}
+]}

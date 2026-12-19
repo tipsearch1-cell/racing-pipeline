@@ -1,0 +1,58 @@
+{"meeting": "ascot", "races": [
+  {"race_id": "rac_32308035968", "changes": [
+    {"horse_id": "hrs_57718752", "horse": "Typhoon Warrior", "chance_pct": 22.0, "reason": "Recent figures 6 lb below current mark; comment flags consistency concern"},
+    {"horse_id": "hrs_60492418", "horse": "Bold Step", "chance_pct": 20.0, "reason": "Best recent figure 111 (6 lb above field), trainer 5/19, finished strongly +8.0% last time"},
+    {"horse_id": "hrs_64523277", "horse": "Masterius", "chance_pct": 8.0, "reason": "Lone leader likely to get an uncontested lead; best figure 111 and won last time"},
+    {"horse_id": "hrs_45474814", "horse": "Novelista", "chance_pct": 4.5, "reason": "Jumping mistakes in 2 of last 4 runs"},
+    {"horse_id": "hrs_31698016", "horse": "Corsican Caper", "chance_pct": 2.5, "reason": "Trainer 0/10 in 14 days; figures and OR below field average"}
+  ], "checks": [
+    {"horse_id": "hrs_51185820", "horse": "Baile An Or", "verdict": "BET", "reason": "Won at Ascot over 24.5f last time finishing strongly (+4.2%), proven at the trip; no specific negative on the card"}
+  ]},
+  {"race_id": "rac_32308037905", "changes": [
+    {"horse_id": "hrs_38580563", "horse": "Wreckless Eric", "chance_pct": 20.0, "reason": "Stable 1/33 in 14 days and held-up style faces steady gallop; yet to win in recent spell"},
+    {"horse_id": "hrs_23240714", "horse": "Demnat", "chance_pct": 17.0, "reason": "Comment calls him a mid-pack type, winless in five; OR 5 lb below field average"},
+    {"horse_id": "hrs_37686873", "horse": "Clap of Thunder", "chance_pct": 21.0, "reason": "Won last time, trainer 5/18 in 14 days, carries 8 lb less than average"},
+    {"horse_id": "hrs_27698342", "horse": "Etalon", "chance_pct": 15.0, "reason": "Best recent figure 141, 16 lb above field average; trainer 18/87"},
+    {"horse_id": "hrs_30672054", "horse": "Rightsotom", "chance_pct": 8.0, "reason": "Poor recent finishing positions; figures 12 lb below current mark"},
+    {"horse_id": "hrs_27139749", "horse": "Scarface", "chance_pct": 6.5, "reason": "Figure 131 (6 lb above field), won at trip, prominent style suits slow pace"}
+  ], "checks": [
+    {"horse_id": "hrs_38580563", "horse": "Wreckless Eric", "verdict": "SKIP", "reason": "Trainer 1/33 lately and held-up horse in a steady-pace race"}
+  ]},
+  {"race_id": "rac_32308039842", "changes": [
+    {"horse_id": "hrs_51491909", "horse": "Folie Golith", "chance_pct": 5.0, "reason": "Improving chase figures (122 to 133), finished strongly last time, good recent placings"}
+  ], "checks": []},
+  {"race_id": "rac_32308175432", "changes": [
+    {"horse_id": "hrs_50188446", "horse": "Soldier Reeves", "chance_pct": 25.0, "reason": "Held-up style in a steady-pace race; best figure 153 below Impose Toi and Strong Leader"},
+    {"horse_id": "hrs_33975284", "horse": "Feet of A Dancer", "chance_pct": 16.0, "reason": "Best recent figure 144, 7 lb below field average"},
+    {"horse_id": "hrs_32538835", "horse": "Impose Toi", "chance_pct": 13.0, "reason": "Fell and pulled up in two runs before last; jumping mistakes in 2 of last 4"},
+    {"horse_id": "hrs_45855411", "horse": "Honesty Policy", "chance_pct": 9.0, "reason": "Returns from 233-day break after pulling up last time"},
+    {"horse_id": "hrs_30096829", "horse": "Strong Leader", "chance_pct": 8.0, "reason": "Best figure 155 (4 lb above field), won two back, finished strongly last time"},
+    {"horse_id": "hrs_35150304", "horse": "Wade Out", "chance_pct": 1.5, "reason": "Faded badly last time (-15.9% finishing speed), last of 8"}
+  ], "checks": [
+    {"horse_id": "hrs_50188446", "horse": "Soldier Reeves", "verdict": "SKIP", "reason": "Held up in a race expected to be steadily run; rivals have higher figures"}
+  ]},
+  {"race_id": "rac_32306852461", "changes": [
+    {"horse_id": "hrs_34457402", "horse": "Bluey", "chance_pct": 12.5, "reason": "Best figure 137, 7 lb below field average; jumping mistakes in 2 of last 5"},
+    {"horse_id": "hrs_27397825", "horse": "Victtorino", "chance_pct": 10.0, "reason": "364-day absence carrying 161 lb"},
+    {"horse_id": "hrs_34990970", "horse": "July Flower", "chance_pct": 9.0, "reason": "235-day break; last two runs fifth and fourth"},
+    {"horse_id": "hrs_22782830", "horse": "Viroflay", "chance_pct": 11.0, "reason": "Hat-trick bid, won over 24f at Ascot last time with figure 149 (5 lb above field)"},
+    {"horse_id": "hrs_27451928", "horse": "Leave of Absence", "chance_pct": 6.0, "reason": "Jumping mistakes in 4 of last 5, faded last time, figures 10 lb below field"},
+    {"horse_id": "hrs_28489034", "horse": "Blow Your Wad", "chance_pct": 8.5, "reason": "Won last time at Ascot, figure 150 (6 lb above field)"},
+    {"horse_id": "hrs_33110455", "horse": "Resplendent Grey", "chance_pct": 7.5, "reason": "Top recent figure 152 (8 lb above field); first-time visor"},
+    {"horse_id": "hrs_32638312", "horse": "Bad", "chance_pct": 4.0, "reason": "252-day break and faded last time"}
+  ], "checks": [
+    {"horse_id": "hrs_34457402", "verdict": "SKIP", "horse": "Bluey", "reason": "Figures and OR well below field average, with jumping errors noted"}
+  ]},
+  {"race_id": "rac_32306854398", "changes": [
+    {"horse_id": "hrs_51186828", "horse": "Pioneer Pete", "chance_pct": 15.0, "reason": "Stable 1/33 in 14 days, carries 13 lb more than average, prominent runners underperform at 16f here"},
+    {"horse_id": "hrs_39678807", "horse": "Khrisma", "chance_pct": 9.0, "reason": "235-day break; pulled up two back, fourth last time"},
+    {"horse_id": "hrs_39020905", "horse": "All In You", "chance_pct": 9.5, "reason": "Held-up style in a race expected to be steadily run"},
+    {"horse_id": "hrs_46265534", "horse": "Trustintimes", "chance_pct": 11.5, "reason": "Won at Ascot 15.5f with figure 134; trainer 2/8; midfield runners win 1.4x share here"},
+    {"horse_id": "hrs_50666847", "horse": "Cosmic Connection", "chance_pct": 8.5, "reason": "Figure 135 (6 lb above field), trainer 5/23, midfield course bias"},
+    {"horse_id": "hrs_50433229", "horse": "Mr McLoughlan", "chance_pct": 6.0, "reason": "Held-up style in a steady-pace race"},
+    {"horse_id": "hrs_44450217", "horse": "Way of Stars", "chance_pct": 3.0, "reason": "Form going the wrong way (2-3-4); held up in a steady-pace race"},
+    {"horse_id": "hrs_25040652", "horse": "Moveit Like Minnie", "chance_pct": 4.8, "reason": "Won at Ascot last time; figures 6 lb above current mark; trainer 5/18"}
+  ], "checks": [
+    {"horse_id": "hrs_51186828", "horse": "Pioneer Pete", "verdict": "SKIP", "reason": "Trainer 1/33 lately, 168 lb top weight and course bias against prominent runners"}
+  ]}
+]}

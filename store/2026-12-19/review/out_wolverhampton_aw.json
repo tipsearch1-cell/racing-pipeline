@@ -1,0 +1,63 @@
+{"meeting": "wolverhampton_aw", "races": [
+  {"race_id": "rac_32308084393", "changes": [
+    {"horse_id": "hrs_17390692781", "horse": "Pressured", "chance_pct": 14.0, "reason": "Form 988, returns from 100-day break, faded last time, hold-up style vs steady pace"},
+    {"horse_id": "hrs_17390466450", "horse": "Storm Force Ten", "chance_pct": 10.5, "reason": "Best recent fig 60 is 14 lb above field average and improving (41-59-60); OR 7 lb above average"},
+    {"horse_id": "hrs_17393457774", "horse": "Arkenforce", "chance_pct": 33.5, "reason": "Won last time with fig 69, 23 lb above field average; trainer 7/33 in 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32308086330", "changes": [
+    {"horse_id": "hrs_17392192615", "horse": "You're Sensational", "chance_pct": 3.5, "reason": "Best recent fig 59 is 9 lb above field average; trainer 4/15 in 14 days"},
+    {"horse_id": "hrs_17395695009", "horse": "Diablesa", "chance_pct": 12.5, "reason": "Improved to 3rd last time (fig 48); trainer 4/18 in 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32308088267", "changes": [
+    {"horse_id": "hrs_35270389", "horse": "Zoulu Chief", "chance_pct": 15.0, "reason": "Form 099890, 78 days off, faded -4.1% last run; model only 5.5%"},
+    {"horse_id": "hrs_39962125", "horse": "Methgal", "chance_pct": 24.0, "reason": "Won last time with rising figs 69-74-80; proven at trip"},
+    {"horse_id": "hrs_43287825", "horse": "Night Storm", "chance_pct": 14.0, "reason": "56 days off after unplaced run; trainer 0/9 in 14 days; figs 6 lb below mark"},
+    {"horse_id": "hrs_49142107", "horse": "Logi Bear", "chance_pct": 5.5, "reason": "Won two starts back with fig 78, competitive with this field; model 17%"}
+  ], "checks": [
+    {"horse_id": "hrs_35270389", "horse": "Zoulu Chief", "verdict": "SKIP", "reason": "No placing in last six, 78 days off and faded last time"}
+  ]},
+  {"race_id": "rac_32308090204", "changes": [
+    {"horse_id": "hrs_30850463", "horse": "Jax Edge", "chance_pct": 14.0, "reason": "Best recent fig 77, 8 lb above field average; consistent 2nd and 4th last two"},
+    {"horse_id": "hrs_30765133", "horse": "Prince of Pillo", "chance_pct": 7.5, "reason": "Recent figs 5 lb above mark (well handicapped); trainer 4/13 in 14 days"},
+    {"horse_id": "hrs_24506272", "horse": "Beauzon", "chance_pct": 2.0, "reason": "Best recent fig 53, 16 lb below field average; poor recent positions"}
+  ], "checks": []},
+  {"race_id": "rac_32308092141", "changes": [
+    {"horse_id": "hrs_52831198", "horse": "Sandal's Song", "chance_pct": 19.0, "reason": "Returns from 183-day break; only 1 run in data"},
+    {"horse_id": "hrs_28535647", "horse": "Clearpoint", "chance_pct": 5.5, "reason": "Returns from 194-day break; faded last run"},
+    {"horse_id": "hrs_36555484", "horse": "Law of Average", "chance_pct": 9.5, "reason": "Won last time at this course and trip (fig 89); 3 wins in last six"}
+  ], "checks": [
+    {"horse_id": "hrs_32499964", "horse": "Partisan Hero", "verdict": "BET", "reason": "Best recent fig 105, 17 lb above field average; trainer 3/15 in 14 days"}
+  ]},
+  {"race_id": "rac_32308094078", "changes": [
+    {"horse_id": "hrs_35149429", "horse": "Warm Spell", "chance_pct": 7.0, "reason": "Sixth last time, no win in five, best fig 6 lb below field average"},
+    {"horse_id": "hrs_41814759", "horse": "Dapper Guest", "chance_pct": 3.5, "reason": "Best recent fig 88, 5 lb above field average; proven at trip"},
+    {"horse_id": "hrs_55392750", "horse": "Rogue Messiah", "chance_pct": 10.0, "reason": "Good recent positions, fig 84 two runs back above field average; model 12.6%"}
+  ], "checks": [
+    {"horse_id": "hrs_47192166", "horse": "Khaleejy", "verdict": "BET", "reason": "Consistent placed form, best fig 89 tops field, first-time tongue-tie/cheekpieces"}
+  ]},
+  {"race_id": "rac_32308096015", "changes": [
+    {"horse_id": "hrs_36234625", "horse": "Perfect Judgement", "chance_pct": 10.5, "reason": "Back-to-back 8ths; figs 7 lb below mark"},
+    {"horse_id": "hrs_50590337", "horse": "Typeface", "chance_pct": 7.0, "reason": "Eighth and 12th of 12 in last two; poor recent trend"},
+    {"horse_id": "hrs_61012630", "horse": "Aurelune", "chance_pct": 6.5, "reason": "Best fig 60, 7 lb above field average; trainer 4/13 in 14 days"},
+    {"horse_id": "hrs_43984024", "horse": "Silent Affair", "chance_pct": 3.8, "reason": "Returns from 503-day break"},
+    {"horse_id": "hrs_50435315", "horse": "Blue Hill", "chance_pct": 20.0, "reason": "Won last time with fig 63, 6 lb above mark, finished strongly"}
+  ], "checks": [
+    {"horse_id": "hrs_50435315", "horse": "Blue Hill", "verdict": "BET", "reason": "Last-time winner, well handicapped and best fig in field; pace/weight concerns modest"}
+  ]},
+  {"race_id": "rac_32308097952", "changes": [
+    {"horse_id": "hrs_57941926", "horse": "Power Cut", "chance_pct": 6.5, "reason": "Returns from 114-day break; winless in five"},
+    {"horse_id": "hrs_41346361", "horse": "Ballsgrove Boy", "chance_pct": 5.0, "reason": "Four 7ths in last five, 109 days off, faded last run"},
+    {"horse_id": "hrs_30151296", "horse": "Mickey Mongoose", "chance_pct": 14.0, "reason": "Figs 5 lb above mark, finished strongly last time (2nd), improving figs"},
+    {"horse_id": "hrs_52117359", "horse": "Mister Moet", "chance_pct": 10.5, "reason": "Won two starts back; trainer 5/21 in 14 days"}
+  ], "checks": [
+    {"horse_id": "hrs_35336273", "horse": "Aspire To Glory", "verdict": "BET", "reason": "Lone habitual front-runner may get an uncontested lead; proven at trip"}
+  ]},
+  {"race_id": "rac_32308365258", "changes": [
+    {"horse_id": "hrs_36664558", "horse": "Age of Time", "chance_pct": 16.0, "reason": "Winless in six, ninth last time, poor recent positions"},
+    {"horse_id": "hrs_47313784", "horse": "Penny's Spirit", "chance_pct": 9.5, "reason": "Best recent fig 51, 6 lb above field average"},
+    {"horse_id": "hrs_23567614", "horse": "Vaunted", "chance_pct": 2.5, "reason": "Returns from 416-day break"},
+    {"horse_id": "hrs_57286824", "horse": "Seapearl", "chance_pct": 2.8, "reason": "Best fig 26, 19 lb below field average; 52 days off"}
+  ], "checks": [
+    {"horse_id": "hrs_41189645", "horse": "Ardaddy", "verdict": "BET", "reason": "Lone front-runner may get easy lead; best fig 5 lb above field; trainer 7/33 in 14 days"}
+  ]}
+]}

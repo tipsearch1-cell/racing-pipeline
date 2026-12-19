@@ -1,0 +1,73 @@
+{"meeting": "thurles", "races": [
+  {"race_id": "rac_32308179306", "changes": [
+    {"horse_id": "hrs_40920054", "horse": "Walks In June", "chance_pct": 13.0, "reason": "Recent figures 9 lb below mark of 125 with 163 lb, sixth in two of last five; model only 5.1%"},
+    {"horse_id": "hrs_27428527", "horse": "Watch The Weather", "chance_pct": 12.0, "reason": "Best recent figure 126 (21 lb above field average), consistent placings, contested lead suits hold-up style"},
+    {"horse_id": "hrs_21328020", "horse": "Dundaniel", "chance_pct": 6.0, "reason": "Best figure 96 is 9 lb below field average, figures 7 lb below mark and faded last time"},
+    {"horse_id": "hrs_21659750", "horse": "Busselton", "chance_pct": 3.8, "reason": "Won two starts back, top-rated OR 128 and has won at this trip or further"},
+    {"horse_id": "hrs_20909315", "horse": "Dancing Jeremy", "chance_pct": 3.5, "reason": "259-day absence after being pulled up, aged 11 and likely to be taken on for the lead"},
+    {"horse_id": "hrs_34571362", "horse": "Spellacy's Cross", "chance_pct": 4.0, "reason": "First run over fences, figures 12 lb below mark, back after only 6 days"},
+    {"horse_id": "hrs_46515259", "horse": "Roc My Haarth", "chance_pct": 4.5, "reason": "Recent figures 16 lb below current mark, best figure 20 lb below field average"},
+    {"horse_id": "hrs_35025529", "horse": "Mount Frisco", "chance_pct": 2.0, "reason": "Two sevenths, figures 14 lb below mark and likely to be taken on for the lead"}
+  ], "checks": [
+    {"horse_id": "hrs_40920054", "horse": "Walks In June", "verdict": "SKIP", "reason": "Looks high in the weights: recent figures 9 lb below his mark while carrying 163 lb"}
+  ]},
+  {"race_id": "rac_32308181243", "changes": [
+    {"horse_id": "hrs_46045356", "horse": "Doctor Confusion", "chance_pct": 11.5, "reason": "Won last time (fig 106), finished strongly, OR 11 lb above field average, trainer 3/29 in 14 days"},
+    {"horse_id": "hrs_28295127", "horse": "Ceroc", "chance_pct": 6.5, "reason": "Best recent figure 110 (13 lb above field average), won at this trip or further, trainer 3/13 in 14 days"},
+    {"horse_id": "hrs_34457150", "horse": "Vision De Maine", "chance_pct": 5.0, "reason": "Pulled up in 3 of last 4 jumps runs, figures 9 lb below mark"},
+    {"horse_id": "hrs_53358893", "horse": "Labondance", "chance_pct": 5.0, "reason": "Winless in five, 167 lb, and likely to be taken on for the lead in a strong pace"},
+    {"horse_id": "hrs_51373693", "horse": "Orkneys Jack", "chance_pct": 4.8, "reason": "Form 557574 with best figure 93 below field average"},
+    {"horse_id": "hrs_50402569", "horse": "Teenage Kiss", "chance_pct": 5.8, "reason": "Two recent seconds over fences and contested lead suits her hold-up style"},
+    {"horse_id": "hrs_35150472", "horse": "Kyle Valley", "chance_pct": 2.3, "reason": "Returns from a 567-day absence"},
+    {"horse_id": "hrs_37395211", "horse": "Schiehallion", "chance_pct": 2.2, "reason": "Pulled up last time and trainer 0 wins from 13 runs in 14 days"},
+    {"horse_id": "hrs_16855440", "horse": "Heroes of Renown", "chance_pct": 2.2, "reason": "Aged 12, best figure 12 lb below field average, trainer 0/9 in 14 days"}
+  ], "checks": [
+    {"horse_id": "hrs_43097369", "horse": "Knocknagoran Lady", "verdict": "BET", "reason": "Best figure 107 is 10 lb above field average, finished strongly last time and has won at the trip"}
+  ]},
+  {"race_id": "rac_32308183180", "changes": [
+    {"horse_id": "hrs_17394403775", "horse": "Palinca", "chance_pct": 43.0, "reason": "Best figure 102 is 5 lb below field average and likely to be taken on for the lead in a strong pace"},
+    {"horse_id": "hrs_17396009995", "horse": "Mahollia", "chance_pct": 12.0, "reason": "Won last time with fig 108, finished strongly, trainer 7/35 in 14 days"},
+    {"horse_id": "hrs_17390038820", "horse": "She Was The One", "chance_pct": 9.5, "reason": "Won last time with fig 110, among the best figures in the field"},
+    {"horse_id": "hrs_59399697", "horse": "Coole Cafe", "chance_pct": 7.0, "reason": "Fig 108 when second last time, finished strongly, not involved in the contested lead"}
+  ], "checks": []},
+  {"race_id": "rac_32308185117", "changes": [
+    {"horse_id": "hrs_57878170", "horse": "The Captain's Word", "chance_pct": 18.0, "reason": "Recent figures 15 lb below mark, best figure 8 lb below field average, jumping mistakes in both last 2 runs"},
+    {"horse_id": "hrs_30672138", "horse": "Fiveonefive", "chance_pct": 8.0, "reason": "Best recent figure 139, 11 lb above his mark, contested lead suits hold-up style"},
+    {"horse_id": "hrs_31741031", "horse": "Sea Eagle", "chance_pct": 8.0, "reason": "Best recent figure 121 when winning two runs back, OR 9 lb above field average"},
+    {"horse_id": "hrs_62813044", "horse": "Bunker Buster", "chance_pct": 15.0, "reason": "Trainer 0 wins from 10 runs in 14 days and jumping mistakes in 2 of last 4"},
+    {"horse_id": "hrs_51766225", "horse": "Euro Maker", "chance_pct": 17.0, "reason": "Best figure 10 lb below field average and likely to be taken on for the lead"},
+    {"horse_id": "hrs_57654562", "horse": "Ocean Murphy", "chance_pct": 8.0, "reason": "Best figure 14 lb below field average and likely to be taken on for the lead"},
+    {"horse_id": "hrs_40494265", "horse": "Cappa Hill", "chance_pct": 4.5, "reason": "First-time tongue tie and cheekpieces, consistent placings"},
+    {"horse_id": "hrs_15441566", "horse": "Walhaan", "chance_pct": 2.8, "reason": "Pulled up last time, trainer 0/8 in 14 days, aged 10"},
+    {"horse_id": "hrs_41171802", "horse": "Faithful Follower", "chance_pct": 1.1, "reason": "183-day absence and faded on last run"}
+  ], "checks": [
+    {"horse_id": "hrs_57878170", "horse": "The Captain's Word", "verdict": "SKIP", "reason": "Looks high in the weights (figures 15 lb below mark) with jumping mistakes in his last 2 runs"}
+  ]},
+  {"race_id": "rac_32308367195", "changes": [
+    {"horse_id": "hrs_46975138", "horse": "Forthill", "chance_pct": 6.0, "reason": "134-day absence and first run over hurdles"},
+    {"horse_id": "hrs_17395571935", "horse": "The Mighty Mallard", "chance_pct": 4.2, "reason": "Fig 98 on hurdles debut, 9 lb above field average"},
+    {"horse_id": "hrs_17393631955", "horse": "Modcon", "chance_pct": 1.9, "reason": "Hold-up horse in a race expected to be slowly run"}
+  ], "checks": []},
+  {"race_id": "rac_32308187054", "changes": [
+    {"horse_id": "hrs_17396353142", "horse": "Pelican Hill", "chance_pct": 37.0, "reason": "Returns from a 286-day absence"},
+    {"horse_id": "hrs_59186379", "horse": "Quest For Answers", "chance_pct": 19.5, "reason": "Best figure 106 (14 lb above field average), finished strongly, two recent seconds"},
+    {"horse_id": "hrs_49757624", "horse": "Kanzler", "chance_pct": 7.0, "reason": "Seventh last time and faded (-5.3% finishing speed)"},
+    {"horse_id": "hrs_53476052", "horse": "Mountain Sky", "chance_pct": 1.6, "reason": "127-day absence, first run over hurdles, badly faded last time"}
+  ], "checks": []},
+  {"race_id": "rac_32308188991", "changes": [
+    {"horse_id": "hrs_48643973", "horse": "Ravendark", "chance_pct": 19.0, "reason": "Only one run in data with fig 106, below Rokanako 110, Zambezi Moon 108 and Siege Of Carthage 115"},
+    {"horse_id": "hrs_54304558", "horse": "Rokanako", "chance_pct": 19.5, "reason": "Best recent figure 110, consistent form, trainer 1/5 in 14 days"},
+    {"horse_id": "hrs_51341815", "horse": "Zambezi Moon", "chance_pct": 18.5, "reason": "Won last time (fig 108) over further, finished strongly"},
+    {"horse_id": "hrs_50433047", "horse": "Fairlander", "chance_pct": 6.8, "reason": "Best figure 93 is 10 lb below field average, 15th last time"},
+    {"horse_id": "hrs_61684539", "horse": "Little Ginger", "chance_pct": 7.5, "reason": "Good recent placings and OR 112 above field average"},
+    {"horse_id": "hrs_48289773", "horse": "Siege Of Carthage", "chance_pct": 7.0, "reason": "Best recent figure 115, 12 lb above field average"}
+  ], "checks": [
+    {"horse_id": "hrs_48643973", "horse": "Ravendark", "verdict": "SKIP", "reason": "One run in data with fig 106, below three rivals' best figures; model only 7.2%"}
+  ]},
+  {"race_id": "rac_32308190928", "changes": [
+    {"horse_id": "hrs_17391683631", "horse": "Certavi Et Vici", "chance_pct": 24.0, "reason": "Comment flags 55 days off and 165 lb; maiden with best figure 92"},
+    {"horse_id": "hrs_17396603462", "horse": "Storm Ella", "chance_pct": 7.0, "reason": "Debutante from trainer 0/10 in 14 days"},
+    {"horse_id": "hrs_17395898394", "horse": "Banada Breeze", "chance_pct": 8.0, "reason": "Fig 98 last time, 6 lb above field average, first-time hood"},
+    {"horse_id": "hrs_17391914134", "horse": "Elusive Moon", "chance_pct": 4.2, "reason": "Two sixths, best figure 5 lb below field average"}
+  ], "checks": []}
+]}
