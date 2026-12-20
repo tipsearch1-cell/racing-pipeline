@@ -1,0 +1,12 @@
+day,race_id,off_dt,course,horse_id,horse,mb,best,mkt,selected,pos,won,bsp
+2026-12-20,rac_32308460171,2026-12-20T11:33:00+00:00,Lingfield (AW),hrs_22440453,Twilight Madness,5.8,5.9,16.75,False,,,
+2026-12-20,rac_32308113448,2026-12-20T12:03:00+00:00,Lingfield (AW),hrs_28608041,Em Jay Kay,8.6,8.6,11.32,True,,,
+2026-12-20,rac_32308103763,2026-12-20T13:15:00+00:00,Fakenham,hrs_29785455,Best Women,5.9,5.9,16.65,False,,,
+2026-12-20,rac_32308119259,2026-12-20T13:33:00+00:00,Lingfield (AW),hrs_31966298,Ararat,24.0,24.0,4.17,True,,,
+2026-12-20,rac_32308121196,2026-12-20T14:03:00+00:00,Lingfield (AW),hrs_36588559,Arantes Nascimento,14.5,14.5,7.09,True,,,
+2026-12-20,rac_32308107637,2026-12-20T14:15:00+00:00,Fakenham,hrs_34238225,Emailandy,5.1,5.1,19.51,False,,,
+2026-12-20,rac_32308123133,2026-12-20T14:33:00+00:00,Lingfield (AW),hrs_47162094,San Juanito,3.0,3.0,31.66,False,,,
+2026-12-20,rac_32308109574,2026-12-20T14:45:00+00:00,Fakenham,hrs_18324103,Onemorefortheroad,5.3,5.3,18.26,False,,,
+2026-12-20,rac_32308125070,2026-12-20T15:03:00+00:00,Lingfield (AW),hrs_31069213,King's Code,5.5,5.5,18.34,False,,,
+2026-12-20,rac_32308111511,2026-12-20T15:15:00+00:00,Fakenham,hrs_34153553,Shengai Enki,4.7,4.7,21.6,False,,,
+2026-12-20,rac_32308127007,2026-12-20T15:33:00+00:00,Lingfield (AW),hrs_55454112,Freda,18.0,18.0,5.15,True,,,
