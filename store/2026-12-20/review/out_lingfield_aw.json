@@ -1,0 +1,49 @@
+{"meeting": "lingfield_aw", "races": [
+  {"race_id": "rac_32308460171", "changes": [
+    {"horse_id": "hrs_34473579", "horse": "Shaws Phoenix", "chance_pct": 33.0, "reason": "Held-up runner (led 4%) facing a slow/tactical pace; DATA says hard to come from off the pace."},
+    {"horse_id": "hrs_63650111", "horse": "De Songbird", "chance_pct": 7.5, "reason": "96 days off and form 077007 with poor recent finishing positions."},
+    {"horse_id": "hrs_22440453", "horse": "Twilight Madness", "chance_pct": 14.5, "reason": "Poor recent finishing positions (form 066778) and trainer 0/7 in 14 days."},
+    {"horse_id": "hrs_29802045", "horse": "Bishop's Glory", "chance_pct": 1.8, "reason": "Best recent figure 29, 17 lb below field average; held up into a steady pace; 55 days off."}
+  ], "checks": []},
+  {"race_id": "rac_32308113448", "changes": [
+    {"horse_id": "hrs_40942020", "horse": "Dr Ali", "chance_pct": 20.0, "reason": "Recent figures 10 lb below mark, best figure 4 lb below field average, 57 days off."},
+    {"horse_id": "hrs_41090854", "horse": "Fancy Dancer", "chance_pct": 12.5, "reason": "Best recent figure 52, 12 lb above field average; placed 4 of last 6; prominent style suits slow pace."},
+    {"horse_id": "hrs_30231957", "horse": "Conquest of Power", "chance_pct": 6.5, "reason": "Recent figures 16 lb below mark, faded last time, trainer 0/11."}
+  ], "checks": [
+    {"horse_id": "hrs_40942020", "horse": "Dr Ali", "verdict": "SKIP", "reason": "Figures 10 lb below current mark, 57 days off and comment says the weight holds him back."}
+  ]},
+  {"race_id": "rac_32308115385", "changes": [
+    {"horse_id": "hrs_17394846007", "horse": "Kodi Morse", "chance_pct": 40.0, "reason": "Won last time with figure 81, 25 lb above field average, at this trip."},
+    {"horse_id": "hrs_60821705", "horse": "Heart of Glass", "chance_pct": 20.0, "reason": "Best figure 61 is 20 lb below Kodi Morse's 81; only 2 runs, model 6.9%."}
+  ], "checks": []},
+  {"race_id": "rac_32308117322", "changes": [], "checks": []},
+  {"race_id": "rac_32308119259", "changes": [
+    {"horse_id": "hrs_43827000", "horse": "Poke The Bear", "chance_pct": 21.0, "reason": "Ninth last time, quick 6-day turnaround and 135 lb from stall 13 per comment; recent runs all at 10f."},
+    {"horse_id": "hrs_41661438", "horse": "Dandy Khan", "chance_pct": 26.5, "reason": "Hold-up style suits contested lead; finished strongly last time (+2.7%)."},
+    {"horse_id": "hrs_49142877", "horse": "Henriette Ronner", "chance_pct": 5.0, "reason": "Habitual leader likely to be taken on in a strong pace."},
+    {"horse_id": "hrs_22488011", "horse": "Rainbow Sign", "chance_pct": 2.8, "reason": "Won last start at 7f (fig 52) with good recent placings; model 11.9%."}
+  ], "checks": [
+    {"horse_id": "hrs_43827000", "horse": "Poke The Bear", "verdict": "SKIP", "reason": "Ninth last time, 6-day turnaround and a wide draw with top weight."}
+  ]},
+  {"race_id": "rac_32308121196", "changes": [
+    {"horse_id": "hrs_53240824", "horse": "On The Inlet", "chance_pct": 35.0, "reason": "Winning figure 75 is below today's OR 77, top weight 137 lb on a quick turnaround."},
+    {"horse_id": "hrs_35257866", "horse": "Mister Mojito", "chance_pct": 16.0, "reason": "Best recent figure 79, 8 lb above field average and 4 lb above his mark."},
+    {"horse_id": "hrs_43508444", "horse": "This Farh", "chance_pct": 7.0, "reason": "Lone leader may get an uncontested lead; trainer 4/17 in 14 days."},
+    {"horse_id": "hrs_40819541", "horse": "Port Road", "chance_pct": 11.0, "reason": "Trainer 0/9 in 14 days and held-up style underperforms at 7f here."}
+  ], "checks": []},
+  {"race_id": "rac_32308123133", "changes": [
+    {"horse_id": "hrs_47162094", "horse": "San Juanito", "chance_pct": 34.0, "reason": "Won last time with figure 73, 6 lb above mark; trainer 2/6 in 14 days; prominent style suits slow pace."},
+    {"horse_id": "hrs_57102829", "horse": "Cixi", "chance_pct": 24.5, "reason": "Held-up runner facing a slow/tactical pace."}
+  ], "checks": []},
+  {"race_id": "rac_32308125070", "changes": [
+    {"horse_id": "hrs_36738786", "horse": "Duke's Command", "chance_pct": 24.0, "reason": "Winless in six, held up into a steady pace, carries 5 lb more than average."},
+    {"horse_id": "hrs_31069213", "horse": "King's Code", "chance_pct": 15.0, "reason": "Winless in six, ninth last time, carries 7 lb more than average."}
+  ], "checks": [
+    {"horse_id": "hrs_36738786", "horse": "Duke's Command", "verdict": "SKIP", "reason": "Winless in six and a hold-up horse in a race expected to be run at a steady pace."}
+  ]},
+  {"race_id": "rac_32308127007", "changes": [
+    {"horse_id": "hrs_54842515", "horse": "Oppenheimer", "chance_pct": 25.0, "reason": "Two fourths since his wins, last figure 52; first try at this trip in data was 4/5 at 10f."},
+    {"horse_id": "hrs_20077435", "horse": "Platinum Prince", "chance_pct": 8.5, "reason": "Best recent figure 68, 14 lb above field average and 7 lb above his mark; trainer 3/26."},
+    {"horse_id": "hrs_35650167", "horse": "Golden Circet", "chance_pct": 5.0, "reason": "Recent figures 20 lb below mark; unplaced last time and 51 days off."}
+  ], "checks": []}
+]}

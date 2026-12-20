@@ -1,0 +1,47 @@
+{"meeting": "fakenham", "races": [
+  {"race_id": "rac_32308099889", "changes": [
+    {"horse_id": "hrs_40899593", "horse": "Sense of Reason", "chance_pct": 23.5, "reason": "Jumping mistakes in 4 of last 5 runs and pulled up two starts back"},
+    {"horse_id": "hrs_32443579", "horse": "Gordon Grey", "chance_pct": 27.0, "reason": "Lone leader likely to get an uncontested lead; form 2/1-21"},
+    {"horse_id": "hrs_43826860", "horse": "Hello Sweety", "chance_pct": 12.0, "reason": "Trainer 0/8 last 14 days and jumping mistakes in 2 of last 5"},
+    {"horse_id": "hrs_52772237", "horse": "Alibey", "chance_pct": 16.0, "reason": "Won last time with figure 115, 10 lb above field average"},
+    {"horse_id": "hrs_18160520", "horse": "Takeit Easy", "chance_pct": 8.0, "reason": "Form 6-7-6 and best figure 11 lb below field average"}
+  ], "checks": [
+    {"horse_id": "hrs_40899593", "horse": "Sense of Reason", "verdict": "SKIP", "reason": "Jumping mistakes in 4 of last 5 runs plus a recent pulled up undermine reliability"}
+  ]},
+  {"race_id": "rac_32308101826", "changes": [
+    {"horse_id": "hrs_41228950", "horse": "Amberelli", "chance_pct": 20.0, "reason": "43-day break, best figure 83 is 5 lb below field average, only 2 runs in data"},
+    {"horse_id": "hrs_52021319", "horse": "Mc'flo", "chance_pct": 20.0, "reason": "Lone leader and recent figures 10 lb above current mark"},
+    {"horse_id": "hrs_58196649", "horse": "Crystal Jet", "chance_pct": 10.5, "reason": "Poor recent finishing positions and carries 6 lb more than average"},
+    {"horse_id": "hrs_43730729", "horse": "Chloe's Courage", "chance_pct": 7.5, "reason": "Best figure 98, 10 lb above field average, consistent placed form 3433"}
+  ], "checks": [
+    {"horse_id": "hrs_41228950", "horse": "Amberelli", "verdict": "SKIP", "reason": "Form figure below field average after a 43-day break with little data behind the win"}
+  ]},
+  {"race_id": "rac_32308103763", "changes": [
+    {"horse_id": "hrs_41052613", "horse": "Lisnamurrican", "chance_pct": 40.0, "reason": "Returns from 240-day break on first run over fences"}
+  ], "checks": []},
+  {"race_id": "rac_32308105700", "changes": [
+    {"horse_id": "hrs_29721398", "horse": "Galashiels", "chance_pct": 38.0, "reason": "Returns from a 306-day break with only 2 runs in data"},
+    {"horse_id": "hrs_64779799", "horse": "Scotto", "chance_pct": 44.0, "reason": "Lone leader likely to get an uncontested lead; recent hurdle figures 110/109"}
+  ], "checks": []},
+  {"race_id": "rac_32308107637", "changes": [
+    {"horse_id": "hrs_32683350", "horse": "Jukebox d'Eddy", "chance_pct": 21.0, "reason": "Best figure 12 lb below field average, 7 lb below mark, likely taken on for the lead"},
+    {"horse_id": "hrs_32982299", "horse": "Illogical Logic", "chance_pct": 16.0, "reason": "Recent figures 9 lb below current mark and 11 lb below field average"},
+    {"horse_id": "hrs_39392066", "horse": "Brother Boris", "chance_pct": 14.0, "reason": "Pulled up last two starts and likely to be taken on for the lead"},
+    {"horse_id": "hrs_17371039", "horse": "Enjoy d'Allen", "chance_pct": 11.5, "reason": "Best figure 110, 16 lb above field average"}
+  ], "checks": [
+    {"horse_id": "hrs_32683350", "horse": "Jukebox d'Eddy", "verdict": "SKIP", "reason": "Figures well below field and mark, and a contested pace hurts a habitual leader"}
+  ]},
+  {"race_id": "rac_32308109574", "changes": [
+    {"horse_id": "hrs_23425738", "horse": "One Last Glance", "chance_pct": 17.0, "reason": "Pulled up last time and recent figures 7 lb below current mark"},
+    {"horse_id": "hrs_18324103", "horse": "Onemorefortheroad", "chance_pct": 20.0, "reason": "Lone leader may get an uncontested lead; wind surgery"},
+    {"horse_id": "hrs_24758636", "horse": "William Cody", "chance_pct": 9.5, "reason": "Two sevenths, faded last run and figures 9 lb below mark"}
+  ], "checks": []},
+  {"race_id": "rac_32308111511", "changes": [
+    {"horse_id": "hrs_51123751", "horse": "Breezethroughlife", "chance_pct": 28.0, "reason": "Best figure 99, 11 lb above field average, and lone leader"},
+    {"horse_id": "hrs_47377526", "horse": "Apieceovfortune", "chance_pct": 21.0, "reason": "Best figure 78, 10 lb below field average and 9 lb below mark"},
+    {"horse_id": "hrs_34153553", "horse": "Shengai Enki", "chance_pct": 19.0, "reason": "Jumping mistakes in 3 of last 5 runs and 164 lb to carry"},
+    {"horse_id": "hrs_412694870", "horse": "Dartmouth Rose", "chance_pct": 9.0, "reason": "Pulled up last time and recent figures 7 lb below mark"}
+  ], "checks": [
+    {"horse_id": "hrs_51123751", "horse": "Breezethroughlife", "verdict": "BET", "reason": "Top figure in the field, finished strongly last time and may get an easy lead"}
+  ]}
+]}

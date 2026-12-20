@@ -1,0 +1,16 @@
+{
+ "lingfield_aw": {
+  "course": "Lingfield (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-20/review/in_lingfield_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-20/review/out_lingfield_aw.json",
+  "races": 9,
+  "checks": 3
+ },
+ "fakenham": {
+  "course": "Fakenham",
+  "in": "/home/claude/racing-pipeline/store/2026-12-20/review/in_fakenham.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-20/review/out_fakenham.json",
+  "races": 7,
+  "checks": 4
+ }
+}
