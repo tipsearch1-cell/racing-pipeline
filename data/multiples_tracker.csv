@@ -50,3 +50,5 @@ day,bet_id,bookmaker,bet_type,legs,winners,stake,returns,pl
 2026-12-18,2026-12-18-William Hill-1,William Hill,Lucky 15,4,0,7.5,0.5,-7.0
 2026-12-18,2026-12-18-William Hill-2,William Hill,Lucky 15,4,0,7.5,0.5,-7.0
 2026-12-18,2026-12-18-William Hill-single,William Hill,Single only (no partner leg),1,0,0.5,0.5,0.0
+2026-12-19,2026-12-19-Betfred-single,Betfred,Single only (no partner leg),1,1,0.5,1.5,1.0
+2026-12-19,2026-12-19-William Hill-1,William Hill,Lucky 15,4,1,7.5,2.16,-5.34
