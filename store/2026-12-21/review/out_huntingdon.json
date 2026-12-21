@@ -1,0 +1,64 @@
+{"meeting": "huntingdon", "races": [
+  {"race_id": "rac_32308192865", "changes": [
+    {"horse_id": "hrs_58412165", "horse": "Lheur de Gloire", "chance_pct": 22.0, "reason": "Recent figures 13 lb below mark, faded last time (-4.4%), held up in a race expected to be steady."},
+    {"horse_id": "hrs_30207716", "horse": "Poncho", "chance_pct": 20.0, "reason": "Jumping mistakes in 2 of last 3 and a fall; held-up style against slow pace forecast."},
+    {"horse_id": "hrs_38580598", "horse": "Leech", "chance_pct": 11.0, "reason": "Trainer 0 from 31 in last 14 days; OR 8 lb below field average."},
+    {"horse_id": "hrs_39296446", "horse": "Blackijo Dagrostis", "chance_pct": 11.0, "reason": "Best figure 64 is 15 lb below field average and 9 lb below current mark."},
+    {"horse_id": "hrs_29091419", "horse": "Glance At Me", "chance_pct": 7.5, "reason": "Quick 4-day turnaround and faded (-6.9%) last time; hold-up style vs steady pace."},
+    {"horse_id": "hrs_52055521", "horse": "Military Saint", "chance_pct": 6.5, "reason": "Recent figures 16 lb below mark; first-time cheekpieces not enough to offset poor form 7-5."}
+  ], "checks": [
+    {"horse_id": "hrs_58412165", "horse": "Lheur de Gloire", "verdict": "SKIP", "reason": "Looks high in weights (figures 13 lb below mark), faded last time and held up in a slow-pace race."}
+  ]},
+  {"race_id": "rac_32308194802", "changes": [
+    {"horse_id": "hrs_59645544", "horse": "Belladaball", "chance_pct": 20.0, "reason": "Trainer 0 from 36 in last 14 days; fell in one of last 4 jumps runs."},
+    {"horse_id": "hrs_17397294971", "horse": "Glory Be To Sea", "chance_pct": 10.0, "reason": "Returns from a 793-day absence."},
+    {"horse_id": "hrs_62169884", "horse": "Bella Decree", "chance_pct": 14.0, "reason": "Best figure 109, 14 lb above field average; trainer 3/18 in 14 days."},
+    {"horse_id": "hrs_60722529", "horse": "Crystalate", "chance_pct": 8.0, "reason": "Figure 100 (6 lb above average), finished strongly last time, trainer 7/43."},
+    {"horse_id": "hrs_63618695", "horse": "Crystal Glade", "chance_pct": 4.8, "reason": "Best figure 102, 8 lb above field average; trainer 4/4 in last 14 days."}
+  ], "checks": [
+    {"horse_id": "hrs_59645544", "horse": "Belladaball", "verdict": "SKIP", "reason": "Trainer cold at 0 from 36 and a recent fall."}
+  ]},
+  {"race_id": "rac_32308196739", "changes": [
+    {"horse_id": "hrs_17393313840", "horse": "Annies Pass", "chance_pct": 65.0, "reason": "Best figure 121, 41 lb above field average; trainer 4/14 in 14 days."},
+    {"horse_id": "hrs_17395613655", "horse": "Leslie's Pride", "chance_pct": 15.0, "reason": "Best figure 59, 21 lb below field average, faded last time."},
+    {"horse_id": "hrs_17395615741", "horse": "Saq of Gold", "chance_pct": 5.0, "reason": "Best figure 51, 29 lb below field average, faded last time."},
+    {"horse_id": "hrs_17394610289", "horse": "Poppy's Mist", "chance_pct": 2.2, "reason": "Best figure 90, 10 lb above field average; second last time."}
+  ], "checks": []},
+  {"race_id": "rac_32308198676", "changes": [
+    {"horse_id": "hrs_40766698", "horse": "Kalhandrion", "chance_pct": 23.0, "reason": "Lone habitual front-runner, may get an easy lead; won at trip; best figure 6 lb above average."},
+    {"horse_id": "hrs_28824775", "horse": "Law of Supply", "chance_pct": 17.0, "reason": "Best figure 113, 12 lb above field average; three straight seconds and finished strongly last time."},
+    {"horse_id": "hrs_49578144", "horse": "Hot To Go", "chance_pct": 11.0, "reason": "Returns from a 335-day absence and faded last time."},
+    {"horse_id": "hrs_39431371", "horse": "Rip Wheeler", "chance_pct": 15.0, "reason": "Recent figures 8 lb below current mark; jumping mistakes in 2 of last 5."},
+    {"horse_id": "hrs_24228890", "horse": "Mixedwave", "chance_pct": 7.5, "reason": "Best figure 79, 22 lb below field average; figures 13 lb below mark."},
+    {"horse_id": "hrs_34961871", "horse": "Midweek Voices", "chance_pct": 9.0, "reason": "Poor recent finishing positions (P-7-9), jumping mistakes, 43 days off."}
+  ], "checks": [
+    {"horse_id": "hrs_40766698", "horse": "Kalhandrion", "verdict": "BET", "reason": "Likely uncontested lead, proven at trip and top-rated on figures; jumping is the only niggle."}
+  ]},
+  {"race_id": "rac_32308200613", "changes": [
+    {"horse_id": "hrs_58931166", "horse": "Cotton Socks", "chance_pct": 22.0, "reason": "Best figure 99 is 4 lb below field average and OR 10 lb below average; cheekpieces first time partly offsets."},
+    {"horse_id": "hrs_50065575", "horse": "Cayman Dancer", "chance_pct": 21.0, "reason": "Best figure 117, 14 lb above field average; won over trip."},
+    {"horse_id": "hrs_17390790823", "horse": "Dark Tide Rising", "chance_pct": 18.0, "reason": "Trainer 3/13 in 14 days, won at trip, 5 lb below average weight."},
+    {"horse_id": "hrs_55392876", "horse": "Provision", "chance_pct": 18.0, "reason": "Lone front-runner, may get an uncontested lead; has won at this trip."},
+    {"horse_id": "hrs_52087609", "horse": "Sears Crossing", "chance_pct": 9.5, "reason": "Unplaced and faded badly (-7.0%) last time under a big weight."},
+    {"horse_id": "hrs_63357329", "horse": "Premier Tenor", "chance_pct": 4.5, "reason": "Recent figures 17 lb below mark; jumping mistakes and a pulled up."},
+    {"horse_id": "hrs_51491454", "horse": "Rose Warrior", "chance_pct": 5.0, "reason": "Won last two starts at this trip, though figures 12 lb below new mark."}
+  ], "checks": [
+    {"horse_id": "hrs_58931166", "horse": "Cotton Socks", "verdict": "SKIP", "reason": "Form figures below field average (best 99, 4 lb below) and lowest-rated of the principals."}
+  ]},
+  {"race_id": "rac_32308202550", "changes": [
+    {"horse_id": "hrs_30454564", "horse": "Calli Black", "chance_pct": 9.0, "reason": "Best figure 76, 11 lb below field average; winless in last five."},
+    {"horse_id": "hrs_39239851", "horse": "Henrysbrotherjack", "chance_pct": 5.5, "reason": "Pulled up last time out under 164 lb."},
+    {"horse_id": "hrs_33774671", "horse": "Grain Trade", "chance_pct": 13.5, "reason": "Jumping mistakes in 2 of last 5 and a fall; winless in last five."}
+  ], "checks": [
+    {"horse_id": "hrs_37096094", "horse": "Kally des Bruyeres", "verdict": "BET", "reason": "Won over course and similar trip last time with best figure 7 lb above field average; jumping record is the only caveat."}
+  ]},
+  {"race_id": "rac_32308204487", "changes": [
+    {"horse_id": "hrs_51557996", "horse": "Frost Moon", "chance_pct": 24.0, "reason": "Best figure 103, 17 lb above field average; figures 7 lb above mark; trainer 15/82."},
+    {"horse_id": "hrs_35337659", "horse": "After Many Days", "chance_pct": 14.0, "reason": "Lone front-runner likely to get an easy lead; first-time visor."},
+    {"horse_id": "hrs_34470653", "horse": "Casting Aspersions", "chance_pct": 4.5, "reason": "Returns from a 440-day absence carrying top weight."},
+    {"horse_id": "hrs_27371862", "horse": "Charlie My Boy", "chance_pct": 5.5, "reason": "Course winner at Huntingdon over further (25f) in November."},
+    {"horse_id": "hrs_29592892", "horse": "Celine Man", "chance_pct": 1.8, "reason": "Best figure 66, 20 lb below field average; pulled up in 2 of last 5."}
+  ], "checks": [
+    {"horse_id": "hrs_64621466", "horse": "Moi Mon Vieux", "verdict": "BET", "reason": "Figures 5 lb above mark, finished strongly (+5.9%) and consistent placings; light weight."}
+  ]}
+]}

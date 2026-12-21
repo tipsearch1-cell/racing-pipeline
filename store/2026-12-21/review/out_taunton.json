@@ -1,0 +1,54 @@
+{"meeting": "taunton", "races": [
+  {"race_id": "rac_32308206424", "changes": [
+    {"horse_id": "hrs_52495324", "horse": "Indulto Rouge", "chance_pct": 24.0, "reason": "Held-up style (led 8%) in a slow/tactical race where hold-up horses may struggle to close; only 2 runs in data."},
+    {"horse_id": "hrs_17394501817", "horse": "Sittin Ona Fortune", "chance_pct": 23.0, "reason": "Best figure 101 (5 lb above field) and trainer 4/14 in last 14 days."},
+    {"horse_id": "hrs_62876338", "horse": "Artaban", "chance_pct": 15.5, "reason": "Faded last run (finishing speed -2.8%), 11/15 at Warwick."},
+    {"horse_id": "hrs_62615070", "horse": "Mighty Zeus", "chance_pct": 8.0, "reason": "Returns from 279-day break and is a hold-up horse in a steady-paced race."},
+    {"horse_id": "hrs_60310768", "horse": "Massimass", "chance_pct": 0.6, "reason": "Trainer 0/31 last 14 days, 303-day break, faded last run."}
+  ], "checks": [
+    {"horse_id": "hrs_52495324", "horse": "Indulto Rouge", "verdict": "SKIP", "reason": "Hold-up runner facing a slow pace with no front-runner; model only 18.1% and form 4/13 last time."}
+  ]},
+  {"race_id": "rac_32308208361", "changes": [
+    {"horse_id": "hrs_31259193", "horse": "Nobody Told Me", "chance_pct": 17.5, "reason": "Recent figures 23 lb below current mark and best figure 14 lb below field average; jumping mistakes in 2 of last 5."},
+    {"horse_id": "hrs_52495198", "horse": "Knock Off Soxs", "chance_pct": 11.0, "reason": "247-day layoff and likely to be taken on for the lead."},
+    {"horse_id": "hrs_37702336", "horse": "Dirty Den", "chance_pct": 11.5, "reason": "Best figure 111 and hold-up style suits the contested strong pace."},
+    {"horse_id": "hrs_41378428", "horse": "Sioux Falls", "chance_pct": 7.0, "reason": "Trainer 0/31 last 14 days; best figure 12 lb below field average."},
+    {"horse_id": "hrs_38002573", "horse": "Walkadina", "chance_pct": 5.5, "reason": "Returns from 367-day absence with 163 lb."},
+    {"horse_id": "hrs_22871975", "horse": "Jaramillo", "chance_pct": 3.0, "reason": "OR 120 (8 lb above field), won at Hereford two runs back over similar trip."}
+  ], "checks": [
+    {"horse_id": "hrs_31259193", "horse": "Nobody Told Me", "verdict": "SKIP", "reason": "Wins came off figures 88-90, 23 lb below today's mark of 113 in a hotter race."}
+  ]},
+  {"race_id": "rac_32308210298", "changes": [
+    {"horse_id": "hrs_35335769", "horse": "Realta Liath", "chance_pct": 34.0, "reason": "Won last time with best figure in field (114, 11 lb above average); midfield style suits a contested pace."},
+    {"horse_id": "hrs_41052599", "horse": "Easy Love", "chance_pct": 19.0, "reason": "First run over fences, poor recent finishes, figures 6 lb below mark, and likely to be taken on for the lead."},
+    {"horse_id": "hrs_40095797", "horse": "Princess Keri", "chance_pct": 8.0, "reason": "Trainer 0/31 last 14 days and pulled up in 2 of last 5."}
+  ], "checks": [
+    {"horse_id": "hrs_35335769", "horse": "Realta Liath", "verdict": "BET", "reason": "In-form last-time winner with top figure and rating; no specific negative beyond weight."}
+  ]},
+  {"race_id": "rac_32308212235", "changes": [
+    {"horse_id": "hrs_50187837", "horse": "River Glance", "chance_pct": 27.0, "reason": "Best figure 71 is 4 lb below field average, winless in last five, jumping mistakes in 2 of last 5."},
+    {"horse_id": "hrs_34471843", "horse": "Mach Ten", "chance_pct": 19.0, "reason": "Won last time with figure 85 (10 lb above field) and finished strongly."},
+    {"horse_id": "hrs_37489753", "horse": "Giddyupadingdong", "chance_pct": 9.5, "reason": "Trainer 7/26 last 14 days and first-time cheekpieces."},
+    {"horse_id": "hrs_21686553", "horse": "Mr Zee", "chance_pct": 6.5, "reason": "Ninth last time, recent figures 8 lb below mark."},
+    {"horse_id": "hrs_40312321", "horse": "Saucats", "chance_pct": 3.8, "reason": "Recent figures 14 lb below current mark; trainer 0/8."},
+    {"horse_id": "hrs_42647864", "horse": "Arbitration", "chance_pct": 9.0, "reason": "Figures 6 lb below mark, carries 16 lb more than average, fell last time."}
+  ], "checks": []},
+  {"race_id": "rac_32308214172", "changes": [
+    {"horse_id": "hrs_27451879", "horse": "Bertie Wooster", "chance_pct": 21.5, "reason": "Best figure 99 (10 lb above field) and figures 4 lb above mark, looks well handicapped."},
+    {"horse_id": "hrs_41171725", "horse": "Bells of Ufford", "chance_pct": 16.5, "reason": "Best figure 81, 8 lb below field average; jumping mistakes in 2 of last 5."},
+    {"horse_id": "hrs_39959423", "horse": "Yorgunnabeplucky", "chance_pct": 8.5, "reason": "Pulled up last time and in 2 of last 4, trainer 0/31."},
+    {"horse_id": "hrs_49757855", "horse": "Catwalk Girl", "chance_pct": 8.0, "reason": "Trainer 0/21, top weight 15 lb above average, likely taken on for lead."},
+    {"horse_id": "hrs_34003025", "horse": "Edgewell", "chance_pct": 6.3, "reason": "Faded last run (-5.3%) and likely to be taken on for the lead."},
+    {"horse_id": "hrs_40591943", "horse": "Walkingtheline", "chance_pct": 5.8, "reason": "Finished strongly last time and hold-up style suits the contested pace."}
+  ], "checks": [
+    {"horse_id": "hrs_27451879", "horse": "Bertie Wooster", "verdict": "BET", "reason": "Top recent figure and well handicapped; prominent style avoids the four-way lead battle."}
+  ]},
+  {"race_id": "rac_32308216109", "changes": [
+    {"horse_id": "hrs_37275357", "horse": "Barafundle Bay", "chance_pct": 17.5, "reason": "Three straight wins, trainer 4/9, likely uncontested lone lead."},
+    {"horse_id": "hrs_24541391", "horse": "Colonial Empire", "chance_pct": 17.0, "reason": "First-time blinkers and best figure 94 (6 lb above field)."},
+    {"horse_id": "hrs_49578200", "horse": "Dalcassian Girl", "chance_pct": 11.5, "reason": "Best figure 73 and OR both 16 lb below field average."},
+    {"horse_id": "hrs_29735636", "horse": "Annie Express", "chance_pct": 14.5, "reason": "Best figure 97 (8 lb above field), has won at this trip or further."}
+  ], "checks": [
+    {"horse_id": "hrs_52896921", "horse": "Dublinofficecallin", "verdict": "BET", "reason": "Won last two with improving figures and has won at this trip; only concern is weight."}
+  ]}
+]}

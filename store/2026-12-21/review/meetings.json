@@ -1,0 +1,30 @@
+{
+ "musselburgh": {
+  "course": "Musselburgh",
+  "in": "/home/claude/racing-pipeline/store/2026-12-21/review/in_musselburgh.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-21/review/out_musselburgh.json",
+  "races": 7,
+  "checks": 4
+ },
+ "huntingdon": {
+  "course": "Huntingdon",
+  "in": "/home/claude/racing-pipeline/store/2026-12-21/review/in_huntingdon.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-21/review/out_huntingdon.json",
+  "races": 7,
+  "checks": 6
+ },
+ "taunton": {
+  "course": "Taunton",
+  "in": "/home/claude/racing-pipeline/store/2026-12-21/review/in_taunton.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-21/review/out_taunton.json",
+  "races": 6,
+  "checks": 5
+ },
+ "wolverhampton_aw": {
+  "course": "Wolverhampton (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-21/review/in_wolverhampton_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-21/review/out_wolverhampton_aw.json",
+  "races": 9,
+  "checks": 3
+ }
+}

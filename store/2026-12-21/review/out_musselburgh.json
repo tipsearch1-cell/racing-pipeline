@@ -1,0 +1,66 @@
+{"meeting": "musselburgh", "races": [
+  {"race_id": "rac_32308233542", "changes": [
+    {"horse_id": "hrs_37276232", "horse": "Neptunes Staircase", "chance_pct": 18.4, "reason": "First run over hurdles, only Flat form; held up in a race expected to be steadily run; model 10.0%"},
+    {"horse_id": "hrs_51185918", "horse": "Jeu de Maine", "chance_pct": 26.5, "reason": "Best recent figure 105, 9 lb above field average, and finished strongly last time (2nd at Hexham)"},
+    {"horse_id": "hrs_51024183", "horse": "Oor Wish", "chance_pct": 14.0, "reason": "Consistent recent placings (3rd, 3rd) and prominent style suits the expected steady pace"},
+    {"horse_id": "hrs_52709167", "horse": "Berkie", "chance_pct": 9.0, "reason": "Returns from a 589-day break"},
+    {"horse_id": "hrs_17397289756", "horse": "Idole des Carnette", "chance_pct": 9.5, "reason": "Returns from a 253-day break, no runs in data"},
+    {"horse_id": "hrs_50906254", "horse": "Arm's of An Angel", "chance_pct": 10.5, "reason": "Best figure 101, 5 lb above field average; model 15.2%"},
+    {"horse_id": "hrs_60722550", "horse": "Highland Laddie", "chance_pct": 0.9, "reason": "Faded last time (13/15), 340-day break, held up into a steady pace"},
+    {"horse_id": "hrs_61615022", "horse": "Ellistrin Jarla", "chance_pct": 0.3, "reason": "Unseated on hurdles debut, poor placings, trainer 0/8 in 14 days"}
+  ], "checks": [
+    {"horse_id": "hrs_37276232", "horse": "Neptunes Staircase", "verdict": "SKIP", "reason": "Hurdles debut with only Flat form and a hold-up style into an expected steady pace"}
+  ]},
+  {"race_id": "rac_32308235479", "changes": [
+    {"horse_id": "hrs_40920418", "horse": "Karma de Cotte", "chance_pct": 20.5, "reason": "Only one good run in three (9th, 6th before the win); jumping mistakes in 2 of last 5; model 12.9%"},
+    {"horse_id": "hrs_46850888", "horse": "Linalene", "chance_pct": 9.5, "reason": "Recent figures 6 lb below current mark; jumping mistakes in 2 of last 4"},
+    {"horse_id": "hrs_35054866", "horse": "Fairly Fulling", "chance_pct": 9.0, "reason": "Best figure 8 lb below field average; held up into an expected steady pace"},
+    {"horse_id": "hrs_45982223", "horse": "Walk On Son", "chance_pct": 8.0, "reason": "Figures 8 lb below field average; recent unseat and pulled up, jumping mistakes"},
+    {"horse_id": "hrs_32499971", "horse": "Rauzan", "chance_pct": 5.5, "reason": "Poor recent runs, 13th of 16 last time"},
+    {"horse_id": "hrs_61911157", "horse": "Downtown Nashville", "chance_pct": 3.5, "reason": "Consistent placings (2nd last time), has run over the trip; model 11.5%"},
+    {"horse_id": "hrs_55210701", "horse": "Shooting", "chance_pct": 0.7, "reason": "Pulled up in last three runs"}
+  ], "checks": [
+    {"horse_id": "hrs_57223124", "horse": "Knighton", "verdict": "BET", "reason": "Won last time with best figure 103 (7 lb above average), finished strongly, model 24.6% agrees with the market"}
+  ]},
+  {"race_id": "rac_32308237416", "changes": [
+    {"horse_id": "hrs_34746593", "horse": "Parish Star", "chance_pct": 32.0, "reason": "Only chase figure 77 is 9 lb below field average; 6th last time"},
+    {"horse_id": "hrs_24373006", "horse": "Getaway Master", "chance_pct": 15.5, "reason": "First run over fences; best figure 4 lb below field average"},
+    {"horse_id": "hrs_37096003", "horse": "Blue du Neuf", "chance_pct": 12.5, "reason": "74-day absence; jumping mistakes in 3 of last 5 plus a fall/unseat and pulled up"},
+    {"horse_id": "hrs_40225178", "horse": "The Brave Guy", "chance_pct": 13.5, "reason": "First run over fences and faded last time, partly offset by first-time cheekpieces and best figure 95"},
+    {"horse_id": "hrs_17393085423", "horse": "Lecanvey Lady", "chance_pct": 12.5, "reason": "Recent figures 6 lb above current mark (well handicapped), though first run over fences"},
+    {"horse_id": "hrs_28903826", "horse": "Slievehill", "chance_pct": 3.3, "reason": "Only habitual front-runner, may get an uncontested lead, first-time cheekpieces; model 13.5%"}
+  ], "checks": []},
+  {"race_id": "rac_32308239353", "changes": [
+    {"horse_id": "hrs_24228603", "horse": "Billable Grant", "chance_pct": 20.5, "reason": "Best figure 86, 7 lb below field average despite good placings"},
+    {"horse_id": "hrs_47345312", "horse": "U S Marshall", "chance_pct": 16.5, "reason": "Prominent style suits expected steady pace; model 24.1%; pulled up last time limits the rise"},
+    {"horse_id": "hrs_46850832", "horse": "Gonnino", "chance_pct": 12.5, "reason": "44-day break leaves fitness a question; figures 6 lb below field average"},
+    {"horse_id": "hrs_29622495", "horse": "Lunar Contact", "chance_pct": 2.0, "reason": "Unseated in 2 of last 4 jumps runs; 10th of 14 last time"}
+  ], "checks": [
+    {"horse_id": "hrs_35335797", "horse": "Forged Well", "verdict": "BET", "reason": "Best recent figure 103 is 10 lb above field average and top-rated; no specific reason to doubt"}
+  ]},
+  {"race_id": "rac_32308241290", "changes": [
+    {"horse_id": "hrs_32030768", "horse": "Always Busy", "chance_pct": 29.0, "reason": "Jumping mistakes in 3 of last 5 plus a fall; quick return after 7 days; model 10.3%"},
+    {"horse_id": "hrs_48247612", "horse": "Dearkeithandkaty", "chance_pct": 11.5, "reason": "Trainer 0 wins from 31 runs in last 14 days"},
+    {"horse_id": "hrs_35243467", "horse": "Meetmeinthemorning", "chance_pct": 3.6, "reason": "Returns from a 390-day break"},
+    {"horse_id": "hrs_45630025", "horse": "Kahavari", "chance_pct": 4.6, "reason": "Best figure 111 above field average, first-time hood/tongue strap; held up into steady pace caps the rise"},
+    {"horse_id": "hrs_23380147", "horse": "Trac", "chance_pct": 1.8, "reason": "Pulled up last time, form tailed off"}
+  ], "checks": []},
+  {"race_id": "rac_32308243227", "changes": [
+    {"horse_id": "hrs_29735762", "horse": "Making Headway", "chance_pct": 11.0, "reason": "Returns from a 983-day absence"},
+    {"horse_id": "hrs_27237287", "horse": "Ginger Mail", "chance_pct": 7.0, "reason": "Refused last time, pulled up three back; aged 10"},
+    {"horse_id": "hrs_59551338", "horse": "Dream's Ka", "chance_pct": 5.5, "reason": "Figure 115 two runs back, two wins in last six, prominent style suits steady pace; model 16.3%"},
+    {"horse_id": "hrs_44264458", "horse": "Wendrock", "chance_pct": 3.2, "reason": "143-day break and faded badly last time (-10.3%)"},
+    {"horse_id": "hrs_33375090", "horse": "Highwind", "chance_pct": 1.2, "reason": "First run over hurdles, faded last time, unplaced last two"}
+  ], "checks": []},
+  {"race_id": "rac_32308245164", "changes": [
+    {"horse_id": "hrs_62645541", "horse": "Falconella", "chance_pct": 16.5, "reason": "Trainer 0/8 in 14 days, held up into expected steady pace, still a maiden after two 4ths; model 9.4%"},
+    {"horse_id": "hrs_17397290799", "horse": "Desert Boy", "chance_pct": 15.0, "reason": "Fell on only start and returns from a 240-day break"},
+    {"horse_id": "hrs_63203462", "horse": "Jimmy The Jet", "chance_pct": 17.5, "reason": "Best figure 107, 5 lb above field average, and finished strongly when 2nd last time"},
+    {"horse_id": "hrs_17393786319", "horse": "Saint de Gemix", "chance_pct": 8.5, "reason": "Best figure 97, 5 lb below field average"},
+    {"horse_id": "hrs_63323722", "horse": "Carlungie", "chance_pct": 3.0, "reason": "Returns from a 254-day break, held up into steady pace"},
+    {"horse_id": "hrs_17397293928", "horse": "Learn To Fly", "chance_pct": 2.2, "reason": "Debutant for a trainer 0/8 in last 14 days"},
+    {"horse_id": "hrs_57255688", "horse": "Ponteland", "chance_pct": 1.8, "reason": "Returns from a 447-day absence after a 7th"}
+  ], "checks": [
+    {"horse_id": "hrs_62645541", "horse": "Falconella", "verdict": "SKIP", "reason": "Trainer 0/8 in 14 days and hold-up style into an expected steady pace; model 9.4% well below market"}
+  ]}
+]}
