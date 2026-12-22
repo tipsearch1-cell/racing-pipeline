@@ -1,0 +1,7 @@
+OffUK,StartTimeUTC,Course,SelectionName,Code,Source,MorningMedian,MinPrice,BestPrice9am,Matchbook9am,ReviewerChancePct,MarketChancePct,Reason,Status
+13:30,2026-12-22T13:30:00+00:00,Lingfield,Shallow Bowles,Jumps,reviewer BET flag,34.0,33.33,55.0,55.0,3.0,2.12,"OR 105, 6lb above field average, and trainer 2/10 last 14 days",PAPER - value flag (cut from bot from 27 Nov)
+13:45,2026-12-22T13:45:00+00:00,Sedgefield,Ez Tiger,Jumps,reviewer BET flag,17.0,14.29,19.0,19.0,7.0,5.12,"Consistent recent figures (100, 98, 100), second last time 11 days ago; model 20.7% (tempered by trainer 0/10 and 168 lb)",PAPER - value flag (cut from bot from 27 Nov)
+17:00,2026-12-22T17:00:00+00:00,Wolverhampton (AW),Rajapour,Flat,reviewer BET flag,21.0,18.18,22.0,22.0,5.5,4.28,Best figure 89 is 13 lb above field average and recent figures 5 lb above mark.,PAPER - value flag (cut from bot from 27 Nov)
+17:00,2026-12-22T17:00:00+00:00,Wolverhampton (AW),Barachiel,Flat,CHECK verdict BET,3.0,2.85,3.15,3.15,32.0,28.84,"Lone leader in form at course and trip, looks well handicapped; no specific reason to doubt.",BOT FILE
+18:00,2026-12-22T18:00:00+00:00,Wolverhampton (AW),Macanudo,Flat,CHECK verdict BET,4.33,4.11,4.4,4.4,22.0,21.07,Well handicapped on recent figures and consistently in the frame; no specific reason to doubt.,BOT FILE
+20:00,2026-12-22T20:00:00+00:00,Wolverhampton (AW),A Lott of Kane,Flat,CHECK verdict BET,3.25,3.09,3.8,3.8,26.0,25.35,Consistent recent form at course and trip; no specific reason to doubt.,BOT FILE

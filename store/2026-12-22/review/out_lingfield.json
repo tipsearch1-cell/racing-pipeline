@@ -1,0 +1,39 @@
+{"meeting": "lingfield", "races": [
+  {"race_id": "rac_32308295526", "changes": [], "checks": []},
+  {"race_id": "rac_32308291652", "changes": [
+    {"horse_id": "hrs_29622061", "horse": "In Limbo", "chance_pct": 27.0, "reason": "Recent figures 100-103 trail Touquet (107) and The Bellhop (112); 162lb and one win in last five per comment"},
+    {"horse_id": "hrs_37987957", "horse": "Touquet", "chance_pct": 33.0, "reason": "Pace: lone habitual front-runner may get uncontested lead; best recent fig 107 and has won at trip"},
+    {"horse_id": "hrs_50188033", "horse": "Just Forty", "chance_pct": 4.5, "reason": "Best fig 85, 17lb below field; pulled up in 2 of last 3; faded last time"}
+  ], "checks": []},
+  {"race_id": "rac_32308293589", "changes": [
+    {"horse_id": "hrs_62393863", "horse": "Madam To You", "chance_pct": 27.0, "reason": "Trainer 0 wins from 8 in last 14 days; only one run in data"},
+    {"horse_id": "hrs_62645527", "horse": "St Marys Wantage", "chance_pct": 15.5, "reason": "Trainer 6/23 (26%) last 14 days; finished strongly (+2.3%) when third last time"},
+    {"horse_id": "hrs_17394533107", "horse": "Miss Spec", "chance_pct": 10.0, "reason": "First run over hurdles; best fig 97, 4lb below field average"},
+    {"horse_id": "hrs_51650095", "horse": "Shallow Bowles", "chance_pct": 3.0, "reason": "OR 105, 6lb above field average, and trainer 2/10 last 14 days"}
+  ], "checks": []},
+  {"race_id": "rac_32308297463", "changes": [
+    {"horse_id": "hrs_38579387", "horse": "Catch Catchfire", "chance_pct": 16.0, "reason": "Ninth last time, pulled up in 2 of last 4, jumping mistakes, OR 9lb below field average"},
+    {"horse_id": "hrs_42847455", "horse": "Karnaval Point", "chance_pct": 11.5, "reason": "Best recent fig 120 and OR 121 both 5lb above field average; good recent placings"},
+    {"horse_id": "hrs_28891597", "horse": "My Gift To You", "chance_pct": 10.0, "reason": "Has won at this trip or further; prominent runner suits slow pace; good recent placings"}
+  ], "checks": [
+    {"horse_id": "hrs_38579387", "horse": "Catch Catchfire", "verdict": "SKIP", "reason": "Card calls him hard to fancy: 9th last time, two pulled-ups before, jumping errors"}
+  ]},
+  {"race_id": "rac_32308299400", "changes": [
+    {"horse_id": "hrs_47098807", "horse": "Pop's Folly", "chance_pct": 18.0, "reason": "Pulled up in 2 of 3 runs before last win; jumping mistakes in 2 of last 5; carries 5lb more than average"},
+    {"horse_id": "hrs_50187809", "horse": "Le Galli Bier", "chance_pct": 20.0, "reason": "Best recent fig 100, 14lb above field average; consistent placings over trip and going"},
+    {"horse_id": "hrs_48853735", "horse": "Gorcombe And Wise", "chance_pct": 13.0, "reason": "299-day absence, yard 0/20 last 14 days, first run over fences"},
+    {"horse_id": "hrs_412694884", "horse": "Jukebox Joker", "chance_pct": 10.0, "reason": "Trainer 0/33 last 14 days; first run over fences; best fig 5lb below field"},
+    {"horse_id": "hrs_61171838", "horse": "Wings of Arion", "chance_pct": 5.0, "reason": "Best recent fig 68, 18lb below field; looks high in weights; faded last time"}
+  ], "checks": [
+    {"horse_id": "hrs_47098807", "horse": "Pop's Folly", "verdict": "SKIP", "reason": "Consistency risk flagged: pulled up in 2 of last 5 with jumping mistakes; only win fig 88"}
+  ]},
+  {"race_id": "rac_32308301337", "changes": [
+    {"horse_id": "hrs_51988937", "horse": "Glance of Glory", "chance_pct": 27.0, "reason": "Won last time 9 days ago, best fig 108 and finished strongly (+4.4%)"},
+    {"horse_id": "hrs_34637813", "horse": "Ami Bondhu", "chance_pct": 12.0, "reason": "Best fig 89, 11lb below field; recent figures 6lb below current mark"}
+  ], "checks": []},
+  {"race_id": "rac_32308303274", "changes": [
+    {"horse_id": "hrs_56559321", "horse": "Emerald Tir", "chance_pct": 52.0, "reason": "Held-up runner in a race with steady gallop expected, hard to close from off the pace"},
+    {"horse_id": "hrs_51866437", "horse": "Laurier des Obeaux", "chance_pct": 11.0, "reason": "Faded last time (-5.3%), 8th; held up in slow-pace race; 7lb more than average"},
+    {"horse_id": "hrs_57909628", "horse": "Don't Rein Me In", "chance_pct": 7.5, "reason": "Trainer 2/8 (25%) last 14 days; finished strongly (+2.0%) last time"}
+  ], "checks": []}
+]}

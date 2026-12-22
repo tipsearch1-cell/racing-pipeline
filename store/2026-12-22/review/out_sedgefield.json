@@ -1,0 +1,45 @@
+{"meeting": "sedgefield", "races": [
+  {"race_id": "rac_32308305211", "changes": [
+    {"horse_id": "hrs_59186323", "horse": "Myluckymaker", "chance_pct": 35.0, "reason": "Lone leader, may get an uncontested lead; trainer 2/8 in 14 days; model 40.1%"},
+    {"horse_id": "hrs_64388695", "horse": "Mysterland", "chance_pct": 31.0, "reason": "Trainer 5/14 (36%) last 14 days, won last two, finished strongly, has won at this trip"},
+    {"horse_id": "hrs_59491810", "horse": "Mhordart", "chance_pct": 6.5, "reason": "Best recent figure 111, 7 lb above field average, second last time"},
+    {"horse_id": "hrs_17395447818", "horse": "Doagh", "chance_pct": 1.0, "reason": "Last of 5 last time, faded (-3.6%), figure 94 is 10 lb below field average"}
+  ], "checks": []},
+  {"race_id": "rac_32308307148", "changes": [
+    {"horse_id": "hrs_59025540", "horse": "Popton Point", "chance_pct": 53.5, "reason": "Prominent racer in a slow/tactical race; finished strongly when second last time (fig 107)"},
+    {"horse_id": "hrs_17393906264", "horse": "Junior Minister", "chance_pct": 36.0, "reason": "First run over hurdles, lightly raced, fifth last time"},
+    {"horse_id": "hrs_62425188", "horse": "Close House", "chance_pct": 8.5, "reason": "Fell last time out at Kelso; three-time third in form figures"}
+  ], "checks": []},
+  {"race_id": "rac_32308309085", "changes": [
+    {"horse_id": "hrs_40186419", "horse": "Doctor Blue", "chance_pct": 17.5, "reason": "Pulled up last time, 74-day absence, first run over fences, trainer 0/5 last 14 days, top weight 168 lb"},
+    {"horse_id": "hrs_47684994", "horse": "Away For The Night", "chance_pct": 22.0, "reason": "Three wins in last five, won last time finishing strongly (fig 108); model 29.5%"},
+    {"horse_id": "hrs_50188915", "horse": "Lewisham Grove", "chance_pct": 13.0, "reason": "Sixth last time, jumping mistakes in 3 of last 4, first run over fences, 165 lb"}
+  ], "checks": []},
+  {"race_id": "rac_32308311022", "changes": [
+    {"horse_id": "hrs_17393195981", "horse": "Shah", "chance_pct": 13.0, "reason": "Seventh in each of last three, OR 81 is 14 lb below field average, model only 5.1%"},
+    {"horse_id": "hrs_22607284", "horse": "Inca Prince", "chance_pct": 12.5, "reason": "Returns from a 310-day break, lightly raced"},
+    {"horse_id": "hrs_37774513", "horse": "Zenato", "chance_pct": 9.0, "reason": "Pulled up in 2 of last 3, carries 164 lb"},
+    {"horse_id": "hrs_24141264", "horse": "Ez Tiger", "chance_pct": 7.0, "reason": "Consistent recent figures (100, 98, 100), second last time 11 days ago; model 20.7% (tempered by trainer 0/10 and 168 lb)"}
+  ], "checks": [
+    {"horse_id": "hrs_17393195981", "horse": "Shah", "verdict": "SKIP", "reason": "Three straight seventh-place finishes and rated 14 lb below field average; model 5.1% vs market 19.4%"}
+  ]},
+  {"race_id": "rac_32308312959", "changes": [
+    {"horse_id": "hrs_59367203", "horse": "Yourcardismarked", "chance_pct": 36.0, "reason": "First run over fences with jumping mistakes in 2 of last 5; model 22.2%"},
+    {"horse_id": "hrs_52741367", "horse": "Alidam", "chance_pct": 26.0, "reason": "Won last time over fences at Sedgefield, finished strongly, best figure 7 lb above field"},
+    {"horse_id": "hrs_30541329", "horse": "Applejack Poet", "chance_pct": 15.0, "reason": "Lone leader, may get an uncontested lead; won over course two starts back"},
+    {"horse_id": "hrs_24555363", "horse": "Huit Reflets", "chance_pct": 14.0, "reason": "Recent figures 5 lb above current mark (well handicapped); model 21.4%"}
+  ], "checks": []},
+  {"race_id": "rac_32308314896", "changes": [
+    {"horse_id": "hrs_29212890", "horse": "Natural Ability", "chance_pct": 16.0, "reason": "Won last time at Sedgefield, best figure 87 is 7 lb above field average"},
+    {"horse_id": "hrs_50036413", "horse": "Rupert The Prince", "chance_pct": 5.0, "reason": "Recent figures 15 lb below current mark; eighth last time"},
+    {"horse_id": "hrs_40205879", "horse": "Farmer Jimmy", "chance_pct": 5.5, "reason": "Returns from a 270-day break"},
+    {"horse_id": "hrs_40553499", "horse": "Dramatic License", "chance_pct": 2.4, "reason": "Faded last time (-8.9%), poor recent finishes, pulled up in 2 of last 5"}
+  ], "checks": []},
+  {"race_id": "rac_32308316833", "changes": [
+    {"horse_id": "hrs_17395397754", "horse": "Sarah's Sister", "chance_pct": 31.0, "reason": "Only seventh of ten last time; model 5.1% (though figure 105 is best in field)"},
+    {"horse_id": "hrs_17395667891", "horse": "Slainte Mo Chara", "chance_pct": 9.5, "reason": "Hold-up runner in a race with a steady pace expected"},
+    {"horse_id": "hrs_64522941", "horse": "Chiquita Milano", "chance_pct": 7.0, "reason": "Eighth last time after 50-day absence, held up in a steady-pace race, figure 5 lb below field"},
+    {"horse_id": "hrs_17395167251", "horse": "Betsy Bluesky", "chance_pct": 1.5, "reason": "Fifth last time, figure 6 lb below field, trainer 0/8 last 14 days"},
+    {"horse_id": "hrs_17391470859", "horse": "Grey Day", "chance_pct": 1.6, "reason": "Eighth of nine last time, returns from a 116-day break, held up in a steady-pace race"}
+  ], "checks": []}
+]}

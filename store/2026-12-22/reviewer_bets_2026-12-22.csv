@@ -1,0 +1,4 @@
+Provider,SelectionName,MarketType,StartTime,BetType,MinPrice,BSP,Course,OffUK,Code,MorningMedian
+Frankie,Barachiel,WIN,2026-12-22 17:00:00,BACK,2.85,false,Wolverhampton (AW),17:00,Flat,3.0
+Frankie,Macanudo,WIN,2026-12-22 18:00:00,BACK,4.11,false,Wolverhampton (AW),18:00,Flat,4.33
+Frankie,A Lott of Kane,WIN,2026-12-22 20:00:00,BACK,3.09,false,Wolverhampton (AW),20:00,Flat,3.25

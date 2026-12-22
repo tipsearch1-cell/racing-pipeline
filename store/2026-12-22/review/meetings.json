@@ -1,0 +1,23 @@
+{
+ "sedgefield": {
+  "course": "Sedgefield",
+  "in": "/home/claude/racing-pipeline/store/2026-12-22/review/in_sedgefield.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-22/review/out_sedgefield.json",
+  "races": 7,
+  "checks": 1
+ },
+ "lingfield": {
+  "course": "Lingfield",
+  "in": "/home/claude/racing-pipeline/store/2026-12-22/review/in_lingfield.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-22/review/out_lingfield.json",
+  "races": 7,
+  "checks": 2
+ },
+ "wolverhampton_aw": {
+  "course": "Wolverhampton (AW)",
+  "in": "/home/claude/racing-pipeline/store/2026-12-22/review/in_wolverhampton_aw.md",
+  "out": "/home/claude/racing-pipeline/store/2026-12-22/review/out_wolverhampton_aw.json",
+  "races": 9,
+  "checks": 4
+ }
+}

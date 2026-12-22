@@ -1,0 +1,77 @@
+{"meeting": "wolverhampton_aw", "races": [
+  {"race_id": "rac_32308318770", "changes": [
+    {"horse_id": "hrs_64072246", "horse": "Why Not Win", "chance_pct": 26.0, "reason": "Returns from 237-day break off one run, held up into a likely steady pace."},
+    {"horse_id": "hrs_56219394", "horse": "Sergei Breeze", "chance_pct": 31.0, "reason": "Best figure 77 is 14 lb above field average, consistent placings, first-time cheekpieces, prominent style suits slow pace."},
+    {"horse_id": "hrs_17396177918", "horse": "Provencal", "chance_pct": 13.0, "reason": "Only figure 53 is 10 lb below field average and held-up style faces a steady pace."},
+    {"horse_id": "hrs_57471085", "horse": "Fridaysman", "chance_pct": 2.2, "reason": "AW figure 71 is 8 lb above field average."},
+    {"horse_id": "hrs_51124843", "horse": "Last Man Standing", "chance_pct": 1.6, "reason": "AW figure 72 is 9 lb above field average."}
+  ], "checks": []},
+  {"race_id": "rac_32308320707", "changes": [
+    {"horse_id": "hrs_49695086", "horse": "Barachiel", "chance_pct": 32.0, "reason": "Lone leader likely to get easy lead; won last time, recent figures 5 lb above mark at course and trip."},
+    {"horse_id": "hrs_25795280", "horse": "Brasil Power", "chance_pct": 14.5, "reason": "Poor recent finishing positions (form 909806) with declining figures, top weight."},
+    {"horse_id": "hrs_51186842", "horse": "Liam Mera Kai", "chance_pct": 8.5, "reason": "Recent figures 20 lb below current mark; 57 days off."},
+    {"horse_id": "hrs_48499318", "horse": "The Resdev Tyke", "chance_pct": 12.0, "reason": "Won last time with best figure 84, 8 lb above field average, progressive form 221."},
+    {"horse_id": "hrs_23324980", "horse": "Way of Life", "chance_pct": 7.0, "reason": "Returns from 143-day absence after a sixth."},
+    {"horse_id": "hrs_31518613", "horse": "Rajapour", "chance_pct": 5.5, "reason": "Best figure 89 is 13 lb above field average and recent figures 5 lb above mark."}
+  ], "checks": [
+    {"horse_id": "hrs_49695086", "horse": "Barachiel", "verdict": "BET", "reason": "Lone leader in form at course and trip, looks well handicapped; no specific reason to doubt."}
+  ]},
+  {"race_id": "rac_32308322644", "changes": [
+    {"horse_id": "hrs_55516034", "horse": "Samra Green", "chance_pct": 38.5, "reason": "Last-time-out winner 8 days ago, trainer 5/11 last 14 days, best figure 8 lb above field."},
+    {"horse_id": "hrs_52205188", "horse": "Al Durry", "chance_pct": 20.0, "reason": "221-day absence, unplaced and faded last time out."},
+    {"horse_id": "hrs_50282155", "horse": "Sibling Rivelry", "chance_pct": 13.0, "reason": "Held up into a likely steady pace."},
+    {"horse_id": "hrs_56591052", "horse": "Melody de Vega", "chance_pct": 12.0, "reason": "73-day absence after finishing last of 11 last time."},
+    {"horse_id": "hrs_64460249", "horse": "Lunella", "chance_pct": 10.5, "reason": "Best figure 66 is 8 lb below field average; winless in last six."}
+  ], "checks": []},
+  {"race_id": "rac_32308520218", "changes": [
+    {"horse_id": "hrs_35767543", "horse": "Macanudo", "chance_pct": 22.0, "reason": "Recent figures 6 lb above mark and consistently placed."},
+    {"horse_id": "hrs_21686462", "horse": "Monsieur Patat", "chance_pct": 14.5, "reason": "Trainer 0/10 last 14 days, aged 9, fifth last time."},
+    {"horse_id": "hrs_58380287", "horse": "Fuseboard", "chance_pct": 12.0, "reason": "Last figure 33 is 30 lb below mark and faded, partly offset by likely uncontested lead."},
+    {"horse_id": "hrs_54337367", "horse": "Guernsey Angel", "chance_pct": 7.0, "reason": "80-day break and trainer 0/8 last 14 days."},
+    {"horse_id": "hrs_37275420", "horse": "King of Charm", "chance_pct": 2.4, "reason": "Poor recent positions, figures 9 lb below field, held up at a track that disfavours it."}
+  ], "checks": [
+    {"horse_id": "hrs_35767543", "horse": "Macanudo", "verdict": "BET", "reason": "Well handicapped on recent figures and consistently in the frame; no specific reason to doubt."}
+  ]},
+  {"race_id": "rac_32308324581", "changes": [
+    {"horse_id": "hrs_53294423", "horse": "Dark Mandate", "chance_pct": 40.0, "reason": "Comment flags quick 5-day turnaround with 132 lb as main risk; model 26.4%."},
+    {"horse_id": "hrs_45475612", "horse": "Present Times", "chance_pct": 13.0, "reason": "256-day break and held-up style disfavoured over 6f here."},
+    {"horse_id": "hrs_42042126", "horse": "HK Fourteen", "chance_pct": 11.0, "reason": "First-time tongue strap and blinkers; trainer 5/51 recently."},
+    {"horse_id": "hrs_26088307", "horse": "Evocative Spark", "chance_pct": 7.5, "reason": "Best figure 68 is 9 lb above field average, recent figures 4 lb above mark."},
+    {"horse_id": "hrs_53211648", "horse": "Surgeon Commander", "chance_pct": 4.0, "reason": "Likely uncontested lead and first-time cheekpieces, though trainer 0/10."},
+    {"horse_id": "hrs_49143696", "horse": "Nzuri", "chance_pct": 2.5, "reason": "Recent figures 11 lb below mark, trainer 0/8 last 14 days."}
+  ], "checks": []},
+  {"race_id": "rac_32308326518", "changes": [
+    {"horse_id": "hrs_40919753", "horse": "American Style", "chance_pct": 27.5, "reason": "95-day layoff after an eighth last time out."},
+    {"horse_id": "hrs_41782391", "horse": "Artagnan", "chance_pct": 23.0, "reason": "Winless in six, held up at a course where hold-up horses win 0.7x their share at 6f."},
+    {"horse_id": "hrs_39961831", "horse": "Yes I'm Mali", "chance_pct": 18.0, "reason": "Best figure 85 is 14 lb above field average, 81 last time."},
+    {"horse_id": "hrs_56065968", "horse": "Archer Royal", "chance_pct": 12.5, "reason": "Form -70850, 13th of 14 last time, 71 days off, held-up style disfavoured here."},
+    {"horse_id": "hrs_54242636", "horse": "Akirra", "chance_pct": 2.6, "reason": "Lone leader may get an easy lead."},
+    {"horse_id": "hrs_35039599", "horse": "Tarkhan", "chance_pct": 2.0, "reason": "Recent figures 12 lb below mark, poor finishing positions."}
+  ], "checks": []},
+  {"race_id": "rac_32308328455", "changes": [
+    {"horse_id": "hrs_60752741", "horse": "Knowledge", "chance_pct": 20.5, "reason": "Held up from widest draw 9 into a likely steady pace; model only 12.6%."},
+    {"horse_id": "hrs_36428126", "horse": "Stratocracy", "chance_pct": 11.0, "reason": "109-day absence, faded last time, trainer 0/8, held up into steady pace."},
+    {"horse_id": "hrs_37276246", "horse": "Giorgio M", "chance_pct": 12.5, "reason": "Prominent racer suits slow pace; recent form 1-2-2."},
+    {"horse_id": "hrs_31919636", "horse": "City Cyclone", "chance_pct": 6.0, "reason": "No better than fifth since winning six back; held up into steady pace."}
+  ], "checks": [
+    {"horse_id": "hrs_60752741", "horse": "Knowledge", "verdict": "SKIP", "reason": "Hold-up runner drawn 9 with steady pace expected, hard to close from off the pace."}
+  ]},
+  {"race_id": "rac_32308330392", "changes": [
+    {"horse_id": "hrs_56406784", "horse": "A Lott of Kane", "chance_pct": 26.0, "reason": "Cracking form, two seconds, figure 63 4 lb above field, front-running style."},
+    {"horse_id": "hrs_24593625", "horse": "Showtime Mahomes", "chance_pct": 18.5, "reason": "Recent figures 7 lb above mark, runner-up 8 days ago over course and distance."},
+    {"horse_id": "hrs_53181527", "horse": "Harry Mole", "chance_pct": 10.5, "reason": "Best figure 48 is 11 lb below field average; unplaced last time."},
+    {"horse_id": "hrs_60279968", "horse": "Mayflyer", "chance_pct": 6.5, "reason": "Recent figures 8 lb above current mark."},
+    {"horse_id": "hrs_36527981", "horse": "Midnight Call", "chance_pct": 6.0, "reason": "Below best lately (8th, 9th) and faded last time."},
+    {"horse_id": "hrs_52418114", "horse": "Ellie's de Vega", "chance_pct": 4.0, "reason": "Trainer 0/15 last 14 days, wide draw 11."},
+    {"horse_id": "hrs_53390393", "horse": "Enjoy The Night", "chance_pct": 2.0, "reason": "95-day break and faded last time."}
+  ], "checks": [
+    {"horse_id": "hrs_56406784", "horse": "A Lott of Kane", "verdict": "BET", "reason": "Consistent recent form at course and trip; no specific reason to doubt."}
+  ]},
+  {"race_id": "rac_32308332329", "changes": [
+    {"horse_id": "hrs_46077367", "horse": "Tassarolo", "chance_pct": 27.0, "reason": "85 days off, winless in six with fourths; model only 12.7%."},
+    {"horse_id": "hrs_45126039", "horse": "Stitching Wheel", "chance_pct": 19.0, "reason": "Won last time over 2m and trainer 7/45 last 14 days."},
+    {"horse_id": "hrs_41304746", "horse": "Pappa Louis", "chance_pct": 16.0, "reason": "Best figure 63 is 16 lb above field average, prominent style suits steady pace."},
+    {"horse_id": "hrs_53960179", "horse": "Spooky Wooky", "chance_pct": 11.5, "reason": "First-time tongue strap and blinkers, prominent racer suits slow pace."},
+    {"horse_id": "hrs_37164218", "horse": "Sneaky Blinder", "chance_pct": 3.7, "reason": "Recent figures 15 lb below mark, best figure 10 lb below field."}
+  ], "checks": []}
+]}
