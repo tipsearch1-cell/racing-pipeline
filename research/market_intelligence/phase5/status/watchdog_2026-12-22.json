@@ -1,0 +1,9 @@
+{
+ "day": "2026-12-22",
+ "checked_utc": "2026-12-22T10:23:49Z",
+ "files_present": ["store/2026-12-22/sealed_card.json.gz", "phase5/components.json.gz", "phase5/pred_0900.json.gz", "phase5/stamps (1 file)", "phase5/snapshots/E (1 file)"],
+ "files_missing": [],
+ "verify": {"ok": true, "archive_integrity_failures": 0, "frozen_model_sha256_ok": true, "races": 23, "eligible_0900": 23, "confirmatory_settled": 0, "timestamp_violations": 0, "mapping_errors": 0, "model_hash_discrepancies": 0, "missing_E": 0, "missing_M": 0, "duplicate_snapshots": 0},
+ "build_chain": "intact",
+ "build_chain_detail": "23 Dec 08:35 racing build enabled (next run 2026-12-23T08:35Z); 21:00 evening snapshot and watchdog recurring tasks enabled"
+}
