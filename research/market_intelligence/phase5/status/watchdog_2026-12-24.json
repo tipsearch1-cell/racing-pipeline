@@ -1,0 +1,19 @@
+{
+  "day": "2026-12-24",
+  "checked_utc": "2026-12-24T10:24:18Z",
+  "blank_day": true,
+  "note": "24 Dec (Christmas Eve) is a blank GB/IRE racing day (per the 24 Dec build note); no card, so no seal/build/forward-test files are expected. Evening snapshot on 23 Dec logged an empty response. Local clone was on a detached HEAD; reset main to origin/main (3f70362) before checking.",
+  "files_present": [],
+  "files_missing": [
+    "store/2026-12-24/sealed_card.json.gz",
+    "archive_data/2026-12-24/phase5/components.json.gz",
+    "archive_data/2026-12-24/phase5/pred_0900.json.gz",
+    "archive_data/2026-12-24/phase5/stamps/*.json.gz",
+    "archive_data/2026-12-24/phase5/snapshots/E/"
+  ],
+  "verify": {"ok": true, "archive_integrity_failures": 0, "frozen_model_sha256_ok": true, "races": 0, "eligible_0900": 0, "confirmatory_settled": 0, "timestamp_violations": 0, "mapping_errors": 0, "model_hash_discrepancies": 0, "missing_E": 1, "missing_M": 1, "duplicate_snapshots": 0},
+  "build_chain": "intact",
+  "build_chain_detail": "25 Dec 08:35 racing build (trig_0126M4JXQMoxnRxJdgujvKSN) enabled, run_once_at 2026-12-25T08:35Z; its prompt carries a blank-day note (25 Dec card empty when checked) and will schedule the 26 Dec build; recurring 21:00 evening snapshot and watchdog enabled",
+  "build_published_today": false,
+  "build_published_reason": "blank day - nothing to publish (expected)"
+}
