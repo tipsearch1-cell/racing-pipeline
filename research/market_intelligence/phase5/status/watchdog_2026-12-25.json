@@ -1,0 +1,20 @@
+{
+  "day": "2026-12-25",
+  "checked_utc": "2026-12-25T10:25:00Z",
+  "blank_day": true,
+  "note": "25 Dec (Christmas Day) is a blank GB/IRE racing day; no card, so no seal/build/forward-test files are expected. 24 Dec evening snapshot logged an empty response (0 races) in evening_failures.log. Local clone was on a detached HEAD at origin/main (2c38a7f); checked out main and fast-forwarded before checking.",
+  "files_present": [],
+  "files_missing": [
+    "store/2026-12-25/sealed_card.json.gz",
+    "archive_data/2026-12-25/phase5/components.json.gz",
+    "archive_data/2026-12-25/phase5/pred_0900.json.gz",
+    "archive_data/2026-12-25/phase5/stamps/*.json.gz",
+    "archive_data/2026-12-25/phase5/snapshots/E/"
+  ],
+  "verify": {"ok": true, "archive_integrity_failures": 0, "frozen_model_sha256_ok": true, "races": 0, "eligible_0900": 0, "confirmatory_settled": 0, "timestamp_violations": 0, "mapping_errors": 0, "model_hash_discrepancies": 0, "missing_E": 1, "missing_M": 1, "duplicate_snapshots": 0},
+  "build_chain": "intact",
+  "build_chain_detail": "26 Dec 08:35 racing build (trig_01Xf8HRcBhkp6bHDhThY7QB8) enabled, run_once_at 2026-12-26T08:35Z; recurring 21:00 evening snapshot and watchdog enabled. No task created.",
+  "risk": "Racing API connector tools changed on 25 Dec: get_racecards_standard and get_results are not offered in this session either (only get_racecards, get_race, get_form, get_stats, compare_horses, search). The 26 Dec build prompt says it will not seal or publish unless those tools are back, and the 21:00 evening snapshot task still calls get_racecards_standard. 26 Dec is a live racing day.",
+  "build_published_today": false,
+  "build_published_reason": "blank day - nothing to publish (expected)"
+}
