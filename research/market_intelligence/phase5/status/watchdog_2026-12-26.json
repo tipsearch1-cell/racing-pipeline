@@ -1,0 +1,19 @@
+{
+  "day": "2026-12-26",
+  "checked_utc": "2026-12-26T10:24:07Z",
+  "blank_day": false,
+  "files_present": [],
+  "files_missing": [
+    "store/2026-12-26/sealed_card.json.gz",
+    "archive_data/2026-12-26/phase5/components.json.gz",
+    "archive_data/2026-12-26/phase5/pred_0900.json.gz",
+    "archive_data/2026-12-26/phase5/stamps/*.json.gz",
+    "archive_data/2026-12-26/phase5/snapshots/E/"
+  ],
+  "verify": {"ok": true, "archive_integrity_failures": 0, "frozen_model_sha256_ok": true, "races": 0, "eligible_0900": 0, "confirmatory_settled": 0, "timestamp_violations": 0, "mapping_errors": 0, "model_hash_discrepancies": 0, "missing_E": 1, "missing_M": 1, "duplicate_snapshots": 0},
+  "build_chain": "intact",
+  "build_chain_detail": "27 Dec 08:35 racing build (trig_01ADKWraGnKG72AhJpqQTE7J) enabled, run_once_at 2026-12-27T08:35Z; recurring 21:00 evening snapshot and watchdog enabled. No task created.",
+  "build_published_today": false,
+  "build_published_reason": "LIVE racing day (77 GB/IRE races per the 27 Dec build note) but no seal, bot file or Phase 5 files were published. The Racing API connector no longer offers get_racecards_standard/get_racecards_pro; the 26 Dec build stopped by design rather than adapt inputs. 25 Dec evening snapshot also failed (tool_unavailable, logged).",
+  "risk": "Until get_racecards_standard returns (or the user approves a switch to get_racecards/get_race), every build and evening snapshot will produce nothing. The watchdog session also sees only get_racecards, get_race, get_form, get_stats, get_results, compare_horses, search."
+}
