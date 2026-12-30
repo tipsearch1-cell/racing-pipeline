@@ -1,0 +1,17 @@
+{
+  "day": "2026-12-30",
+  "checked_utc": "2026-12-30T10:24:19Z",
+  "files_present": [],
+  "files_missing": [
+    "store/2026-12-30/sealed_card.json.gz",
+    "archive_data/2026-12-30/phase5/components.json.gz",
+    "archive_data/2026-12-30/phase5/pred_0900.json.gz",
+    "archive_data/2026-12-30/phase5/stamps/*.json.gz",
+    "archive_data/2026-12-30/phase5/snapshots/E/"
+  ],
+  "build_published": false,
+  "build_note": "No card published for 2026-12-30 (sixth day running: 25-30 Dec). Racing API connector still lacks get_racecards_standard/pro; the 30 Dec build committed 29 Dec results + history only. Evening snapshot 29 Dec also failed (tool_unavailable, logged).",
+  "verify_totals": {"ok": true, "archive_integrity_failures": 0, "frozen_model_sha256_ok": true, "races": 0, "eligible_0900": 0, "confirmatory_settled": 0, "timestamp_violations": 0, "mapping_errors": 0, "model_hash_discrepancies": 0, "missing_E": 1, "missing_M": 1, "duplicate_snapshots": 0},
+  "build_chain": "intact",
+  "build_chain_detail": "31 Dec 08:35 racing build enabled (next run 2026-12-31T08:35Z); 21:00 evening snapshot and watchdog recurring tasks enabled"
+}
