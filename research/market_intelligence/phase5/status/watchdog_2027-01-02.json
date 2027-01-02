@@ -1,0 +1,18 @@
+{
+  "day": "2027-01-02",
+  "checked_utc": "2027-01-02T10:24:27Z",
+  "build_published": false,
+  "build_note": "No card sealed or published for 2027-01-02 (card tool get_racecards_standard unavailable since 25 Dec; 2 Jan build ran 1 Jan results/history only)",
+  "files_present": [],
+  "files_missing": [
+    "store/2027-01-02/sealed_card.json.gz",
+    "archive_data/2027-01-02/phase5/components.json.gz",
+    "archive_data/2027-01-02/phase5/pred_0900.json.gz",
+    "archive_data/2027-01-02/phase5/stamps/*.json.gz",
+    "archive_data/2027-01-02/phase5/snapshots/E/"
+  ],
+  "evening_snapshot_note": "1 Jan 21:00 snapshot: tool unavailable, logged in status/evening_failures.log",
+  "verify": {"ok": true, "archive_integrity_failures": 0, "frozen_model_sha256_ok": true, "races": 0, "eligible_0900": 0, "confirmatory_settled": 0, "timestamp_violations": 0, "mapping_errors": 0, "model_hash_discrepancies": 0, "missing_E": 1, "missing_M": 1, "duplicate_snapshots": 0},
+  "build_chain": "intact",
+  "schedule": {"tomorrow_build": "3 Jan 08:35 racing build (next run 2027-01-03T08:35Z)", "evening_snapshot_task": "enabled", "watchdog_task": "enabled"}
+}
